@@ -2,14 +2,18 @@
 
 Most of these dependencies should be installed automatically when you install [/wiki/Packaging packages]. Unless otherwise stated, the dependencies are all optional.
 
+## Core Dependencies
+Those are required for almost every component.
 | Project | Source Download Link | Purpose | Client or Server | Notes |
 |---------|----------------------|---------|------------------|:------|
 |[glib](https://developer.gnome.org/glib/)|[https://ftp.gnome.org/pub/gnome/sources/glib/](https://ftp.gnome.org/pub/gnome/sources/glib/)|low-level library|both|Required|
 |[gtk](http://www.gtk.org/)|http://ftp.gnome.org/pub/gnome/sources/gtk+/|UI Toolkit|both|Required|
 |[pyopengl](http://pyopengl.sourceforge.net/)|https://pypi.python.org/pypi/PyOpenGL and <br /> https://pypi.python.org/pypi/PyOpenGL-accelerate|[client OpenGL accelerated rendering](./ClientOpenGL)|client| |
 |[pycups](https://github.com/zdohnal/pycups)|https://pypi.org/project/pycups/)|[Printing](./Printing)|both| |
-| <br />| | | |
-|[Network](./Network)| | | |
+
+## Network Layer
+| Project | Source Download Link | Purpose | Client or Server | Notes |
+|---------|----------------------|---------|------------------|:------|
 |[rencode](https://github.com/aresch/rencode)|https://pypi.python.org/pypi/rencode/|[packet encoding](./PacketEncoding)|both |Recommended|
 |[pyyaml](http://pyyaml.org/)|https://pypi.python.org/pypi/PyYAML/|alternative packet encoder|both |optional (usually unused)|
 |[lz4](https://github.com/lz4/lz4)|https://github.com/lz4/lz4/releases|[packet compression](./PacketEncoding)|both|Recommended|
@@ -17,10 +21,45 @@ Most of these dependencies should be installed automatically when you install [/
 |[lzo](https://www.lzop.org/)|http://www.oberhumer.com/opensource/lzo/#download|[packet compression](./PacketEncoding)|both|optional - deprecated (usually unused as lz4 is better) - win32 build, see #1044|
 |[python-lzo](https://github.com/jd-boyd/python-lzo)|https://pypi.org/project/python-lzo/|python wrapper for lzo|both|optional|
 |[python-cryptography](https://cryptography.io/en/latest/)|https://pypi.python.org/pypi/cryptography|[Encryption](./Encryption)|both||
-|[python-zeroconf](https://github.com/jstasiak/python-zeroconf)|https://pypi.org/project/zeroconf/|[Multicast DNS](./MulticastDNS), https://en.wikipedia.org/wiki/Multicast_DNS)||
-|[python-netifaces](http://alastairs-place.net/projects/netifaces/)|https://pypi.python.org/pypi/netifaces|[Multicast DNS](./MulticastDNS), https://en.wikipedia.org/wiki/Multicast_DNS session publishing|server||
+|[python-zeroconf](https://github.com/jstasiak/python-zeroconf)|https://pypi.org/project/zeroconf/|[Multicast DNS](./MulticastDNS) session publishing|server||
+|[python-netifaces](http://alastairs-place.net/projects/netifaces/)|https://pypi.python.org/pypi/netifaces|[Multicast DNS](./MulticastDNS) session publishing|server||
 |[dbus-python](https://pypi.python.org/pypi/dbus-python/)|https://dbus.freedesktop.org/releases/dbus-python/|desktop integration, server control interface|both|not applicable to MS Windows or Mac OSX|
 |[openssl](https://www.openssl.org/)|https://www.openssl.org/source/|[SSL](./SSL)|both||
 |[paramiko](https://pypi.org/project/paramiko/)|https://pypi.org/project/paramiko/|[ssh integration](./SSH)|both||
 |[sshpass](https://sourceforge.net/projects/sshpass/)|https://sourceforge.net/projects/sshpass/files/sshpass/|non-interactive SSH password authentication|usually client||
 |[brotli](https://github.com/google/brotli)|https://github.com/google/brotli/releases|HTML client compression|r15540 |
+
+
+## Authentication
+| Project | Source Download Link | Purpose | Client or Server | Notes |
+|---------|----------------------|---------|------------------|:------|
+|[python-gssapi](https://github.com/sigmaris/python-gssapi)|https://pypi.org/project/python-gssapi|GSSAPI|server|[#1691](../../issues/1691)|
+|[python-kerberos](https://github.com/apple/ccs-pykerberos)|https://pypi.org/project/kerberos/|Kerberos|server|[#1691](../../issues/1691)|
+|[python-ldap](https://www.python-ldap.org)|https://pypi.org/project/python-ldap/|LDAP|server|[#1691](../../issues/1691)|
+|[python-ldap3](https://github.com/cannatag/ldap3)|https://pypi.org/project/ldap3/|LDAP v3|server|[#1691](../../issues/1691)|
+|[pyu2f](https://github.com/google/pyu2f)|https://pypi.org/project/pyu2f/|U2F|server|[#1789](../../issues/1789)|
+
+## Python modules
+| Project | Source Download Link | Purpose | Client or Server | Notes |
+|---------|----------------------|---------|------------------|:------|
+|[python-ipaddress](https://github.com/phihag/ipaddress)|https://pypi.org/project/ipaddress/|||unspecified: r11859|
+|[python-idna](https://github.com/kjd/idna)|https://pypi.org/project/idna/|||unspecified: r11860|
+|[python-decorator](https://github.com/micheles/decorator)|https://pypi.org/project/decorator/|||required by gssapi: r18781|
+|[pytest-runner](https://github.com/pytest-dev/pytest-runner)|https://pypi.org/project/pytest-runner/|||required by python-lz4: r17864|
+|[python-deprecation](http://deprecation.readthedocs.io/)|https://pypi.org/project/deprecation/|||required by python-lz4: r17749|
+|[python-pkgconfig](https://github.com/matze/pkgconfig)|https://pypi.org/project/pkgconfig/|||required by python-lz4: r17748|
+|[python-setuptools-scm](https://github.com/pypa/setuptools_scm/)|https://pypi.org/project/setuptools-scm/|||required by python-lz4: r15282|
+|[nose](https://nose.readthedocs.io/en/latest/)|https://pypi.org/project/nose/]|||required by python-lz4: r8676|
+|[pyasn1](https://github.com/etingof/pyasn1)|https://pypi.org/project/pyasn1/]|||unspecified: r5829|
+|[asn1crypto](https://github.com/wbond/asn1crypto)|https://pypi.org/project/asn1crypto/|||required by python-cryptography: r17856|
+|[python-packaging](https://github.com/pypa/packaging)|https://pypi.org/project/packaging/|||required by python-cryptography: r15310|
+|[pyparsing](https://github.com/pyparsing/pyparsing/)|https://pypi.org/project/pyparsing/|||required by python-cryptography: r15310|
+|[cffi](https://cffi.readthedocs.io/en/latest/)|https://pypi.org/project/cffi/|||required by python-cryptography: r11633|
+|[six](https://github.com/benjaminp/six)|https://pypi.org/project/six/|||required by python-cryptography: r11640|
+|[enum-compat](https://github.com/jstasiak/enum-compat)|https://pypi.org/project/enum-compat/|||required by zeroconf: r20441|
+|[enum34](https://bitbucket.org/stoneleaf/enum34)|https://pypi.org/project/enum34/|||required by enum-compat: r15397|
+|[setuptools](https://github.com/pypa/setuptools)|https://pypi.org/project/setuptools/|||unspecified: r5829|
+|[pycparser](https://github.com/eliben/pycparser)|https://pypi.org/project/pycparser/|||required by cffi: r11634|
+|[pynacl](https://github.com/pyca/pynacl/)|https://pypi.org/project/PyNaCl/|||crypto library used by paramiko: r19967|
+|[bcrypt](https://github.com/pyca/bcrypt/)|https://pypi.org/project/bcrypt/|||crypto library used by paramiko: r19965|
+
