@@ -35,7 +35,7 @@ The quick and easy way:
 
 The debian packaging files are all here: [packaging/debian](../tree/master/packaging/debian)
 
-Debian also ships packages, though the "stable" versions are completely out of date, broken and unsupported, [they should not be used](./DistributionPackages)
+Debian also ships packages, though the "stable" versions are completely out of date, broken and unsupported, [they should not be used](./Distribution Packages)
 
 Assuming that your build system is reasonably up to date, you should be able to build with:
 
