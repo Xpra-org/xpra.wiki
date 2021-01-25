@@ -1,6 +1,8 @@
 We try to synchronize the DPI from the client to the server, so that applications will render with the correct settings and "look right" on the client.
 This may affect fonts, window sizes, cursors sizes, etc.
 
+See also: [image depth](./ImageDepth)
+
 ## Important caveats:
 * support varies greatly depending on the operating system and version, desktop environment, number of monitors attached and their resolution, etc
 * with X11, there are far too many places where the DPI can be looked up, many places where it can be overridden
