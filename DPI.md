@@ -4,10 +4,9 @@ This may affect fonts, window sizes, cursors sizes, etc.
 ## Important caveats:
 * support varies greatly depending on the operating system and version, desktop environment, number of monitors attached and their resolution, etc
 * with X11, there are far too many places where the DPI can be looked up, many places where it can be overridden
-* for virtualized "hardware DPI" which some applications calculate from the virtual monitor dimensions, you will need a patched [Xdummy](./Xdummy) driver and [FakeXinerama](./FakeXinerama) - without a patched dummy driver, the hardware DPI - as reported by `xdpyinfo`
+* for virtualized "hardware DPI" which some applications calculate from the virtual monitor dimensions, you will need a patched [Xdummy](./Xdummy) driver and [FakeXinerama](../../../libfakeXinerama) - without a patched dummy driver, the hardware DPI - as reported by `xdpyinfo`
 - cannot be updated at runtime and must be set in advance, either in the `/etc/xpra/xorg.conf` file or on the `Xvfb` command line
 * many applications will not reload the DPI settings, so they must be started _after_ the client connects to get the correct DPI value (see `start-after-connect`
-}}}
 
 
 ## Debugging
