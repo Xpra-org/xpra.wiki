@@ -46,7 +46,7 @@ The best way to deal with this is to use [VirtualGL](http://www.virtualgl.org/) 
 
 To make `vglrun` work properly with Nvidia proprietary drivers make sure to create `/etc/X11/xorg.conf` using `sudo nvidia-xconfig`.
 
-The alternative is often to disable `OpenGL` altogether. (more information here: [#580](../../issues/580)
+The alternative is often to disable `OpenGL` altogether. (more information here: [#580](../issues/580)
 
 
 # Configuration
@@ -71,7 +71,7 @@ Most recent distributions now ship compatible packages: Xorg version 1.12 or lat
 
 ## Patches
 * [Constant-DPI](../blob/master/packaging/rpm/0002-Constant-DPI.patch)
-* [pointer-limits](../blob/master/packaging/rpm/0003-fix-pointer-limits.patch) to fix unresponsive clicks after resizing up - see [#349](../../issues/349)
+* [pointer-limits](../blob/master/packaging/rpm/0003-fix-pointer-limits.patch) to fix unresponsive clicks after resizing up - see [#349](../issues/349)
 
 The dummy packages in the xpra repositories include those patches.
 
