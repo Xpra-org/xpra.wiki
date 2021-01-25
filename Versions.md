@@ -47,4 +47,4 @@ You can find binaries for tagged versions for the [supported platforms](./Platfo
 
 You may find beta builds of any branch or trunk here: https://xpra.org/beta/
 
-More download information here: [./Download]
+More download information here: [downloads](./Download)
