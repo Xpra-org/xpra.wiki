@@ -89,5 +89,5 @@ of support for virtualization (Qemu, Xen, VMWare). Sharing the clipboard between
 * [#176](../issues/176) 32-bit vs 64-bit structures issue
 * [#156](../issues/156) we drop clipboard packets that are too big - rather than causing network problems (bug was that we dropped the connection instead - oops!)
 * [#52](../issues/52) another atom name issue, this time with Java apps
-* [#8](../issues/8), [#84](../../issues/84) and [#99](../../issues/99) (dupe: [#104](../../issues/104)): more clipboard atom problems
+* [#8](../issues/8), [#84](../issues/84) and [#99](../issues/99) (dupe: [#104](../issues/104)): more clipboard atom problems
 * [#11](../issues/11) win32 and osx clipboard ticket (old)
