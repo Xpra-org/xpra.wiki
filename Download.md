@@ -39,7 +39,7 @@ The beta MacOS builds can be found here: https://xpra.org/beta/MacOS
 
 ***
 
-# Linux ![Linux](https://xpra.org/icons/linux.png)
+# ![Linux](https://xpra.org/icons/linux.png) Linux
 The Linux stable repositories are all found here: https://xpra.org/dists/ \
 The beta repositories are here: https://xpra.org/beta/\
 Note: the beta repositories are supplemental ones so you must also enable the stable repository to be able to use them.
