@@ -18,4 +18,4 @@ The platform specific documentation above usually also includes the commands req
 
 # Caveats
 * **Do not** mix source installation with binary packages. Remove one completely before installing the other
-* Current versions of xpra require python3, for python2 use the 3.x LTS branch (see [versions](./Versions)
+* Current versions of xpra require python3, for python2 use the 3.x LTS branch - see [versions](./Versions)
