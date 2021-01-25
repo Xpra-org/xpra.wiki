@@ -31,11 +31,11 @@ There is a debugging tool which can be launched using `xpra clipboard-test`.
 The easiest way to test the clipboard on X11 platforms is to use `xclip` tool to set and verify the contents of each clipboard.
 * to set the "primary" clipboard contents to the string "_primary_":
 
-   echo _primary_ | xclip -i -selection primary
+    echo _primary_ | xclip -i -selection primary
 
 * To print the contents of the "primary" clipboard:
 
-   xclip -o -selection primary
+    xclip -o -selection primary
 
 Note: on win32, you will need to change the clipboard currently in use to match the one you modify, this must be done before changing the value to ensure it is propagated.
 
@@ -59,36 +59,36 @@ of support for virtualization (Qemu, Xen, VMWare). Sharing the clipboard between
 
 
 ## Related tickets
-* #812 clipboard rewrite
-* #2312 clipboard images with html5 client
-* #2634 disable clipboard watermarks
-* #1844 async clipboard api
-* #41: when we support concurrent users on the same session, we currently give the clipboard to the first client - doing anything else will be quite tricky
-* #812 re-implement clipboard without gtk or nested main
-* #1167 tray menu clipboard choice irreversible
-* #1139 XPRA - Matlab - Clipboard blinking, UI unresponsive
-* #966 provide a persistent setting to select the default clipboard to synchronize
-* #1112 clipboard notification flashing constantly
-* #1018 recursion depth error
-* #883 Pasting into WYSIWYG editors rich text fails and causes too many clipboard requests
-* #842 html5 client clipboard support
-* #834 Sync issue with win32 client clipboard
-* #823 Session hangs and dies
-* #877 clipboard hitting maximum requests per second limit
-* #735 Clipboard working incorrect with java-applications (x2go + xpra)
-* #703 Copying URL from web browser address bar on remote host fails
-* #272 win32 multiple clipboards enhancement
-* #318 osx client-to-server clipboard support
-* #273 handle more clipboard formats
-* #274 advanced clipboard filtering
-* #275 handle clipboard large data transfers better
-* #276 limit clipboard direction
-* #452 detect and avoid creating clipboard loops
-* #313 speedup paste
-* #184 clipboard related bug, clipboard can fire at any time... so bugs may appear to come from somewhere else when in fact it is the clipboard that is the source of the problem - to keep in mind
-* #162 very hard to reproduce bug - relied on the list (and their order) of X11 atoms defined, as we tried to parse invalid values as X11 atoms
-* #176 32-bit vs 64-bit structures issue
-* #156 we drop clipboard packets that are too big - rather than causing network problems (bug was that we dropped the connection instead - oops!)
-* #52 another atom name issue, this time with Java apps
-* #8, #84 and #99 (dupe: #104): more clipboard atom problems
-* #11 win32 and osx clipboard ticket (old)
+* [#812](../../issues/812) clipboard rewrite
+* [#2312](../../issues/2312) clipboard images with html5 client
+* [#2634](../../issues/2634) disable clipboard watermarks
+* [#1844](../../issues/1844) async clipboard api
+* [#41](../../issues/41): when we support concurrent users on the same session, we currently give the clipboard to the first client - doing anything else will be quite tricky
+* [#812](../../issues/812) re-implement clipboard without gtk or nested main
+* [#1167](../../issues/1167) tray menu clipboard choice irreversible
+* [#1139](../../issues/1139) XPRA - Matlab - Clipboard blinking, UI unresponsive
+* [#966](../../issues/966) provide a persistent setting to select the default clipboard to synchronize
+* [#1112](../../issues/1112) clipboard notification flashing constantly
+* [#1018](../../issues/1018) recursion depth error
+* [#883](../../issues/883) Pasting into WYSIWYG editors rich text fails and causes too many clipboard requests
+* [#842](../../issues/842) html5 client clipboard support
+* [#834](../../issues/834) Sync issue with win32 client clipboard
+* [#823](../../issues/823) Session hangs and dies
+* [#877](../../issues/877) clipboard hitting maximum requests per second limit
+* [#735](../../issues/735) Clipboard working incorrect with java-applications (x2go + xpra)
+* [#703](../../issues/703) Copying URL from web browser address bar on remote host fails
+* [#272](../../issues/272) win32 multiple clipboards enhancement
+* [#318](../../issues/318) osx client-to-server clipboard support
+* [#273](../../issues/273) handle more clipboard formats
+* [#274](../../issues/274) advanced clipboard filtering
+* [#275](../../issues/275) handle clipboard large data transfers better
+* [#276](../../issues/276) limit clipboard direction
+* [#452](../../issues/452) detect and avoid creating clipboard loops
+* [#313](../../issues/313) speedup paste
+* [#184](../../issues/184) clipboard related bug, clipboard can fire at any time... so bugs may appear to come from somewhere else when in fact it is the clipboard that is the source of the problem - to keep in mind
+* [#162](../../issues/162) very hard to reproduce bug - relied on the list (and their order) of X11 atoms defined, as we tried to parse invalid values as X11 atoms
+* [#176](../../issues/176) 32-bit vs 64-bit structures issue
+* [#156](../../issues/156) we drop clipboard packets that are too big - rather than causing network problems (bug was that we dropped the connection instead - oops!)
+* [#52](../../issues/52) another atom name issue, this time with Java apps
+* [#8](../../issues/8), [#84](../../issues/84) and [#99](../../issues/99) (dupe: [#104](../../issues/104)): more clipboard atom problems
+* [#11](../../issues/11) win32 and osx clipboard ticket (old)
