@@ -37,14 +37,14 @@ For [debugging](./Debugging) or [reporting issues](../issues/new/choose), the mo
 
 ## xpra DPI issues
 * [Ubuntu packaging problems](./Distribution-Packages-Ubuntu)
-* #697 GTK screen dimension detection is broken with high DPI displays on windows7 and later
-* #163 pass client DPI preference to server and use sane default value of `96`
-* #976 client display scaling
-* #919 frame extents synchronization
-* #887 chrome DPI
-* #882 DPI with Ubuntu - not fixable as Ubuntu does not use [Xdummy](./Xdummy)
-* #1086 DPI handling improvements, MacOS support
-* #1215 patched dummy driver for Debian and Ubuntu
-* #1193 bug with client command line switch handling
-* #1526 per-monitor DPI with MS Windows clients
-* #1933 HIDPI awareness for MacOS
+* [#697](../../issues/697) GTK screen dimension detection is broken with high DPI displays on windows7 and later
+* [#163](../../issues/163) pass client DPI preference to server and use sane default value of `96`
+* [#976](../../issues/976) client display scaling
+* [#919](../../issues/919) frame extents synchronization
+* [#887](../../issues/887) chrome DPI
+* [#882](../../issues/882) DPI with Ubuntu - not fixable as Ubuntu does not use [Xdummy](./Xdummy)
+* [#1086](../../issues/1086) DPI handling improvements, MacOS support
+* [#1215](../../issues/1215) patched dummy driver for Debian and Ubuntu
+* [#1193](../../issues/1193) bug with client command line switch handling
+* [#1526](../../issues/1526) per-monitor DPI with MS Windows clients
+* [#1933](../../issues/1933) HIDPI awareness for MacOS
