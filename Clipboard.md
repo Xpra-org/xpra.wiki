@@ -9,7 +9,7 @@ For various reasons, this doesn't always work quite as well as expected - see be
 * on MS Windows, the OS requests the clipboard data as soon as we claim ownership
 * on MacOS, we have to use polling to see client-side changes (see [#11](../../issues/11))
 * the HTML5 client can only access the clipboard when the browser decides it is appropriate to do so: usually following clicks or specific key combinations, it may also request permission once and this cannot be easily enabled afterwards once it has been denied
-
+* Wayland severely restricts access to the clipboard, making it impossible to synchronize it properly
 
 ## Configuration Options
 * `clipboard-direction`: (see [#276](../../issues/276)) can be used to restrict the direction of the clipboard data transfers. This setting is also available from the system tray menu.
