@@ -51,7 +51,7 @@ The application is *not* notarized ([#2441](../../issues/2441) - [workaround](ht
 
 ***
 
-# ![BSD](https://xpra.org/icons/freebsd.png) MacOS
+# ![BSD](https://xpra.org/icons/freebsd.png) BSD
 
 All BSD variants should work, but are not regularly tested.
 
