@@ -58,7 +58,8 @@ CentOS / RHEL: `cd /etc/yum.repos.d/;wget https://xpra.org/repos/CentOS/xpra.rep
 |[Fedora](https://getfedora.org/)|https://xpra.org/repos/Fedora/xpra.repo|https://xpra.org/repos/Fedora/xpra-beta.repo|
 |[CentOS](https://www.centos.org/)|https://xpra.org/repos/CentOS/xpra.repo|https://xpra.org/repos/CentOS/xpra-beta.repo|
 
-The RPM repositories do not require any extra repositories to be added.
+The RPM repositories do not require any extra repositories to be added. \
+Should you wish to do so, you can also [build your own packages](./Building-RPM).
 
 ## ![Debian](https://xpra.org/icons/debian.png) for Debian based distributions:
 * import the key key used for signing the packages:\
