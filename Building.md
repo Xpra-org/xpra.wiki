@@ -12,8 +12,14 @@ Before attempting to build from source, make sure that all the required [depende
 
 The platform specific documentation above usually also includes the commands required for installing the build time dependencies.
 
+
+# Download the xpra source code
+Use one of the following locations:
+* `github`: https://github.com/Xpra-org/xpra and https://github.com/Xpra-org/xpra-html5
+* `pypi`: https://pypi.org/project/xpra/ (releases only)
+* `xpra.org`: https://xpra.org/src/ (releases only)
+
 # Build
-* download the [source](./Source) and uncompress it
 * run `python3 ./setup.py install`
 
 # Caveats
