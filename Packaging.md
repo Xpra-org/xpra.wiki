@@ -1,5 +1,3 @@
-# Packaging
-
 The instructions below build fresh packages from git trunk, but you can also use other branches, tags or download a [source snapshot](https://xpra.org/src/) instead.
 
 See also: [building](./Building) and [dependencies](./Dependencies).
