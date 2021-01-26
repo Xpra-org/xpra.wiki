@@ -14,8 +14,9 @@ This functionality shares most of the code with the [file transfers](./FileTrans
 * the cups backend installed must have `0700` permissions: `chmod 700 /usr/lib/cups/backend/xpraforwarder`
 * [SELinux](https://en.wikipedia.org/wiki/Security-Enhanced_Linux) can cause problems: either disable it or use the "cups_xpra" policy add-on (see [#815](../../issues/815)
 * forwarding is only supported to a Posix server, support for MS Windows and MacOS _servers_ may be added in the future
-* MacOS clients use Postscript [#995](../../issues/995), other clients use PDF for transport
 * do not use socket authentication on your local sockets (see [#1286](../../issues/1286)
+* MacOS clients use Postscript [#995](../../issues/995), other clients use PDF for transport
+* MacOS [shadow server](./ShadowServer) Support starting with version `10.10` (aka Yosemite) prevents the xpra cups backend from connecting to the xpra server, to fix this run: `sudo sh -c 'echo "Sandboxing Relaxed" >> /etc/cups/cups-files.conf';sudo launchctl stop org.cups.cupsd`
 
 
 # Implementation
@@ -27,14 +28,6 @@ When the user sends a print job to one of those virtual printers, the script cap
 The xpra client then sends this PDF / postscript document straight to the actual printer.
 
 The HTML5 client is written in Javascript so it does not have access to the printer device information and the PDF document is presented for printing via the standard browser's print dialog.
-
-
-# Mac OS Shadow Server Support
-
-The default configuration of Mac OSX starting with version 10.10 (aka Yosemite) prevents the xpra cups backend from connecting to the xpra server, to fix this run:
-
-    sudo sh -c 'echo "Sandboxing Relaxed" >> /etc/cups/cups-files.conf'
-    sudo launchctl stop org.cups.cupsd
 
 
 # Debugging
