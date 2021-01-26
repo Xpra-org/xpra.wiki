@@ -5,18 +5,6 @@ This feature allows client webcams attached to be exposed to the applications ru
 The webcam is not forwarded by default unless the webcam command line option enabled, or the webcam is activated manually from the system tray menu.
 
 
-# Limitations
-* only supported with Linux servers
-* work in progress, see [#1030](../issues/1030)
-* framerate is low
-* low resolution (hardcoded csc dependencies)
-* no support for multiple sessions per server..
-* limited detection of devices added or removed from the system
-* excessive bandwidth usage
-* server setup requires an out of tree kernel module
-* MS Windows client builds have very unreliable support
-
-
 # Installation
 Clients only rely on [opencv](http://opencv.org/) and its python bindings.
 
@@ -33,6 +21,18 @@ The user running the xpra session must be able to access the video devices (ie: 
 The server should work out of the box provided that the kernel module is loaded.
 
 You can enable the webcam from the client's system tray menu, or using the command line option `webcam=on`, you can also specify which video device to forward on the command line `--webcam=/dev/video2`.
+
+
+# Limitations
+* only supported with Linux servers
+* work in progress, see [#1030](../issues/1030)
+* framerate is low
+* low resolution (hardcoded csc dependencies)
+* no support for multiple sessions per server..
+* limited detection of devices added or removed from the system
+* excessive bandwidth usage
+* server setup requires an out of tree kernel module
+* MS Windows client builds have very unreliable support
 
 
 # Debugging
