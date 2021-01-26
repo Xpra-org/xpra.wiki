@@ -15,9 +15,11 @@ It is supported on all platforms and controlled by the `notifications` [configur
 will send the message to all clients.
 
 # Screenshots
-* MS Windows XP:
+MS Windows XP: \
 ![MS Windows Notification](http://xpra.org/images/win2-notification.png)
-* OSX 10.10.x client:
+
+MacOS 10.10.x: \
 ![MacOS Notification](http://xpra.org/images/osx-notification.png)
-* Gnome-shell desktop:
+
+Gnome-shell: \
 ![Gnome-Shell Notification](http://xpra.org/images/gnome-shell-notification.png)
