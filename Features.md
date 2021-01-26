@@ -7,7 +7,7 @@
 * running as a [system service](./Service)
 * many different types of [clients](./Clients): native, [HTML5](./HTML5), etc
 * [session sharing](../issues/41)
-* [high bit depth](./ImageDepth) and [DPI](./DPI) handling
+* [high bit depth](./Image-Depth) and [DPI](./DPI) handling
 * advanced automatic [picture encoding](./Encodings)
 * hardware acceleration
 * super fast shared memory and vsock connections
