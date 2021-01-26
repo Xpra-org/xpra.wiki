@@ -7,6 +7,10 @@ There are 3 versions currently supported and one in development which you can [d
 |[v4.0.x](../../tree/v4.0.x)|short term stable version|Q1 2021|
 |[master](../../tree/)|the current development tree (will become 4.1)|TBC|
 
+New major versions are generally released at least once a year (more or less - when it is ready), followed by minor updates as needed.
+You can find some statistics on the project here: [openhub: xpra](https://www.openhub.net/p/xpra).
+
+
 # Unsupported Versions
 
 Do not use!
