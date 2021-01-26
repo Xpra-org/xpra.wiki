@@ -12,7 +12,7 @@ Those are required for almost every component.
 
 <br />
 
-## Network Layer
+## [Network Layer](./Network)
 | Project | Source Download Link | Purpose | Client or Server | Notes |
 |---------|----------------------|---------|------------------|:------|
 |[rencode](https://github.com/aresch/rencode)|https://pypi.python.org/pypi/rencode/|[packet encoding](./PacketEncoding)|both |Recommended|
@@ -32,7 +32,7 @@ Those are required for almost every component.
 
 <br />
 
-## Authentication
+## [Authentication](./Authentication)
 | Project | Source Download Link | Purpose | Client or Server | Notes |
 |---------|----------------------|---------|------------------|:------|
 |[python-gssapi](https://github.com/sigmaris/python-gssapi)|https://pypi.org/project/python-gssapi|GSSAPI|server|[#1691](../../issues/1691)|
