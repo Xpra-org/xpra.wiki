@@ -35,7 +35,7 @@ Building against the default (and often outdated) host libraries or using third-
 
 
 ## OpenGL
-For [OpenGL accelerated client rendering](./ClientRendering-OpenGL) support, add this runtime dependency:
+For [OpenGL accelerated client rendering](./Client-OpenGL) support, add this runtime dependency:
     dnf install python3-pyopengl
 
 
