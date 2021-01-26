@@ -3,7 +3,8 @@ This feature requires X11 server support is not available on MacOS  or MS Window
 
 The behaviour is more similar to VNC but with the added benefits of the xpra protocol: sound, printer forwarding, etc. (see [features](./Features))
 
-You can also connect using VNC clients, see [RFB](./RFB)
+You can also connect using [VNC clients](./RFB).\
+To access an existing desktop session, see [shadow server](./ShadowServer).
 
 
 # Usage
