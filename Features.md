@@ -11,7 +11,7 @@
 * advanced automatic [picture encoding](./Encodings)
 * hardware acceleration
 * super fast shared memory and vsock connections
-* [OpenGL accelerated rendering](./OpenGL-Client)
+* [OpenGL accelerated rendering](./Client-OpenGL)
 * forwarding [audio](./Audio), [printers](./Printing), [system trays](./SystemTray), [notifications](./Notifications), [webcams](./Webcam)
 * [clipboard](./Clipboard) synchronization
 * [file transfers](./FileTransfers)
