@@ -3,13 +3,11 @@ By default, the xpra server will advertise the session it creates on the local n
 To turn off this feature, use the `mdns=no` option.
 
 # Usage
-To view the list of sessions, run:
+To view the list of sessions, run:\
+   `xpra list-mdns`
 
-   xpra list-mdns
-
-To use the GUI mdns session launcher, run:
-
-   xpra mdns-gui
+To use the GUI mdns session launcher, run:\
+   `xpra mdns-gui`
 
 The user interface should look like this:
 ![mdns gui](https://xpra.org/images/mdns-gui.png)
