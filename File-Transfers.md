@@ -8,8 +8,7 @@ For more details, see [#494](../issues/494) and [#1026](../issues/1026).
 
 
 # Client to Server
-Assuming that file-transfers are enabled (see configuration options below).
-The client can send files to the server using the system tray upload menu:
+Assuming that file-transfers are enabled (which is the default - see configuration options below), the client can send files to the server using the system tray upload menu:
 
 ![](https://xpra.org/images/upload.png)
 
@@ -24,7 +23,7 @@ To send to a specific client: `xpra control :10 send-file /path/to/the-file-to-s
 The client UUID can be seen with: `xpra info | grep uuid`.
 To send to all the clients, replace use "*". (quoted to prevent shell expansion)
 
-The "open" flag may not be honoured by the client.
+Depending on the client configuration, the `open` flag may not be honoured by the client.
 
 # Configuration Options
 * `file-transfer` enables or disables all file transfers
