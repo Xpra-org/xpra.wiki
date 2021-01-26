@@ -1,5 +1,3 @@
-# Dependencies
-
 Most of these dependencies should be installed automatically when you install [/wiki/Packaging packages]. Unless otherwise stated, the dependencies are all optional.
 
 
