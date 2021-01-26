@@ -2,7 +2,7 @@
 
 A great explanation of the Debian / Ubuntu packaging mess can be found here: [​Matthew Garrett: There's more than one way to exploit the commons](https://mjg59.dreamwidth.org/41085.html) and also here: [Debian Distribution-Specific Issues](https://madaidans-insecurities.github.io/linux.html#debian).
 
-The worst is without a doubt the situation with the [Ubuntu packages](/wiki/Distribution-Packages-Ubuntu)
+The worst is without a doubt the situation with the [Ubuntu packages](./Distribution-Packages-Ubuntu)
 
 Debian's hand waving about backports is rightfully ignored here.
 
