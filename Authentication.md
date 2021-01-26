@@ -39,7 +39,8 @@ Here are the modules that can be used:
 
 
 ## Syntax
-Starting with version 4.0, the preferred way of specifying authentication is within the socket option itself, ie for `TCP`:
+Starting with version 4.0, the preferred way of specifying authentication is within the socket option itself. \
+ie for starting a [seamless](./Seamless) server with a `TCP` socket protected by a password stored in a file:
 
     xpra start --start=xterm -d auth
          --bind-tcp=0.0.0.0:10000,auth=file:filename=password.txt
