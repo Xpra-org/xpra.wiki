@@ -13,7 +13,7 @@ Before attempting to build from source, make sure that all the required [depende
 The platform specific documentation above usually also includes the commands required for installing the build time dependencies.
 
 # Build
-* download the [Source](./Source) and uncompress it
+* download the [source](./Source) and uncompress it
 * run `python3 ./setup.py install`
 
 # Caveats
