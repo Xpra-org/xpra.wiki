@@ -1,9 +1,8 @@
 Unless stated otherwise, all the operating systems listed here support all versions of xpra.\
-The only architectures officially tested and supported are `i686` and `x86_64`, but xpra is also known to work on ARM and other CPU architectures.
+The only architectures officially tested and supported are `i686` and `x86_64`, but xpra is also known to work on `ARM` and other CPU architectures.
 
-Please make sure to test the latest [supported version](./Versions) before [reporting bugs](./Reporting-Bugs).
+Please make sure to test the latest [supported version](./Versions) before [reporting bugs](./Reporting-Bugs), you can [download it here](./Download).
 
-All the download links are here [downloads](./Download).
 
 # ![Linux](https://xpra.org/icons/linux.png) Linux
 
@@ -23,8 +22,6 @@ Legacy distributions supported in version 1.x LTS but no longer supported in ver
 |openSUSE|13.2|
 |Ubuntu|Precise and Trusty|
 |Debian|Wheezy and Jessie|
-
-CentOS / RHEL 5.x was only supported in the 0.14.x LTS branch, which is now EOL.
 
 ***
 
