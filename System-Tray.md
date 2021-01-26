@@ -13,7 +13,7 @@ Xpra also forwards the system tray of the applications it is remoting.
 This feature is enabled by default and can be controlled using the `--system-tray=on|off` option.
 
 
-# Caveats
+## Caveats
 Unfortunately, on some platforms like `gnome-shell`, it is effectively impossible for an application to show a system tray icon.
 
 On such platforms, users may have to use the `#+F1` to bring up xpra's menu. (typically that's `Control+F1` or `Alt+F1` on some platforms).
