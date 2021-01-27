@@ -34,3 +34,7 @@ By default the desktop size will start using a screen resolution of 1920x1080, t
 To change the initial desktop size:
 
     xpra start-desktop --resize-display="1024x768" --start=fluxbox
+
+# Caveats
+* to get the session to terminate when you exit the window manager, use `--start-child` with `--exit-with-children`
+* some desktop environments may show options to shutdown or reboot the system from their start menu, which may or may not be appropriate
