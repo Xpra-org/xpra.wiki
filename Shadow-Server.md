@@ -5,6 +5,8 @@ This feature refers to the ability of using an existing display server (an exist
 It is supported on all platforms including MS Windows and Mac OS X, but not on Wayland.\
 It is not optimized on all platforms and may cause high CPU load on both the server and the client in some cases.
 
+On most platforms, the display being shadowed must be active: not locked or turned off.
+
 
 # SSH Usage Example
 
@@ -20,7 +22,7 @@ The xpra shadow server will be accessible like any other xpra server through its
 ![shadow tray example](https://xpra.org/images/win32-shadow-tray-menu.png)
 
 
-# All Platforms
+# Manually
 If starting via SSH is not supported as above, as is the case on most MS Windows and MacOS systems, or simply if you want to start the shadow server manually, and potentially configure more options, you can start it from a shell.
 
 To expose your existing main display session (usually found at `:0` on *nix) using a TCP server on port 10000:
