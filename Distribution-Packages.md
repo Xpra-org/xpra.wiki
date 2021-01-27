@@ -10,6 +10,7 @@ Apart from the obvious danger of running versions without any security updates, 
 * often unusable builds, ie: [fedora : invalid mode 'start'](https://bugzilla.redhat.com/show_bug.cgi?id=1583319)
 * invalid and unnecessary package dependencies (ie: `Fedora`)
 * enabling untested options or dangerous codecs (all distros)
+* missing features (ie: HTML5 with Debian packages)
 * gratuitous patching, causing breakage [ie: Debian arm builds were unusable for years](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=921700)
 etc
 
