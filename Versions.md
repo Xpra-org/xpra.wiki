@@ -11,22 +11,6 @@ New major versions are generally released at least once a year (more or less - w
 You can find some statistics on the project here: [openhub: xpra](https://www.openhub.net/p/xpra).
 
 
-# Unsupported Versions
-
-Do not use!
-|Version|EOL Date|
-|-------|--------|
-|v0.14.x|2017-01 (was LTS)|
-|v0.15.x|2016-02|
-|v0.16.x|2016-03|
-|v0.17.x|2016-10|
-|v2.0.x|2017-07|
-|v2.1.x|2017-12|
-|v2.2.x|2018-05|
-|v2.3.x|2018-10|
-|v2.4.x|2019-03|
-|v2.5.x|2019-09|
-
 # Compatibility
 
 Versions older than 1.0 are **not** supported.
@@ -52,3 +36,20 @@ You can find binaries for tagged versions for the [supported platforms](./Platfo
 You may find beta builds of any branch or trunk here: https://xpra.org/beta/
 
 More download information here: [downloads](./Download)
+
+
+# Unsupported Versions
+
+Do not use!
+|Version|EOL Date|
+|-------|--------|
+|v0.14.x|2017-01 (was LTS)|
+|v0.15.x|2016-02|
+|v0.16.x|2016-03|
+|v0.17.x|2016-10|
+|v2.0.x|2017-07|
+|v2.1.x|2017-12|
+|v2.2.x|2018-05|
+|v2.3.x|2018-10|
+|v2.4.x|2019-03|
+|v2.5.x|2019-09|
