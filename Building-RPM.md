@@ -1,8 +1,3 @@
-# Building on RPM distributions (Fedora, CentOS / RHEL)
-* for more general information, see [building](./Building) first
-* for RPM packaging, see [packaging](./Packaging)
-* these instructions are valid for the current versions only, older `Python2` / `GTK2` builds require slightly different dependencies
-
 # Build requirements
 ```
 dnf install gcc gcc-c++ \
