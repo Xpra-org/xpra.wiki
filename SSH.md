@@ -29,7 +29,7 @@ The client can then connect to this port using ssh:
     xpra attach ssh://HOST:10000/
 
 This can be used to enable SSH connections to MS Windows servers. \
-Regular TCP sockets can also be upgraded to SSH. For details, see [#1920](../../issues/1920).
+Regular TCP sockets can also be upgraded to SSH. For details, see [#1920](../issues/1920).
 
 
 # Client
