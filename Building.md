@@ -4,7 +4,6 @@ Please refer to the instructions most appropriate for your build platform:
 * [Debian and Ubuntu](./Building-Debian)
 * [MS Windows](./Building-MSWindows)
 * [MacOS](./Building-MacOS)
-* [FreeBSD](./Building-FreeBSD)
 * [Others](./Building-Other)
 
 # Overview
