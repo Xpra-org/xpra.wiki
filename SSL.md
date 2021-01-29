@@ -33,7 +33,7 @@ Once a server is configured for `SSL` - usually by adding the `--ssl-cert` optio
 * `ssl`, obviously
 * `http` and `ws` (`websockets`) connections can be upgraded to `https` and `wss` (`secure websockets`)
 
-The same way, any `ws` sockets specified with `bind-ws` option can then be upgraded to `wss`.
+The same way, any `ws` sockets specified with the `bind-ws` option can then be upgraded to `wss`.
 
 This allows a single port to be used with multiple protocols (including also [SSH](./SSH)), which can more easily go through some firewalls and may be required by some network policies. Client certificates can also be used for authentication.
 
