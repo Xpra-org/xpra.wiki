@@ -6,14 +6,10 @@
 
 
 # Optional dependencies
-* install [TortoiseSVN](https://tortoisesvn.net/) to support SSH via plink
-* to build [NVENC](./NVENC) or NVFBC support:
-    * [CUDA](https://developer.nvidia.com/cuda-downloads)
-    * [visualstudio](https://visualstudio.microsoft.com/) or [visualstudio express](https://visualstudio.microsoft.com/vs/express/)
+* install [TortoiseSVN](https://tortoisesvn.net/) to support [SSH](./SSH) via PuTTY plink - if the default backend is not sufficient
+* to build [NVENC](./NVENC) or NVFBC support, install [CUDA](https://developer.nvidia.com/cuda-downloads) and [visualstudio](https://visualstudio.microsoft.com/) or [visualstudio express](https://visualstudio.microsoft.com/vs/express/)
 
-To be able to generate EXE packages:
-* install [verpatch](https://github.com/pavel-a/ddverpatch)
-* install [InnoSetup](http://www.jrsoftware.org/isinfo.php)
+To be able to generate EXE packages, install [verpatch](https://github.com/pavel-a/ddverpatch) and [InnoSetup](http://www.jrsoftware.org/isinfo.php).
 
 
 # Build
