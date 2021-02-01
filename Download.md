@@ -1,7 +1,7 @@
 ![Download](https://xpra.org/icons/download.png)
 
 Downloads are listed here for all the [supported platforms](./Platforms).\
-For most uses cases, you can install [any supported version](./Versions) on both client and server.
+For most use cases, you can install [any supported version](./Versions) on both client and server.
 
 # ![Authentication](https://xpra.org/icons/authentication.png) Signatures
 All the binary downloads are signed using the PGP key https://xpra.org/gpg.asc aka `F18AD6BB`, the key fingerprint is `C11C 0A4D F702 EDF6 C04F  458C 18AD B31C F18A D6BB`.
