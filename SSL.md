@@ -126,5 +126,5 @@ EOF
 ```
 The cadata can also be encoded using base64, which is more dense:
 ```
-python -c "import sys,base64;print(base64.b64encode(open(sys.argv[1]).read()))" ca.crt
+$ python -c 'import sys,base64;print("base64:"+(base64.b64encode(open(sys.argv[1], "rb").read()).decode()))' ca.crt
 ```
