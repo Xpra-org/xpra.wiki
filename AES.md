@@ -37,6 +37,7 @@ xpra attach tcp://$HOST:10000 --tcp-encryption=AES --tcp-encryption-keyfile=./ke
 ## keydata
 With newer versions, instead of using the `keyfile` option, it is also possible to inline the `keydata` value in the bind and attach strings:
 * `keydata=0x...` for hexadecimal encoded keys
+* `keydata=base64:...` for base64 encoded keys
 * `keydata=...` for plain text keys
 
 One major disadvantage is that the key data may be leaked in the process list.\
