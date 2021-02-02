@@ -8,11 +8,11 @@ The webcam is not forwarded by default unless the webcam command line option ena
 # Installation
 Clients only rely on [opencv](http://opencv.org/) and its python bindings.
 
-The server relies on a virtual video device, you must install the [v4l2loopback](https://github.com/umlaeute/v4l2loopback) kernel module from and load it:
-
+The server side is only supported on Linux. It relies on a virtual video device, you must install the [v4l2loopback](https://github.com/umlaeute/v4l2loopback) kernel module from and load it:
+```
     modprobe v4l2loopback devices=1 exclusive_caps=0
-
-Some distributions may load the module with the wrong setting: `exclusive_caps=1` (ie: Ubuntu, see [#1596](../issues/1596)
+```
+Some distributions may load the module with the wrong setting: `exclusive_caps=1` (ie: Ubuntu, see [#1596](../issues/1596))
 
 The user running the xpra session must be able to access the video devices (ie: usually requires adding the user to the `video` group)
 
@@ -27,7 +27,7 @@ You can enable the webcam from the client's system tray menu, or using the comma
 * only supported with Linux servers
 * work in progress, see [#1030](../issues/1030)
 * framerate is low
-* low resolution (hardcoded csc dependencies)
+* low resolution (hardcoded colorspace dependencies)
 * no support for multiple sessions per server..
 * limited detection of devices added or removed from the system
 * excessive bandwidth usage
