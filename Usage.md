@@ -1,5 +1,5 @@
-The examples below should work for the [current versions](./Versions).
-[the online manual](https://xpra.org/manual.html) is for the current development version, use `man xpra` to get the version corresponding to the version you have installed.
+The examples below should work for the [current versions](./Versions).\
+[The online manual](https://xpra.org/manual.html) is for the current development version, use `man xpra` to get the version corresponding to the version you have installed.
 
 # Simple [seamless](./Seamless) application forwarding
 This is how xpra is most often used.\
