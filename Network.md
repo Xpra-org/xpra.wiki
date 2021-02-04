@@ -29,7 +29,10 @@ xpra start --start=xterm --bind-tcp=0.0.0.0:10000
 ```
 xpra attach ws://localhost:10000/
 ```
-(or the same address can also be opened in a browser to use the HTML5 client)
+The same address (10000 here) can also be opened in a browser to use the HTML5 client:
+```
+xdg-open http://localhost:10000/
+```
 
 
 ## SSH with password file
@@ -40,7 +43,7 @@ xpra start --start=xterm --bind-ssh=0.0.0.0:10000,auth=file:filename=password.tx
 ```
 xpra attach ssh://localhost:10000/
 ```
-(the client should prompt for the password)
+The client will prompt for the password, as found in the `password.txt` file and not the regular shell account password.
 
 
 # Network Performance
