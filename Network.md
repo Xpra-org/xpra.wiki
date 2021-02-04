@@ -17,6 +17,7 @@ See also: [authentication](./Authentication), [encryption](./Encryption) and [mu
 |`vsock`|`bind-vsock`|Linux|host - guest virtual machines connections - see [#983](../issues/983)|
 
 `TCP` sockets can also be upgraded transparently to (`Secure`) `WebSocket`, `SSL`, `SSH` and `RFB`, so a single `TCP` port can support 6 different protocols automatically.\
+Unencrypted modes like plain-`TCP` and plain-`WebSocket` can also be secured with [AES](./AES).\
 All the sockets that can be accessed via a network connection (all but `vsock` and `named-pipe`) will usually be published via [multicast DNS](./Multicast-DNS). On Posix, `unix-domain-sockets` are exposed as `SSH` as we assume that a local SSH server is always available.
 
 
