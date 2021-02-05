@@ -30,22 +30,30 @@ This list is by no means exhaustive, but it should be enough to understand why t
 ----
 
 Some examples from IRC:
-    18:39 < flonash> hi there! I'm trying to setup xpra in a ubuntu 16.04 docker container, but the "start-desktop" command isn't available back then. What alternatives are there? Thanks so much for helping me with this!
-    19:52 < flonash> it was still giving v0.15.6 .. but it looks like the instructions in that link weren't as helpful as             
-    https://winswitch.org/downloads/debian-repository.html?dist_select=xenial which worked
-    19:53 < flonash> I'm now up and running!
+```
+18:39 < flonash> hi there! I'm trying to setup xpra in a ubuntu 16.04 docker container,
+      but the "start-desktop" command isn't available back then. What alternatives are there? Thanks so much for helping me with this!
+19:52 < flonash> it was still giving v0.15.6 ..
+      but it looks like the instructions in that link weren't as helpful as
+      https://winswitch.org/downloads/debian-repository.html?dist_select=xenial which worked
+19:53 < flonash> I'm now up and running!
 
-    18:54 < caffeineaddict> damn, default ubuntu version is `xpra v2.1.3-r17247M` ... brb upgrading that first
-    19:31 < caffeineaddict> <.< latest version of software makes it work ... who'da thunk
+18:54 < caffeineaddict> damn, default ubuntu version is `xpra v2.1.3-r17247M` ...
+      brb upgrading that first
+19:31 < caffeineaddict> <.< latest version of software makes it work ... who'da thunk
+```
 
-
-And many more..
+And many many more..
 
 
 ***
 
 
-Then the usage examples they are using at https://help.ubuntu.com/community/Xpra are out of date and wrong - don't do this:\
-`xpra start :7;DISPLAY=:7 firefox` should be `xpra start --start=firefox :7` \
-Do this instead:\
-`xpra start :7 --start=firefox`
+Then the usage examples they are using at https://help.ubuntu.com/community/Xpra are out of date and plain wrong - don't do this:
+```
+xpra start :7;DISPLAY=:7 firefox` should be `xpra start --start=firefox :7
+```
+Do this instead:
+```
+xpra start :7 --start=firefox
+```

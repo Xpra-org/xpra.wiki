@@ -85,17 +85,17 @@ The DEB repositories may require the "universe" repository source to be activate
 
 
 ### Step by step example for installing the stable repository on Ubuntu Focal Fossa:
-
-    DISTRO=focal
-    #install https support for apt (which may be installed already):
-    sudo apt-get update
-    sudo apt-get install apt-transport-https
-    # add Xpra GPG key
-    wget -q https://xpra.org/gpg.asc -O- | sudo apt-key add -
-    # add Xpra repository
-    sudo add-apt-repository "deb https://xpra.org/ $DISTRO main"
-    # install Xpra package
-    sudo apt-get update
-    sudo apt-get install xpra
-
+```
+DISTRO=focal
+#install https support for apt (which may be installed already):
+sudo apt-get update
+sudo apt-get install apt-transport-https
+# add Xpra GPG key
+wget -q https://xpra.org/gpg.asc -O- | sudo apt-key add -
+# add Xpra repository
+sudo add-apt-repository "deb https://xpra.org/ $DISTRO main"
+# install Xpra package
+sudo apt-get update
+sudo apt-get install xpra
+```
 For other distributions, simply change `DISTRO` to match your distribution name.

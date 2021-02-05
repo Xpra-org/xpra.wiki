@@ -19,4 +19,4 @@ See also: [list of currently supported versions of xpra](./Versions).
 ----
 
 For more details on just how dire the situation is, please see the [original version of this page](https://www.xpra.org/trac/wiki/Packaging/DistributionPackages)
-
+which used to keep track of severe issues in mode detail.

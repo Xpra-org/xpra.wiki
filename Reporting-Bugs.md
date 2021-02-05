@@ -30,8 +30,8 @@ Here is some information which is often relevant and should therefore be include
 * [please don't use pastebins](http://who-t.blogspot.com/2016/12/please-dont-use-pastebins-in-bugs.html)
 
 The best way to ensure that the information is clear and detailed is often to just paste the command lines used to get the information directly. ie: rather than saying "I have the latest version installed" (which by definition, changes all the time, varies depending the platform, architecture, distribution channel), paste something like this:
-
+```
     $ rpm -qa | grep xpra
     xpra-4.0.6-10.fc33.x86_64
-
-Obviously, the type of information needed varies depending on the type of bug - see [keyboard bugs](./Keyboard) for example.
+```
+Obviously, the type of information needed varies depending on the type of bug - see [keyboard bugs](../docs/features/Keyboard) for example.
