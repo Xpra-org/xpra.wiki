@@ -10,6 +10,8 @@ etc
 
 See also: [list of currently supported versions of xpra](./Versions).
 
+You can download the official packages [here](https://github.com/Xpra-org/xpra/wiki/Download).
+
 ----
 
 ### Specific Distributions
