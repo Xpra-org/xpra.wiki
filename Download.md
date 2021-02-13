@@ -49,8 +49,8 @@ Note: the beta repositories are supplemental ones so you must also enable the st
 * import the key key used for signing the packages:\
 `rpm --import https://xpra.org/gpg.asc`
 * download the chosen repository file (stable or beta) into `/etc/yum.repos.d` as root, ie:\
-Fedora: `cd /etc/yum.repos.d/;wget https://xpra.org/repos/Fedora/xpra.repo` \
-CentOS / RHEL: `cd /etc/yum.repos.d/;wget https://xpra.org/repos/CentOS/xpra.repo`
+Fedora: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo` \
+CentOS / RHEL: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/CentOS/xpra.repo`
 * `dnf install xpra`
 
 |Distribution|Stable Repository file|Beta Repository File|
