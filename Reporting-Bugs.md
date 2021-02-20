@@ -34,4 +34,4 @@ The best way to ensure that the information is clear and detailed is often to ju
     $ rpm -qa | grep xpra
     xpra-4.0.6-10.fc33.x86_64
 ```
-Obviously, the type of information needed varies depending on the type of bug - see [keyboard bugs](../docs/features/Keyboard) for example.
+Obviously, the type of information needed varies depending on the type of bug - see [keyboard bugs](https://github.com/Xpra-org/xpra/blob/master/docs/Features/Keyboard.md) for example.
