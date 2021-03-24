@@ -11,7 +11,7 @@ If possible, try another [operating system](./Platforms) or another client (ie: 
 
 The `xpra toolbox`, which is also accessible from the main launch screen, can be used both natively on the client or through an xpra session on the server. The test tools from this toolbox should run pretty much the same in both cases, comparing the results can be useful.
 
-[Debug Logging](../docs/Usage/Logging) is the most commonly used debugging technique, enable logging for the subsystem categories relevant to your problem.
+[Debug Logging](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Logging.md) is the most commonly used debugging technique, enable logging for the subsystem categories relevant to your problem.
 
 
 # Domain specific debugging
