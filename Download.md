@@ -35,6 +35,8 @@ The [Mac OSX downloads](https://xpra.org/dists/MacOS/) directory contains:
 
 These MacOS packages are *not notarized*, please see [Can't you just right click?](https://lapcatsoftware.com/articles/unsigned.html) for installation.
 
+If MacOS complains that the application is damaged, run: `sudo xattr -rd com.apple.quarantine /Applications/Xpra.app`
+
 The beta MacOS builds can be found here: https://xpra.org/beta/MacOS
 
 ***
