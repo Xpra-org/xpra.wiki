@@ -3,6 +3,11 @@
 Downloads are listed here for all the [supported platforms](./Platforms).\
 For most use cases, you can install [any supported version](./Versions) on both client and server.
 
+The source can be downloaded directly from https://github.com/Xpra-org/xpra, or using release snapshots:
+* [github releases](https://github.com/Xpra-org/xpra/releases)
+* [pypi releases](https://pypi.org/project/xpra/#history)
+* [xpra.org](https://xpra.org/src/)
+
 # ![Authentication](https://xpra.org/icons/authentication.png) Signatures
 All the binary downloads are signed using the PGP key https://xpra.org/gpg.asc aka `F18AD6BB`, the key fingerprint is `C11C 0A4D F702 EDF6 C04F  458C 18AD B31C F18A D6BB`.
 
