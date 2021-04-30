@@ -6,12 +6,12 @@ Please make sure to test the latest [supported version](./Versions) before [repo
 
 # ![Linux](https://xpra.org/icons/linux.png) Linux
 
-Distributions supported in all current [versions](./Versions):
+Distributions supported in the current [versions](./Versions):
 |Distribution|Releases|
 |------------|--------|
 |Fedora| 32+|
-|CentOS / RHEL|7.7 onwards|
-|Ubuntu|Xenial, Bionic, Focal, Groovy|
+|CentOS / RHEL|8 onwards|
+|Ubuntu|Bionic, Focal, Groovy|
 |Debian|Stretch, Buster, Bullseye|
 
 Legacy distributions supported in version 1.x LTS but no longer supported in version 2 onwards:
