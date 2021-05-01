@@ -1,6 +1,6 @@
 ![Ubuntu](https://xpra.org/icons/ubuntu.png)
 
-The problems with [distribution packages](./DistributionPackages) are well documented - not least of which shipping versions with serious security issues, but the spectrum of problems with the Ubuntu packages is so extreme that it deserves its own wiki page.
+The problems with [distribution packages](./Distribution-Packages) are well documented - not least of which shipping versions with serious security issues, but the spectrum of problems with the Ubuntu packages is so extreme that it deserves its own wiki page.
 
 _TLDR_: use [official packages](./Download) from https://xpra.org/ and things should just work.
 
