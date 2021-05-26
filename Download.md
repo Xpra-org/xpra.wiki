@@ -83,7 +83,7 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 |[Ubuntu Xenial Xerus](https://wiki.ubuntu.com/XenialXerus)|https://xpra.org/repos/xenial/xpra.list|https://xpra.org/repos/xenial/xpra-beta.list|
 |[Ubuntu Bionic Beaver](https://wiki.ubuntu.com/BionicBeaver)|https://xpra.org/repos/bionic/xpra.list|https://xpra.org/repos/bionic/xpra-beta.list|
 |[Ubuntu Focal Fossa](https://wiki.ubuntu.com/FocalFossa)|https://xpra.org/repos/focal/xpra.list|https://xpra.org/repos/focal/xpra-beta.list|
-|[Ubuntu Groovy Gorilla](https://releases.ubuntu.com/20.10/)|https://xpra.org/repos/groovy/xpra.list|https://xpra.org/repos/groovy/xpra-beta.list|
+|[Ubuntu Hirsute Hippo](https://releases.ubuntu.com/20.10/)|https://xpra.org/repos/hirsute/xpra.list|https://xpra.org/repos/hirsute/xpra-beta.list|
 
 The DEB repositories may require the "universe" repository source to be activated to get all the features.
 
