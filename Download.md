@@ -80,7 +80,6 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 |[Debian Stretch](https://wiki.debian.org/DebianStretch)|https://xpra.org/repos/stretch/xpra.list|https://xpra.org/repos/stretch/xpra-beta.list|
 |[Debian Buster](https://wiki.debian.org/DebianBuster)|https://xpra.org/repos/buster/xpra.list|https://xpra.org/repos/buster/xpra-beta.list|
 |[Debian Bullseye](https://wiki.debian.org/DebianBullseye)|https://xpra.org/repos/bullseye/xpra.list|https://xpra.org/repos/bullseye/xpra-beta.list|
-|[Ubuntu Xenial Xerus](https://wiki.ubuntu.com/XenialXerus)|https://xpra.org/repos/xenial/xpra.list|https://xpra.org/repos/xenial/xpra-beta.list|
 |[Ubuntu Bionic Beaver](https://wiki.ubuntu.com/BionicBeaver)|https://xpra.org/repos/bionic/xpra.list|https://xpra.org/repos/bionic/xpra-beta.list|
 |[Ubuntu Focal Fossa](https://wiki.ubuntu.com/FocalFossa)|https://xpra.org/repos/focal/xpra.list|https://xpra.org/repos/focal/xpra-beta.list|
 |[Ubuntu Hirsute Hippo](https://releases.ubuntu.com/20.10/)|https://xpra.org/repos/hirsute/xpra.list|https://xpra.org/repos/hirsute/xpra-beta.list|
