@@ -40,3 +40,21 @@ This table was generated on the 2020-01-17 when 3.0.5 was the latest LTS version
 |Gentoo        |​Stable   | ​2.2.2           |Dire: 2 years out of date!|
 |Gentoo        |​Testing  | ​3.0.2           |Missing some important fixes, dubious patches applied
 |​Arch          |n/a      | ​3.0.5           |Great: fully up to date|
+</details>
+
+<details>
+  <summary>1.0 release</summary>
+
+This table was generated on the 2017-03-18 when 1.0.4 was the latest LTS version available. (2.0 was released the day before)
+| Distribution | Variant | Version Shipped | Known Issues |
+| :----------- | :------ | :-------------- | :----------- |
+|Fedora        |24 and 25| ​1.0             |missing critical updates|
+|Ubuntu        |​Trusty aka 14.04| 0.12.3   |not a single fix applied in 3 years, dangerous|
+|Ubuntu	       |Xenial aka 16.04| ​0.15.8   |16 months without any fixes, based on a dead branch|
+|Debian        |​Jessie   |​0.14.10          |Awful: 2.5 years and 27 stable updates missing! Version no longer supported, includes known bugs, crashes and serious security vulnerabilities - dangerous!|
+|Debian        |​Jessie-backports|0.17.6    |Backports an EOL version!?|
+|Debian        |​Stretch  |0.17.6           |EOL version, known bugs and security vulnerabilities - do not use|
+|Gentoo        |​Stable	​ |1.0.3	           |Not too bad: 1 minor update behind|
+|Gentoo        |​Testing  |1.0.4            |Good: up to date!|
+|​Arch          |n/a      |2.0              |Great: most up to date|
+</details>
