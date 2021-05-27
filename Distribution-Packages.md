@@ -58,3 +58,23 @@ This table was generated on the 2017-03-18 when 1.0.4 was the latest LTS version
 |Gentoo        |​Testing  |1.0.4            |Good: up to date!|
 |​Arch          |n/a      |2.0              |Great: most up to date|
 </details>
+
+<details>
+  <summary>0.14 release</summary>
+
+This table was last updated 2015-12-28, when 0.15.10 was the latest version available. (0.14.33 for LTS branch).
+| Distribution | Variant | Version Shipped | Known Issues |
+| :----------- | :------ | :-------------- | :----------- |
+|Fedora        |21 and 22| ​0.15.9          | Up to date (0.15.10 in "testing" queue)|
+|Ubuntu        |​Precise aka 12.04|0.0.7.36 |Far too many to list - not a single bug fix applied in 4 years!|
+|Ubuntu        |​Trusty aka 13.04|0.12.3    |Far too many to list - not a single bug fix applied in 2 years, avoid|
+|Ubuntu        |​Vivid aka 15.04|0.14.10    |Awful: 23 stable updates missing! version no longer supported, known bugs including crashes and vulnerabilities - avoid!|
+|Debian        |​Squeeze Backports|0.3.11   |Fundamentally broken - do not use|
+|Debian        |​Wheezy   |0.3.11           |Fundamentally broken - do not use|
+|Debian        |​Wheezy-backports|0.14.10   |Awful: 23 stable updates missing! version no longer supported, known bugs including crashes and vulnerabilities - avoid!|
+|Debian        |​Jessie   |0.14.10	   |Awful: 23 stable updates missing! version no longer supported, known bugs including crashes and vulnerabilities - avoid!|
+|Debian        |​Jessie-backports|0.16.3    |Not too bad|
+|Gentoo        |​Stable   |0.15.6           |Not too bad: 4 minor updates behind|
+|Gentoo        |​Testing  |​0.15.9           |Good: only one minor update behind|
+|​Arch          |n/a      |​0.15.9           |Good: only one minor update behind|
+</details>
