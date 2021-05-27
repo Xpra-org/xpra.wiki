@@ -23,5 +23,20 @@ Debian's hand waving about backports is rightfully ignored here.
 
 ----
 
-For more details on just how dire the situation is, please see the [original version of this page](https://www.xpra.org/trac/wiki/Packaging/DistributionPackages)
-which used to keep track of severe issues in mode detail.
+# Proof
+
+<details>
+  <summary>3.0 release</summary>
+ 
+This table was generated on the 2020-01-17 when 3.0.5 was the latest LTS version available.
+| Distribution | Variant | Version Shipped | Known Issues |
+| :----------- | :------ | :-------------- | :----------- |
+|Fedora        |30 and 31| ​3.0.3           | OK: 3.0.5 in testing, their packaging unmercifully conflicts with the packages from xpra.org, also contains invalid and unnecessary dependencies|
+|Ubuntu        |​Xenial aka 16.04| ​0.15.8   | over 4 years without any fixes, many known bugs and security vulnerabilities - do not use, very dangerous, missing components, etc|
+|Ubuntu        |​Bionic aka 18.04| ​2.1.3    | 2.5 years without any fixes, numerous serious issues, dangerous|
+|Ubuntu        |​Eoan aka 19.10|	​2.4.3	   |buggy, 14 months without any fixes|
+|Debian        |​Buster   | ​2.4.3           |buggy, 14 months without any fixes|
+|Debian        |​Stretch  | ​0.17.6          |3.5 years out of date, many known bugs and security vulnerabilities - do not use, very dangerous, missing components, etc|
+|Gentoo        |​Stable   | ​2.2.2           |Dire: 2 years out of date!|
+|Gentoo        |​Testing  | ​3.0.2           |Missing some important fixes, dubious patches applied
+|​Arch          |n/a      | ​3.0.5           |Great: fully up to date|
