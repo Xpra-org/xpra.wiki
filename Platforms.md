@@ -14,7 +14,7 @@ Distributions supported in the current [versions](./Versions):
 |Ubuntu|Bionic, Focal, Groovy|
 |Debian|Stretch, Buster, Bullseye|
 
-Legacy distributions supported in version 1.x LTS but no longer supported in version 2 onwards:
+Legacy distributions which were supported in version 1.x LTS but which are no longer supported in version 2 onwards:
 |Distribution|Release|
 |------------|-------|
 |CentOS / RHEL|6.4 onwards|
