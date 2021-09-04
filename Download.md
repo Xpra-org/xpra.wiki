@@ -80,9 +80,12 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 |[Debian Stretch](https://wiki.debian.org/DebianStretch)|https://xpra.org/repos/stretch/xpra.list|https://xpra.org/repos/stretch/xpra-beta.list|
 |[Debian Buster](https://wiki.debian.org/DebianBuster)|https://xpra.org/repos/buster/xpra.list|https://xpra.org/repos/buster/xpra-beta.list|
 |[Debian Bullseye](https://wiki.debian.org/DebianBullseye)|https://xpra.org/repos/bullseye/xpra.list|https://xpra.org/repos/bullseye/xpra-beta.list|
+|[Debian Bookworm](https://www.debian.org/releases/bookworm/)|https://xpra.org/repos/bookworm/xpra.list|https://xpra.org/repos/bookworm/xpra-beta.list|
 |[Ubuntu Bionic Beaver](https://wiki.ubuntu.com/BionicBeaver)|https://xpra.org/repos/bionic/xpra.list|https://xpra.org/repos/bionic/xpra-beta.list|
 |[Ubuntu Focal Fossa](https://wiki.ubuntu.com/FocalFossa)|https://xpra.org/repos/focal/xpra.list|https://xpra.org/repos/focal/xpra-beta.list|
-|[Ubuntu Hirsute Hippo](https://releases.ubuntu.com/20.10/)|https://xpra.org/repos/hirsute/xpra.list|https://xpra.org/repos/hirsute/xpra-beta.list|
+|[Ubuntu Hirsute Hippo](https://releases.ubuntu.com/21.04/)|https://xpra.org/repos/hirsute/xpra.list|https://xpra.org/repos/hirsute/xpra-beta.list|
+|[Ubuntu Impish Indri](https://launchpad.net/ubuntu/impish)|https://xpra.org/repos/impish/xpra.list|https://xpra.org/repos/impish/xpra-beta.list|
+
 
 The DEB repositories may require the "universe" repository source to be activated to get all the features.
 
