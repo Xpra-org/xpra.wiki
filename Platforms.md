@@ -14,32 +14,22 @@ Distributions supported in the current [versions](./Versions):
 |Ubuntu|Bionic, Focal, Hirsute, Impish|
 |Debian|Stretch, Buster, Bullseye, Bookworm, Sid|
 
-Legacy distributions which were supported in version 1.x LTS but which are no longer supported in version 2 onwards:
-|Distribution|Release|
-|------------|-------|
-|CentOS / RHEL|6.4 onwards|
-|CentOS / RHEL|7.0, 7.1 and 7.2|
-|openSUSE|13.2|
-|Ubuntu|Precise and Trusty|
-|Debian|Wheezy and Jessie|
+## Architectures
+The Linux repositories contain builds for `x86_64` and `arm64`.
+`x86` builds should work without any issues but builds are not provided in the repositories.
 
 ***
 
 # ![Windows](https://xpra.org/icons/win32.png) Microsoft Windows
 
-|OS Version|Support Notes|
-|----------|-------------|
-|XP|v1.x LTS only|
-|Windows 7 |all|
-|Windows 8.x|all|
-|Windows 10|all|
+All current Microsoft Windows versions are supported: 7, 8.x, 10 and 11.
+But newer versions may not get regular testing on versions older than 10.
 
 ***
 
 # ![MacOS](https://xpra.org/icons/osx.png) MacOS
 |Xpra Version|Mac OS Version|
 |------------|--------------|
-|v1.x|10.5 onwards for DMG<br/>10.6.x onwards for the PKG installer|
 |v3.x|10.9 onwards|
 |v4.x|10.12.x onwards|
 
