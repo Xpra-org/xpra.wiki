@@ -15,7 +15,7 @@ Distributions supported in the current [versions](./Versions):
 |Debian|Stretch, Buster, Bullseye, Bookworm, Sid|
 
 ## Architectures
-The Linux repositories contain builds for `x86_64` and `arm64`.
+The Linux repositories contain builds for `x86_64` and `arm64`.  
 `x86` builds should work without any issues but builds are not provided in the repositories.
 
 ***
