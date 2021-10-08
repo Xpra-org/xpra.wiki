@@ -2,7 +2,6 @@
 There are 3 versions currently supported and one in development which you can [download](./Download) from the https://xpra.org/ repository:
 |Version|Details|Planned EOL Date|
 |:------|-------|----------------|
-|[v3.0.x](../../tree/v3.0.x)|old LTS stable version|2021|
 |[v3.1.x](../../tree/v3.1.x)|LTS+1 stable version|2022|
 |[v4.2.x](../../tree/v4.2.x)|short term stable version|Q4 2021|
 |[master](../../tree/)|the current development tree (will become 4.3)|TBC|
@@ -51,5 +50,6 @@ Do not use!
 |v2.3.x|2018-10|
 |v2.4.x|2019-03|
 |v2.5.x|2019-09|
+|v3.0.x|2021-10|
 |v4.0.x|2021-02|
 |v4.1.x|2021-05|
