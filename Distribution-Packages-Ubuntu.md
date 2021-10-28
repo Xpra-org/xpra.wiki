@@ -25,7 +25,7 @@ This list is by no means exhaustive, but it should be enough to understand why t
 * [Cannot get "Get started" to work](https://xpra.org/trac/ticket/1783#comment:5) (XUbuntu 16.04)
 * [workaround for buggy Debian / Ubuntu patch](../commit/d5dcf13a137ca9d58cf18d1479661b514f79aea8)
 * [#2190](../issues/2190) and [more packaging problems](../issues/2190)
-
+* [proxy processes not closing correctly](https://github.com/Xpra-org/xpra/issues/3327#issuecomment-953431989)
 
 ----
 
