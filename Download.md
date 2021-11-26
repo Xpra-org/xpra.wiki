@@ -69,6 +69,8 @@ The RPM repositories do not require any extra repositories to be added. \
 Should you wish to do so, you can also [build your own packages](./Building-RPM).
 
 ## ![Debian](https://xpra.org/icons/debian.png) for Debian based distributions:
+* ensure the SSL certificates are up to date:
+`sudo apt install ca-certificates`
 * import the key key used for signing the packages:\
 `wget -q https://xpra.org/gpg.asc -O- | sudo apt-key add -`
 * download the appropriate repository file (see table below) into  `/etc/apt/sources.list.d` as root:\
@@ -100,6 +102,7 @@ DISTRO=focal
 #install https support for apt (which may be installed already):
 sudo apt-get update
 sudo apt-get install apt-transport-https
+sudo apt install ca-certificates
 # add Xpra GPG key
 wget -q https://xpra.org/gpg.asc -O- | sudo apt-key add -
 # add Xpra repository
