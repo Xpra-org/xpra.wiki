@@ -1,10 +1,10 @@
 # Current Versions
-There are 3 versions currently supported and one in development which you can [download](./Download) from the https://xpra.org/ repository:
+There are 2 versions currently supported and one in development which you can [download](./Download) from the https://xpra.org/ repository:
 |Version|Details|Planned EOL Date|
 |:------|-------|----------------|
-|[v3.1.x](../../tree/v3.1.x)|LTS+1 stable version|2022|
-|[v4.2.x](../../tree/v4.2.x)|short term stable version|Q4 2021|
-|[master](../../tree/)|the current development tree (will become 4.3)|TBC|
+|[v3.1.x](../../tree/v3.1.x)|LTS+1 stable version, replaces 3.0.x|2022|
+|[v4.3.x](../../tree/v4.3.x)|short term stable version|Q2 2022|
+|[master](../../tree/)|the current development tree (will become 4.4)|TBC|
 
 New major versions are generally released at least once a year (more or less - when it is ready), followed by minor updates as needed.
 You can find some statistics on an older version of the project here: [openhub: xpra](https://www.openhub.net/p/xpra).
@@ -12,7 +12,7 @@ You can find some statistics on an older version of the project here: [openhub: 
 
 # Compatibility
 
-Versions older than 3.0 are **not** supported.
+Versions older than 3.1 are **not** supported.
 Some platforms are [no longer supported](./Platforms) since version 2.0.
 
 If your distributor ships an older version or an EOL version, you should complain to them for not updating a package with known bugs and serious vulnerabilities - more information here: [Distribution Packages](./Distribution-Packages)
@@ -50,6 +50,7 @@ Do not use!
 |v2.3.x|2018-10|
 |v2.4.x|2019-03|
 |v2.5.x|2019-09|
-|v3.0.x|2021-10|
+|v3.0.x|2021-10 (was LTS)|
 |v4.0.x|2021-02|
 |v4.1.x|2021-05|
+|v4.2.x|2021-12|
