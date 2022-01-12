@@ -13,7 +13,7 @@ The number one support request on the bug tracker, mailing list and IRC channel 
 This list is by no means exhaustive, but it should be enough to understand why the Ubuntu packages should be avoided (some of those issues are seriously debilitating):
 * [Why can't I start xpra on a remote host and connect to it?](https://lists.devloop.org.uk/pipermail/shifter-users/2019-December/002450.html) - Lubuntu 18.04
 * [xpra ubuntu html5 server problems](https://superuser.com/questions/1199110/) : html5 client is missing (also: [I could not get the example html5 client working..](https://github.com/mviereck/x11docker/issues/204#issuecomment-574943308))
-* tty permissions issues with [Xdummy](./Xdummy)
+* tty permissions issues with [Xdummy](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Xdummy.md)
 * [unable to start Xserver via ssh](https://bugs.launchpad.net/ubuntu/+source/xpra/+bug/1777753)
 * serious: [Ubuntu login screen hangs after installing xpra](https://superuser.com/questions/1222706/ubuntu-login-screen-hangs-after-installing-xpra/1265430#1265430)
 * [Ubuntu 16.04.2 cannot login after installing xpra](https://askubuntu.com/questions/930161/)
