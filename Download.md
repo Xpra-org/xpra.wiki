@@ -101,7 +101,7 @@ The DEB repositories may require the "universe" repository source to be activate
 DISTRO=focal
 #install https support for apt (which may be installed already):
 sudo apt-get update
-sudo apt-get install apt-transport-https
+sudo apt-get install apt-transport-https software-properties-common
 sudo apt install ca-certificates
 # add Xpra GPG key
 wget -q https://xpra.org/gpg.asc -O- | sudo apt-key add -
