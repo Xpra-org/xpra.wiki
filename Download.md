@@ -10,6 +10,7 @@ The source can be downloaded directly from https://github.com/Xpra-org/xpra, or 
 
 # ![Authentication](https://xpra.org/icons/authentication.png) Signatures
 All the binary downloads are signed using the PGP key https://xpra.org/gpg.asc aka `F18AD6BB`, the key fingerprint is `C11C 0A4D F702 EDF6 C04F  458C 18AD B31C F18A D6BB`.
+For rather [tedious reasons](https://github.com/Xpra-org/xpra/issues/3446), you may need to import two almost identical versions of this key to use the repositories on Debian systems.
 
 ***
 
@@ -53,8 +54,10 @@ Note: the beta repositories are supplemental ones so you must also enable the st
 
 
 ## ![RPM](https://xpra.org/icons/rpm.png) for RPM distributions:
-* import the key key used for signing the packages:\
-`rpm --import https://xpra.org/gpg.asc`
+* import the key used for signing the packages:\
+```shell
+rpm --import https://xpra.org/gpg.asc
+```
 * download the chosen repository file (stable or beta) into `/etc/yum.repos.d` as root, ie:\
 Fedora: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo` \
 CentOS / RHEL: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/CentOS/xpra.repo`
@@ -71,8 +74,11 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 ## ![Debian](https://xpra.org/icons/debian.png) for Debian based distributions:
 * ensure the SSL certificates are up to date:
 `sudo apt install ca-certificates`
-* import the key key used for signing the packages:\
-`wget -q https://xpra.org/gpg.asc -O- | sudo apt-key add -`
+* import the key key used for signing the packages (newer Debian releases require a newer key):
+```shell
+wget -q https://xpra.org/gpg-2022.asc -O- | sudo apt-key add -
+wget -q https://xpra.org/gpg-2018.asc -O- | sudo apt-key add -
+```
 * download the appropriate repository file (see table below) into  `/etc/apt/sources.list.d` as root:\
 `cd /etc/apt/sources.list.d;wget $REPOFILE`
 * then run `apt update;apt install xpra`
@@ -103,8 +109,9 @@ DISTRO=focal
 sudo apt-get update
 sudo apt-get install apt-transport-https software-properties-common
 sudo apt install ca-certificates
-# add Xpra GPG key
-wget -q https://xpra.org/gpg.asc -O- | sudo apt-key add -
+# add Xpra GPG key(s)
+wget -q https://xpra.org/gpg-2022.asc -O- | sudo apt-key add -
+wget -q https://xpra.org/gpg-2018.asc -O- | sudo apt-key add -
 # add Xpra repository
 sudo add-apt-repository "deb https://xpra.org/ $DISTRO main"
 # install Xpra package
