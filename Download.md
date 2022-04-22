@@ -79,6 +79,11 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 sudo wget -O "/usr/share/keyrings/gpg-2022.asc" https://xpra.org/gpg-2022.asc
 sudo wget -O "/usr/share/keyrings/gpg-2018.asc" https://xpra.org/gpg-2018.asc
 ```
+For older distributions:
+```shell
+wget -q https://xpra.org/gpg-2022.asc -O- | sudo apt-key add -
+wget -q https://xpra.org/gpg-2018.asc -O- | sudo apt-key add -
+```
 * download the appropriate repository file (see table below) into  `/etc/apt/sources.list.d` as root:\
 `cd /etc/apt/sources.list.d;wget $REPOFILE`
 * then run `apt update;apt install xpra`
