@@ -52,7 +52,7 @@ And many many more..
 
 Then the usage examples they are using at https://help.ubuntu.com/community/Xpra are out of date and plain wrong - don't do this:
 ```
-xpra start :7;DISPLAY=:7 firefox` should be `xpra start --start=firefox :7
+xpra start :7;DISPLAY=:7 firefox`
 ```
 Do this instead:
 ```
