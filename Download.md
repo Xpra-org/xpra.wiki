@@ -96,8 +96,8 @@ wget -q https://xpra.org/xpra-2018.gpg -O- | sudo apt-key add -
 |[Debian Bookworm](https://www.debian.org/releases/bookworm/)|https://xpra.org/repos/bookworm/xpra.list|https://xpra.org/repos/bookworm/xpra-beta.list|
 |[Ubuntu Bionic Beaver](https://wiki.ubuntu.com/BionicBeaver)|https://xpra.org/repos/bionic/xpra.list|https://xpra.org/repos/bionic/xpra-beta.list|
 |[Ubuntu Focal Fossa](https://wiki.ubuntu.com/FocalFossa)|https://xpra.org/repos/focal/xpra.list|https://xpra.org/repos/focal/xpra-beta.list|
-|[Ubuntu Hirsute Hippo](https://releases.ubuntu.com/21.04/)|https://xpra.org/repos/hirsute/xpra.list|https://xpra.org/repos/hirsute/xpra-beta.list|
 |[Ubuntu Impish Indri](https://launchpad.net/ubuntu/impish)|https://xpra.org/repos/impish/xpra.list|https://xpra.org/repos/impish/xpra-beta.list|
+|[Ubuntu Jammy Jellyfish](https://releases.ubuntu.com/22.04/)|https://xpra.org/repos/jammy/xpra.list|https://xpra.org/repos/jammy/xpra-beta.list|
 
 
 The DEB repositories may require the "universe" repository source to be activated to get all the features.
@@ -109,16 +109,19 @@ The DEB repositories may require the "universe" repository source to be activate
   <summary>Step by step example for installing the stable repository on Ubuntu Focal Fossa</summary>
 
 ```
-DISTRO=focal
+DISTRO=jammy
 #install https support for apt (which may be installed already):
 sudo apt-get update
 sudo apt-get install apt-transport-https software-properties-common
 sudo apt install ca-certificates
 # add Xpra GPG key(s)
-wget -q https://xpra.org/gpg-2022.asc -O- | sudo apt-key add -
-wget -q https://xpra.org/gpg-2018.asc -O- | sudo apt-key add -
+sudo wget -O "/usr/share/keyrings/xpra-2022.gpg" https://xpra.org/xpra-2022.gpg
+# older distributions may also need:
+# sudo wget -O "/usr/share/keyrings/xpra-2018.gpg" https://xpra.org/xpra-2018.gpg
 # add Xpra repository
-sudo add-apt-repository "deb https://xpra.org/ $DISTRO main"
+wget -O "/etc/apt/sources.list.d/xpra.list" https://xpra.org/repos/$DISTRO/xpra.list
+# optional beta channel:
+# wget -O "/etc/apt/sources.list.d/xpra-beta.list" https://xpra.org/repos/$DISTRO/xpra-beta.list
 # install Xpra package
 sudo apt-get update
 sudo apt-get install xpra
