@@ -106,7 +106,7 @@ The DEB repositories may require the "universe" repository source to be activate
 ***
 
 <details>
-  <summary>Step by step example for installing the stable repository on Ubuntu Focal Fossa</summary>
+  <summary>Step by step example for installing the stable repository on Ubuntu Jammy Jellyfish</summary>
 
 ```
 DISTRO=jammy
