@@ -9,7 +9,7 @@ Please make sure to test the latest [supported version](./Versions) before [repo
 Distributions supported in the current [versions](./Versions):
 |Distribution|Releases|
 |------------|--------|
-|Fedora| 34+|
+|Fedora| 35+|
 |CentOS / RHEL|8.x|
 |Ubuntu|Bionic, Focal, Jammy|
 |Debian|Stretch, Buster, Bullseye, Bookworm, Sid|
