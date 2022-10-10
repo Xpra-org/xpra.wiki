@@ -9,10 +9,10 @@ Please make sure to test the latest [supported version](./Versions) before [repo
 Distributions supported in the current [versions](./Versions):
 |Distribution|Releases|
 |------------|--------|
-|Fedora| 35+|
+|Fedora| 36+|
 |CentOS / RHEL|8.x|
-|Ubuntu|Bionic, Focal, Jammy|
-|Debian|Stretch, Buster, Bullseye, Bookworm, Sid|
+|Ubuntu|Bionic, Focal, Jammy, Kinetic|
+|Debian|Buster, Bullseye, Bookworm, Sid|
 
 ## Architectures
 The Linux repositories contain builds for `x86_64` and `arm64`.  
@@ -26,8 +26,8 @@ Both X11 and Wayland environments are supported, but Wayland clients do not yet 
 
 # ![Windows](https://xpra.org/icons/win32.png) Microsoft Windows
 
-All current Microsoft Windows versions are supported: 7, 8.x, 10 and 11.
-But newer versions may not get regular testing on versions older than 10.
+Only Microsoft Windows versions 10 and 11 are actively supported.  
+Windows 7 and Windows 8.x should also work.
 
 ***
 
