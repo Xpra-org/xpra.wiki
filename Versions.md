@@ -3,8 +3,8 @@ There are 2 versions currently supported and one in development which you can [d
 |Version|Details|Planned EOL Date|
 |:------|-------|----------------|
 |[v3.1.x](../../tree/v3.1.x)|LTS+1 stable version, replaces 3.0.x|2022|
-|[v4.3.x](../../tree/v4.3.x)|short term stable version|Q2 2022|
-|[master](../../tree/)|the current development tree (will become 4.4)|TBC|
+|[v4.4.x](../../tree/v4.4.x)|short term stable version|Q4 2022|
+|[master](../../tree/)|the current development tree (will become v5.0)|TBC|
 
 New major versions are generally released at least once a year (more or less - when it is ready), followed by minor updates as needed.
 You can find some statistics on an older version of the project here: [openhub: xpra](https://www.openhub.net/p/xpra).
@@ -54,3 +54,4 @@ Do not use!
 |v4.0.x|2021-02|
 |v4.1.x|2021-05|
 |v4.2.x|2021-12|
+|v4.3.x|2022-10|
