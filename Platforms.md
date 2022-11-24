@@ -10,7 +10,7 @@ Distributions supported in the current [versions](./Versions):
 |Distribution|Releases|
 |------------|--------|
 |Fedora| 36+|
-|CentOS / RHEL|8.x|
+|CentOS / RHEL|8.x and 9.x|
 |Ubuntu|Bionic, Focal, Jammy, Kinetic|
 |Debian|Buster, Bullseye, Bookworm, Sid|
 
