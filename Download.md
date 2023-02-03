@@ -92,7 +92,9 @@ sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/gpg.asc
 |[Ubuntu Bionic Beaver](https://wiki.ubuntu.com/BionicBeaver)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra-beta.sources)|
 |[Ubuntu Focal Fossa](https://wiki.ubuntu.com/FocalFossa)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra-beta.sources)|
 |[Ubuntu Jammy Jellyfish](https://releases.ubuntu.com/22.04/)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra-beta.sources)|
-|[Ubuntu Kinetic Kudu](https://launchpad.net/ubuntu/impish)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/kinetic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/kinetic/xpra-beta.sources)|
+|[Ubuntu Kinetic Kudu](https://launchpad.net/ubuntu/kinetic)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/kinetic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/kinetic/xpra-beta.sources)|
+|[Ubuntu Lunar Lobster](https://launchpad.net/ubuntu/lunar)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/lunar/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/lunar/xpra-beta.sources)|
+
 
 
 The DEB repositories may require the "universe" repository source to be activated to get all the features.  
