@@ -95,7 +95,7 @@ sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/gpg.asc
 |[Ubuntu Kinetic Kudu](https://launchpad.net/ubuntu/impish)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/kinetic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/kinetic/xpra-beta.sources)|
 
 
-The DEB repositories may require the "universe" repository source to be activated to get all the features. 
+The DEB repositories may require the "universe" repository source to be activated to get all the features.  
 (*) Distributions that do not provide a stable ABI should enabled the beta repository.
 
 
