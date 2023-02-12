@@ -74,7 +74,7 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 ## ![Debian](https://xpra.org/icons/debian.png) for Debian based distributions:
 * ensure the SSL certificates are up to date:
 `sudo apt install ca-certificates`
-* import the key key used for signing the packages (newer Debian releases require a newer key, a newer sources format, etc):
+* import the key used for signing the packages (newer Debian releases require a newer key, a newer sources format, etc):
 ```shell
 sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/gpg.asc
 ```
