@@ -87,18 +87,18 @@ sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/gpg.asc
 |[Debian Stretch](https://wiki.debian.org/DebianStretch)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/stretch/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/stretch/xpra-beta.sources)|
 |[Debian Buster](https://wiki.debian.org/DebianBuster)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/buster/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/buster/xpra-beta.sources)|
 |[Debian Bullseye](https://wiki.debian.org/DebianBullseye)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bullseye/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bullseye/xpra-beta.sources)|
-|[Debian Bookworm (*)](https://www.debian.org/releases/bookworm/)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra-beta.sources)|
-|[Debian Sid (*)](https://www.debian.org/releases/sid/)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/sid/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/sid/xpra-beta.sources)|
+|[Debian Bookworm](https://www.debian.org/releases/bookworm/)|use beta until released (*)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra-beta.sources)|
+|[Debian Sid](https://www.debian.org/releases/sid/)|use beta until released (*)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/sid/xpra-beta.sources)|
 |[Ubuntu Bionic Beaver](https://wiki.ubuntu.com/BionicBeaver)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra-beta.sources)|
 |[Ubuntu Focal Fossa](https://wiki.ubuntu.com/FocalFossa)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra-beta.sources)|
 |[Ubuntu Jammy Jellyfish](https://releases.ubuntu.com/22.04/)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra-beta.sources)|
 |[Ubuntu Kinetic Kudu](https://launchpad.net/ubuntu/kinetic)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/kinetic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/kinetic/xpra-beta.sources)|
-|[Ubuntu Lunar Lobster](https://launchpad.net/ubuntu/lunar)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/lunar/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/lunar/xpra-beta.sources)|
+|[Ubuntu Lunar Lobster](https://launchpad.net/ubuntu/lunar)|use beta until released (*)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/lunar/xpra-beta.sources)|
 
 
 
 The DEB repositories may require the "universe" repository source to be activated to get all the features.  
-(*) Distributions that do not provide a stable ABI should enabled the beta repository.
+(*) Distributions that do not provide a stable ABI should enable the beta repository.
 
 
 ***
