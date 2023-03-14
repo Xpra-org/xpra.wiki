@@ -115,9 +115,9 @@ sudo apt install ca-certificates
 # add xpra GPG key:
 sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/gpg.asc
 # add the xpra repository:
-wget -O "/etc/apt/sources.list.d/xpra.list" https://xpra.org/repos/$DISTRO/xpra.sources
+wget -O "/etc/apt/sources.list.d/xpra.sources" https://xpra.org/repos/$DISTRO/xpra.sources
 # add the optional beta channel:
-# wget -O "/etc/apt/sources.list.d/xpra-beta.list" https://xpra.org/repos/$DISTRO/xpra-beta.sources
+# wget -O "/etc/apt/sources.list.d/xpra-beta.sources" https://xpra.org/repos/$DISTRO/xpra-beta.sources
 # install the xpra package:
 sudo apt update
 sudo apt install xpra
