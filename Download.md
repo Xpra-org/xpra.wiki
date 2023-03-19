@@ -70,7 +70,7 @@ Fedora: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.r
 |[RedHat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)| use AlmaLinux repository | use AlmaLinux repository |
 |[CentOS](https://www.centos.org/)|https://xpra.org/repos/CentOS/xpra.repo|https://xpra.org/repos/CentOS/xpra-beta.repo|
 |[CentOS Stream](https://www.centos.org/)|https://xpra.org/repos/CentOS-Stream/xpra.repo|https://xpra.org/repos/CentOS-Stream/xpra-beta.repo|
-|[OracleLinux](https://www.oracle.com/linux/)|https://xpra.org/repos/oraclelinux/xpra.repo|https://xpra.org/repos/rockylinux/xpra-beta.repo|
+|[OracleLinux](https://www.oracle.com/linux/)|https://xpra.org/repos/oraclelinux/xpra.repo|https://xpra.org/repos/oraclelinux/xpra-beta.repo|
 
 
 Starting with version 5, the RPM packages depend [rpmfusion](https://rpmfusion.org/) packages for some codecs, RHEL and clones also depend on [EPEL](https://docs.fedoraproject.org/en-US/epel/) packages. \
