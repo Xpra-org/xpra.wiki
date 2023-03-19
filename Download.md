@@ -59,16 +59,21 @@ Note: the beta repositories are supplemental ones so you must also enable the st
 rpm --import https://xpra.org/gpg.asc
 ```
 * download the chosen repository file (stable or beta) into `/etc/yum.repos.d` as root, ie:\
-Fedora: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo` \
-CentOS / RHEL: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/CentOS/xpra.repo`
+Fedora: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo`
 * `dnf install xpra`
 
 |Distribution|Stable Repository file|Beta Repository File|
 |------------|---------------|--------------------|
 |[Fedora](https://getfedora.org/)|https://xpra.org/repos/Fedora/xpra.repo|https://xpra.org/repos/Fedora/xpra-beta.repo|
+|[AlmaLinux](https://almalinux.org/)|https://xpra.org/repos/almalinux/xpra.repo|https://xpra.org/repos/almalinux/xpra-beta.repo|
+|[RockyLinux](https://rockylinux.org/)|https://xpra.org/repos/rockylinux/xpra.repo|https://xpra.org/repos/rockylinux/xpra-beta.repo|
+|[RedHat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)| use AlmaLinux repository | use AlmaLinux repository |
 |[CentOS](https://www.centos.org/)|https://xpra.org/repos/CentOS/xpra.repo|https://xpra.org/repos/CentOS/xpra-beta.repo|
+|[CentOS Stream](https://www.centos.org/)|https://xpra.org/repos/CentOS-Stream/xpra.repo|https://xpra.org/repos/CentOS-Stream/xpra-beta.repo|
+|[OracleLinux](https://www.oracle.com/linux/)|https://xpra.org/repos/oraclelinux/xpra.repo|https://xpra.org/repos/rockylinux/xpra-beta.repo|
 
-The RPM repositories do not require any extra repositories to be added. \
+
+Starting with version 5, the RPM packages depend [rpmfusion](https://rpmfusion.org/) packages for some codecs, RHEL and clones also depend on [EPEL](https://docs.fedoraproject.org/en-US/epel/) packages. \
 Should you wish to do so, you can also [build your own packages](./Building-RPM).
 
 ## ![Debian](https://xpra.org/icons/debian.png) for Debian based distributions:
