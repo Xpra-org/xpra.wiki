@@ -64,13 +64,13 @@ Fedora: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.r
 
 |Distribution|Stable Repository file|Beta Repository File|
 |------------|---------------|--------------------|
-|[Fedora](https://getfedora.org/)|https://xpra.org/repos/Fedora/xpra.repo|https://xpra.org/repos/Fedora/xpra-beta.repo|
-|[AlmaLinux](https://almalinux.org/)|https://xpra.org/repos/almalinux/xpra.repo|https://xpra.org/repos/almalinux/xpra-beta.repo|
-|[RockyLinux](https://rockylinux.org/)|https://xpra.org/repos/rockylinux/xpra.repo|https://xpra.org/repos/rockylinux/xpra-beta.repo|
+|[Fedora](https://getfedora.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra-beta.repo)|
+|[AlmaLinux](https://almalinux.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra-beta.repo)|
+|[RockyLinux](https://rockylinux.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra-beta.repo)|
 |[RedHat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)| use AlmaLinux repository | use AlmaLinux repository |
-|[CentOS](https://www.centos.org/)|https://xpra.org/repos/CentOS/xpra.repo|https://xpra.org/repos/CentOS/xpra-beta.repo|
-|[CentOS Stream](https://www.centos.org/)|https://xpra.org/repos/CentOS-Stream/xpra.repo|https://xpra.org/repos/CentOS-Stream/xpra-beta.repo|
-|[OracleLinux](https://www.oracle.com/linux/)|https://xpra.org/repos/oraclelinux/xpra.repo|https://xpra.org/repos/oraclelinux/xpra-beta.repo|
+|[CentOS](https://www.centos.org/)| use AlmaLinux repository | use AlmaLinux repository |
+|[CentOS Stream](https://www.centos.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra-beta.repo)|
+|[OracleLinux](https://www.oracle.com/linux/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra-beta.repo)|
 
 
 Starting with version 5, the RPM packages depend [rpmfusion](https://rpmfusion.org/) packages for some codecs, RHEL and clones also depend on [EPEL](https://docs.fedoraproject.org/en-US/epel/) packages. \
