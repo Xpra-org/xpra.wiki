@@ -59,6 +59,7 @@ For slimmer installations, you may also want to use `apt`'s `--no-install-recomm
 * `xpra-client` - console clients: `xpra stop`, `xpra info`, etc
 * `xpra-client-gtk3` - the main client GUI for connecting to sessions: `xpra attach`, `xpra launcher`, etc
 * `xpra-server` - for starting sessions locally: `xpra start`, `xpra desktop`, `xpra shadow`, etc
+* `xpra-x11` - required for all X11 server session types (ie: `xpra start` and `xpra desktop`) and for X11 clients
 * `xpra-audio` - audio forwarding support for both client and server
 * `xpra-codecs` - core picture compression codecs
 * `xpra-codecs-nvidia` - extra proprietary NVidia codecs: `nvenc`, `nvjpeg`, `nvdec`, `nvfbc`, etc
