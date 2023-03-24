@@ -62,6 +62,7 @@ For slimmer installations, you may also want to use `apt`'s `--no-install-recomm
 * `xpra-x11` - required for all X11 server session types (ie: `xpra start` and `xpra desktop`) and for X11 clients
 * `xpra-audio` - audio forwarding support for both client and server
 * `xpra-codecs` - core picture compression codecs
+* `xpra-codecs-extras` - more video compression codecs with heavier footprint and / or licensing requirements
 * `xpra-codecs-nvidia` - extra proprietary NVidia codecs: `nvenc`, `nvjpeg`, `nvdec`, `nvfbc`, etc
 
 
