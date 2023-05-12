@@ -9,7 +9,7 @@ The source can be downloaded directly from https://github.com/Xpra-org/xpra, or 
 * [xpra.org](https://xpra.org/src/)
 
 # ![Authentication](https://xpra.org/icons/authentication.png) Signatures
-All the binary downloads are signed using the PGP key https://xpra.org/gpg.asc aka `F18AD6BB`, the key fingerprint is `C11C 0A4D F702 EDF6 C04F  458C 18AD B31C F18A D6BB`.
+All the binary downloads are signed using the PGP key https://xpra.org/xpra.asc aka `F18AD6BB`, the key fingerprint is `C11C 0A4D F702 EDF6 C04F  458C 18AD B31C F18A D6BB`.
 For rather [tedious reasons](https://github.com/Xpra-org/xpra/issues/3446), you may need to import two almost identical versions of this key to use the repositories on Debian systems.
 
 ***
@@ -72,7 +72,7 @@ For slimmer installations, you may also want to use `apt`'s `--no-install-recomm
 ## ![RPM](https://xpra.org/icons/rpm.png) for RPM distributions:
 * import the key used for signing the packages:\
 ```shell
-rpm --import https://xpra.org/gpg.asc
+rpm --import https://xpra.org/xpra.asc
 ```
 * download the chosen repository file (stable or beta) into `/etc/yum.repos.d` as root, ie:\
 Fedora: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo`
@@ -97,7 +97,7 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 `sudo apt install ca-certificates`
 * import the key used for signing the packages (newer Debian releases require a newer key, a newer sources format, etc):
 ```shell
-sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/gpg.asc
+sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/xpra.asc
 ```
 * download the appropriate repository file (see table below) into `/etc/apt/sources.list.d` as root:\
 `cd /etc/apt/sources.list.d;wget $REPOFILE`
@@ -134,7 +134,7 @@ sudo apt update
 sudo apt install apt-transport-https software-properties-common
 sudo apt install ca-certificates
 # add xpra GPG key:
-sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/gpg.asc
+sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/xpra.asc
 # add the xpra repository:
 wget -O "/etc/apt/sources.list.d/xpra.sources" https://xpra.org/repos/$DISTRO/xpra.sources
 # add the optional beta channel:
