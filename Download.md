@@ -127,21 +127,22 @@ The DEB repositories may require the "universe" repository source to be activate
 <details>
   <summary>Step by step example for installing the stable repository on Ubuntu Jammy Jellyfish</summary>
 
+Execute these commands as `root` (ie: using `sudo):
 ```shell
 DISTRO=jammy
 #install https support for apt (which may be installed already):
-sudo apt update
-sudo apt install apt-transport-https software-properties-common
-sudo apt install ca-certificates
+apt update
+apt install apt-transport-https software-properties-common
+apt install ca-certificates
 # add xpra GPG key:
-sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/xpra.asc
+wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/xpra.asc
 # add the xpra repository:
 wget -O "/etc/apt/sources.list.d/xpra.sources" https://xpra.org/repos/$DISTRO/xpra.sources
 # add the optional beta channel:
 # wget -O "/etc/apt/sources.list.d/xpra-beta.sources" https://xpra.org/repos/$DISTRO/xpra-beta.sources
 # install the xpra package:
-sudo apt update
-sudo apt install xpra
+apt update
+apt install xpra
 ```
 For other distributions, simply change `DISTRO` to match your distribution name.
 
