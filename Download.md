@@ -78,10 +78,10 @@ rpm --import https://xpra.org/xpra.asc
 Fedora: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo`
 * `dnf install xpra`
 
-|Distribution|Stable Repository file|Beta Repository File|
-|------------|---------------|--------------------|
+|Distribution|Stable Repository file|Beta Repository File|Extra Notes|
+|------------|---------------|--------------------|-----------------|
 |[Fedora](https://getfedora.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra-beta.repo)|
-|[AlmaLinux](https://almalinux.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra-beta.repo)|
+|[AlmaLinux](https://almalinux.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra-beta.repo)|enable crb:<br />`dnf config-manager --set-enabled crb`
 |[RockyLinux](https://rockylinux.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra-beta.repo)|
 |[RedHat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)| use AlmaLinux repository | use AlmaLinux repository |
 |[CentOS](https://www.centos.org/)| use AlmaLinux repository | use AlmaLinux repository |
