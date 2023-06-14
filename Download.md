@@ -94,14 +94,18 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 
 ## ![Debian](https://xpra.org/icons/debian.png) for Debian based distributions:
 * ensure the SSL certificates are up to date:
-`sudo apt install ca-certificates`
+  `sudo apt install ca-certificates`
 * import the key used for signing the packages (newer Debian releases require a newer key, a newer sources format, etc):
-```shell
-sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/xpra.asc
-```
+  ```shell
+  sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/xpra.asc
+  ```
+  * **N.B.**: For the `Beta Repository File`s, please use instead:
+    ```shell
+    sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/xpra-2023.asc
+    ```
 * download the appropriate repository file (see table below) into `/etc/apt/sources.list.d` as root:\
-`cd /etc/apt/sources.list.d;wget $REPOFILE`
-* then run `apt update;apt install xpra`
+  `cd /etc/apt/sources.list.d ; wget $REPOFILE`
+* then run `apt update ; apt install xpra`
 
 |Distribution|Stable Repository file|Beta Repository File|
 |:-----------|:--------------|:-------------------|
