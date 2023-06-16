@@ -70,12 +70,11 @@ For slimmer installations, you may also want to use `apt`'s `--no-install-recomm
 
 
 ## ![RPM](https://xpra.org/icons/rpm.png) for RPM distributions:
-* import the key used for signing the packages:\
+* download the chosen repository file (stable or beta) into `/etc/yum.repos.d` as root, ie: for
+Fedora:
 ```shell
-rpm --import https://xpra.org/xpra.asc
+wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo
 ```
-* download the chosen repository file (stable or beta) into `/etc/yum.repos.d` as root, ie:\
-Fedora: `wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo`
 * `dnf install xpra`
 
 |Distribution|Stable Repository file|Beta Repository File|Extra Notes|
