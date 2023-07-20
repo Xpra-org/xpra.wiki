@@ -80,15 +80,16 @@ wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo
 |Distribution|Stable Repository file|Beta Repository File|Extra Notes|
 |------------|---------------|--------------------|-----------------|
 |[Fedora](https://getfedora.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra-beta.repo)|
-|[AlmaLinux](https://almalinux.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra-beta.repo)|enable crb:<br />`dnf config-manager --set-enabled crb`
-|[RockyLinux](https://rockylinux.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra-beta.repo)|
+|[AlmaLinux](https://almalinux.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra-beta.repo)|enable `crb` and `EPEL`|
+|[RockyLinux](https://rockylinux.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra-beta.repo)| enable `crb` and `EPEL`|
 |[RedHat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)| use AlmaLinux repository | use AlmaLinux repository |
 |[CentOS](https://www.centos.org/)| use AlmaLinux repository | use AlmaLinux repository |
 |[CentOS Stream](https://www.centos.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra-beta.repo)|
 |[OracleLinux](https://www.oracle.com/linux/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra-beta.repo)|
 
 
-Starting with version 5, the RPM packages depend [rpmfusion](https://rpmfusion.org/) packages for some codecs, RHEL and clones also depend on [EPEL](https://docs.fedoraproject.org/en-US/epel/) packages. \
+Starting with version 5, the RPM packages depend [rpmfusion](https://rpmfusion.org/) packages for some codecs, RHEL and clones also depend on [EPEL](https://docs.fedoraproject.org/en-US/epel/) packages.  
+To enable crb: `dnf config-manager --set-enabled crb`  
 Should you wish to do so, you can also [build your own packages](./Building-RPM).
 
 ## ![Debian](https://xpra.org/icons/debian.png) for Debian based distributions:
