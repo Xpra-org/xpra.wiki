@@ -118,6 +118,7 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 |[Ubuntu Jammy Jellyfish](https://releases.ubuntu.com/22.04/)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra-beta.sources)|
 |[Ubuntu Kinetic Kudu](https://launchpad.net/ubuntu/kinetic)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/kinetic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/kinetic/xpra-beta.sources)|
 |[Ubuntu Lunar Lobster](https://launchpad.net/ubuntu/lunar)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/lunar/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/lunar/xpra-beta.sources)|
+|Ubuntu Mantic Minotaur|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra-beta.sources)|
 
 
 
