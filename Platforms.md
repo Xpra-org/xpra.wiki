@@ -39,7 +39,7 @@ Windows 7 and Windows 8.x should also work.
 
 The application is *not* notarized ([#2441](../../issues/2441) - [workaround](https://lapcatsoftware.com/articles/unsigned.html))
 
-Binary builds are `x86_64` only, generating native `arm64` builds would require purchasing new hardware.
+Binary builds are `x86_64` only, some `arm64` builds are available but untested due to lack of hardware.
 
 ***
 
