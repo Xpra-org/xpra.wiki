@@ -15,7 +15,7 @@ Distributions supported in the current [versions](./Versions):
 |Debian|Buster, Bullseye, Bookworm, Trixie, Sid|
 
 ## Architectures
-The Linux repositories contain builds for `x86_64` and `arm64`.  
+The Linux repositories contain builds for `x86_64`, `arm64` and a few [riscv64](https://github.com/Xpra-org/xpra/issues/3936).  
 `x86` builds should work without any issues but builds are not provided in the repositories.
 
 ## Desktop Environments
