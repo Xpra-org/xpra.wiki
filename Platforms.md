@@ -9,10 +9,10 @@ Please make sure to test the latest [supported version](./Versions) before [repo
 Distributions supported in the current [versions](./Versions):
 |Distribution|Releases|
 |------------|--------|
-|Fedora| 36+|
-|CentOS / RHEL|8.x and 9.x|
-|Ubuntu|Bionic, Focal, Jammy, Kinetic|
-|Debian|Buster, Bullseye, Bookworm, Sid|
+|Fedora| 37+|
+|CentOS / RHEL / AlmaLinux / OracleLinux / RockyLinux|8.x and 9.x|
+|Ubuntu|Bionic, Focal, Jammy, Lunar|
+|Debian|Buster, Bullseye, Bookworm, Trixie, Sid|
 
 ## Architectures
 The Linux repositories contain builds for `x86_64` and `arm64`.  
