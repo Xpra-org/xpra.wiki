@@ -37,8 +37,7 @@ Only Microsoft Windows versions 10 and 11 are actively supported.
 Windows 7 and Windows 8.x should also work.
 
 ***
-
-# ![MacOS](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/osx.png) MacOS
+# ![MacOS](https://raw.githubusercontent.com/Xpra-org/xpra/master/docs/images/icons/osx.png) MacOS
 |Xpra Version|Mac OS Version|
 |------------|--------------|
 |v3.x|10.9 onwards|
