@@ -2,11 +2,11 @@
 There are 2 versions currently supported and one in development which you can [download](./Download) from the https://xpra.org/ repository:
 |Version|Details|Planned EOL Date|
 |:------|-------|----------------|
-|[v3.1.x](../../tree/v3.1.x)|LTS+1 stable version, replaces 3.0.x|2022|
-|[v4.4.x](../../tree/v4.4.x)|short term stable version|Q4 2022|
-|[master](../../tree/)|the current development tree (will become v5.0)|TBC|
+|[v3.1.x](../../tree/v3.1.x)|LTS+1 stable version, replaces 3.0.x|2023|
+|[v5.x](../../tree/v5.x)|LTS version|2026|
+|[master](../../tree/)|the current development tree (will become v6.0)|TBC|
 
-New major versions are generally released at least once a year (more or less - when it is ready), followed by minor updates as needed.
+New major versions are generally released at least once a year (more or less - when it is ready), followed by minor updates as needed.  
 You can find some statistics on an older version of the project here: [openhub: xpra](https://www.openhub.net/p/xpra).
 
 
@@ -22,7 +22,8 @@ If your distributor ships an older version or an EOL version, you should complai
 
 
 You can mix versions between the clients and servers, as long as they are reasonably up to date.
-Both versions 3.x and 4.x are compatible with all versions since 1.0.
+Versions 5.x is compatible with all versions since v3.1.  
+Version 6 drops compatibility with versions older than 5.
 
 
 # Binaries
