@@ -3,6 +3,13 @@ The only architectures officially tested and supported are `i686` and `x86_64`, 
 
 Please make sure to test the latest [supported version](./Versions) before [reporting bugs](./Reporting-Bugs), you can [download it here](./Download).
 
+# ![Python](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/python.png) Python
+|Branch|Python Versions Supported|
+|------------|--------|
+|v3.1.x|2.7, 3.4+|
+|v5.x|[3.6+](https://github.com/Xpra-org/xpra/issues/3592)|
+|v6.x|[3.10+](https://github.com/Xpra-org/xpra/issues/3930)|
+
 
 # ![Linux](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/linux.png) Linux
 
