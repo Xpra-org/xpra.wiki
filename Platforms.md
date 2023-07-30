@@ -4,7 +4,7 @@ The only architectures officially tested and supported are `i686` and `x86_64`, 
 Please make sure to test the latest [supported version](./Versions) before [reporting bugs](./Reporting-Bugs), you can [download it here](./Download).
 
 
-# ![Linux](https://xpra.org/icons/linux.png) Linux
+# ![Linux](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/linux.png) Linux
 
 Distributions supported in the current [versions](./Versions):
 |Distribution|Releases|
@@ -24,14 +24,14 @@ Both X11 and Wayland environments are supported, but Wayland clients do not yet 
 
 ***
 
-# ![Windows](https://xpra.org/icons/win32.png) Microsoft Windows
+# ![Windows](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/win32.png) Microsoft Windows
 
 Only Microsoft Windows versions 10 and 11 are actively supported.  
 Windows 7 and Windows 8.x should also work.
 
 ***
 
-# ![MacOS](https://xpra.org/icons/osx.png) MacOS
+# ![MacOS](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/osx.png) MacOS
 |Xpra Version|Mac OS Version|
 |------------|--------------|
 |v3.x|10.9 onwards|
@@ -43,7 +43,7 @@ Binary builds are `x86_64` only, some `arm64` builds are available but untested 
 
 ***
 
-# ![BSD](https://xpra.org/icons/freebsd.png) BSD
+# ![BSD](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/freebsd.png) BSD
 
 All BSD variants should work, but are not regularly tested.
 
