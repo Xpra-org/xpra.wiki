@@ -59,7 +59,7 @@ Note: the beta repositories are supplemental ones so you must also enable the st
 Installing `xpra` using your package manager should install the client and server components as well as most picture codecs and audio support.  
 For slimmer installations, you may also want to use `apt`'s `--no-install-recommends` or `dnf`'s `--setopt=install_weak_deps=False` and select individual xpra sub-packages:
 |Package|Details|
-|------------|---------------|
+|---------------------|---------------|
 |`xpra-filesystem`|this package contains configuration files and is independent of the python version<br/>See [multiple python targets](https://github.com/Xpra-org/xpra/issues/3945) (version 6 onwards)|
 |`xpra-common`|this package is required by all the other sub-packages|
 |`xpra-client`|console clients: `xpra stop`, `xpra info`, etc|
