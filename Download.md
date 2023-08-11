@@ -102,10 +102,7 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
   ```shell
   sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/xpra.asc
   ```
-  * **N.B.**: For the `Beta Repository File`s, please use instead:
-    ```shell
-    sudo wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/xpra-2023.asc
-    ```
+  (if the file already exists, you may [hit some problems](https://github.com/orgs/Xpra-org/discussions/3960#discussioncomment-6703203) )
 * download the appropriate repository file (see table below) into `/etc/apt/sources.list.d` as root:\
   `cd /etc/apt/sources.list.d ; wget $REPOFILE`
 * then run `apt update ; apt install xpra`
