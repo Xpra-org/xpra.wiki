@@ -58,15 +58,18 @@ Note: the beta repositories are supplemental ones so you must also enable the st
 ## Sub-packages
 Installing `xpra` using your package manager should install the client and server components as well as most picture codecs and audio support.  
 For slimmer installations, you may also want to use `apt`'s `--no-install-recommends` or `dnf`'s `--setopt=install_weak_deps=False` and select individual xpra sub-packages:
-* `xpra-common` - this package is required by all the other sub-packages
-* `xpra-client` - console clients: `xpra stop`, `xpra info`, etc
-* `xpra-client-gtk3` - the main client GUI for connecting to sessions: `xpra attach`, `xpra launcher`, etc
-* `xpra-server` - for starting sessions locally: `xpra start`, `xpra desktop`, `xpra shadow`, etc
-* `xpra-x11` - required for all X11 server session types (ie: `xpra start` and `xpra desktop`) and for X11 clients
-* `xpra-audio` - audio forwarding support for both client and server
-* `xpra-codecs` - core picture compression codecs
-* `xpra-codecs-extras` - more video compression codecs with heavier footprint and / or licensing requirements
-* `xpra-codecs-nvidia` - extra proprietary NVidia codecs: `nvenc`, `nvjpeg`, `nvdec`, `nvfbc`, etc
+|Package|Details|
+|------------|---------------|
+|`xpra-filesystem`|this package contains configuration files and is independent of the python version<br/>See [multiple python targets](https://github.com/Xpra-org/xpra/issues/3945) (version 6 onwards)|
+|`xpra-common`|this package is required by all the other sub-packages|
+|`xpra-client`|console clients: `xpra stop`, `xpra info`, etc|
+|`xpra-client-gtk3`|the main client GUI for connecting to sessions: `xpra attach`, `xpra launcher`, etc|
+|`xpra-server`|for starting sessions locally: `xpra start`, `xpra desktop`, `xpra shadow`, etc|
+|`xpra-x11`|required for all X11 server session types (ie: `xpra start` and `xpra desktop`) and for X11 clients|
+|`xpra-audio`|audio forwarding support for both client and server|
+|`xpra-codecs`|core picture compression codecs|
+|`xpra-codecs-extras`|more video compression codecs with heavier footprint and / or licensing requirements|
+|`xpra-codecs-nvidia`|extra proprietary NVidia codecs: `nvenc`, `nvjpeg`, `nvdec`, `nvfbc`, etc|
 
 
 ## ![RPM](https://xpra.org/icons/rpm.png) for RPM distributions:
