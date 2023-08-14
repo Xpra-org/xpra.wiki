@@ -5,6 +5,8 @@ If you have not read it yet, please take a moment to skim through [Smart Questio
 
 Please consider using the builtin bug reporting tool which can be accessed from the system tray menu, using the `Alt+Shift+F3` key shortcut, or launched separately using the subcommand: `xpra bug-report`. On MS Windows, you can also run `Bug_Report.exe`.
 
+Ideally, include a [minimal reproducible example](https://stackoverflow.com/help/minimal-reproducible-example).
+
 # Generic guidelines
 Here is some information which is often relevant and should therefore be included in most tickets to save time:
 * what operating system is used on both the client and server, including the full version details
