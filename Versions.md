@@ -1,5 +1,5 @@
 # Current Versions
-There are usually 1 or 2 versions supported concurrently and one in development which you can [download](./Download) from the https://xpra.org/ repository:
+There are usually 2 versions supported concurrently and one in development which you can [download](./Download) from the [github repository](https://github.com/Xpra-org/xpra):
 |Version|Details|Planned EOL Date|
 |:------|-------|----------------|
 |[v5.x](../../tree/v5.x)|LTS version|2026|
