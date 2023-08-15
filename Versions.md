@@ -37,7 +37,9 @@ More download information here: [downloads](./Download)
 
 # Unsupported Versions
 
-Do not use!
+<details>
+  <summary>Do not use!</summary>
+
 |Version|EOL Date|
 |-------|--------|
 |v0.14.x LTS|2017-01|
@@ -58,3 +60,4 @@ Do not use!
 |v4.2.x|2021-12|
 |v4.3.x|2022-10|
 |v4.4.x|2023-08|
+</details>
