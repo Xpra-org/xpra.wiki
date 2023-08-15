@@ -11,8 +11,9 @@ You can find some statistics on an older version of the project here: [openhub: 
 
 # Compatibility
 
-Versions older than 5.0 are **no longer** supported.
-[Some platforms](./Platforms) have more restricted support.
+Versions older than 5.0 are **no longer** supported.  
+[Some platforms](./Platforms) have more restricted support.  
+The [html5 client](https://github.com/Xpra-org/xpra-html5) is compatible with all currently supported versions.
 
 If your distributor ships an older version or an EOL version, you should complain to them for not updating a package with known bugs and serious vulnerabilities - more information here: [Distribution Packages](./Distribution-Packages)
 
@@ -20,7 +21,7 @@ If your distributor ships an older version or an EOL version, you should complai
 ***
 
 
-You can mix versions between the clients and servers, as long as they are reasonably up to date.
+You can mix versions between the clients and servers, as long as they are reasonably up to date.  
 Versions 5.x are compatible with all versions since v3.1.  
 Version 6 drops compatibility with versions older than 5.
 
