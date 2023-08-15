@@ -1,8 +1,7 @@
 # Current Versions
-There are 2 versions currently supported and one in development which you can [download](./Download) from the https://xpra.org/ repository:
+There are usually 1 or 2 versions supported concurrently and one in development which you can [download](./Download) from the https://xpra.org/ repository:
 |Version|Details|Planned EOL Date|
 |:------|-------|----------------|
-|[v3.1.x](../../tree/v3.1.x)|LTS+1 stable version, replaces 3.0.x|2023|
 |[v5.x](../../tree/v5.x)|LTS version|2026|
 |[master](../../tree/)|the current development tree (will become v6.0)|TBC|
 
@@ -12,8 +11,8 @@ You can find some statistics on an older version of the project here: [openhub: 
 
 # Compatibility
 
-Versions older than 3.1 are **not** supported.
-Some platforms are [no longer supported](./Platforms) since version 2.0.
+Versions older than 5.0 are **no longer** supported.
+[Some platforms](./Platforms) have more restricted support.
 
 If your distributor ships an older version or an EOL version, you should complain to them for not updating a package with known bugs and serious vulnerabilities - more information here: [Distribution Packages](./Distribution-Packages)
 
@@ -22,7 +21,7 @@ If your distributor ships an older version or an EOL version, you should complai
 
 
 You can mix versions between the clients and servers, as long as they are reasonably up to date.
-Versions 5.x is compatible with all versions since v3.1.  
+Versions 5.x are compatible with all versions since v3.1.  
 Version 6 drops compatibility with versions older than 5.
 
 
@@ -56,3 +55,4 @@ Do not use!
 |v4.1.x|2021-05|
 |v4.2.x|2021-12|
 |v4.3.x|2022-10|
+|v4.4.x|2023-08|
