@@ -23,9 +23,10 @@
 |Others|all|3|
 
 Notes:
-* EOL platforms are not supported
+* EOL platforms are not supported at all
+* all types of manual, downstream or third party builds are tier-3
 * the NVidia codecs are only supported for tier-1
-* please make sure to test the latest [supported version](./Versions) before [reporting bugs](./Reporting-Bugs), you can [download it here](./Download).
+* please make sure to test the latest [supported version](./Versions) before [reporting bugs](./Reporting-Bugs), you can [download it here](./Download)
 
 # ![Python](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/python.png) Python
 |Branch|Python Versions Supported|
