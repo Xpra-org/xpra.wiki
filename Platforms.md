@@ -11,15 +11,14 @@
 |Platform|Architectures|Tier|
 |------------|--------|-----|
 |All|32-bit|3|
-|MS Windows 10 and later|`x86_64`|1|
+|MS Windows 10 and 11|`x86_64`|1|
 |Fedora & RHEL|`x86_64`|1|
 |Fedora & RHEL|`arm64`|2|
 |Fedora & RHEL|`riscv64`|3|
 |Debian & Ubuntu|`x86_64`|2|
 |Debian & Ubuntu|`arm64`|3|
 |Debian & Ubuntu|`riscv64`|3|
-|MacOS|`x86_64`|2|
-|MacOS|`arm64`|2|
+|MacOS 12 and later|`x86_64` and `arm64`|2|
 |Others|all|3|
 
 Notes:
@@ -45,12 +44,12 @@ Installations that do not use the default desktop environment belong in tier-3.
 # ![Windows](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/win32.png) Microsoft Windows
 
 Only Microsoft Windows versions 10 and 11 are actively supported.  
-Windows 7 and Windows 8.x should also work.
+Windows 7 and Windows 8.x should also work, as well as Windows Server editions.
 
 ***
 # ![MacOS](https://raw.githubusercontent.com/Xpra-org/xpra/master/docs/images/icons/osx.png) MacOS
 
-* requires MacOS version 10.12.x (aka Sierra) or later
+* requires MacOS version 12.x (aka Monterey) or later
 * the application is *not* notarized ([#2441](../../issues/2441) - [workaround](https://lapcatsoftware.com/articles/unsigned.html))
 
 ***
