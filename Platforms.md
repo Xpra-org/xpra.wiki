@@ -17,7 +17,7 @@
 |MacOS 12 and later|`x86_64` and `arm64`|2|
 |Everything else|all|3|
 
-Examples for _Everything else_: all 32-bit builds, Debian & Ubuntu on `arm64` or `riscv64`, Fedora & RHEL on `riscv64`, etc..
+Common examples for _"Everything else"_: all 32-bit builds, Debian & Ubuntu on `arm64` or `riscv64`, Fedora & RHEL on `riscv64`, etc..
 
 Notes:
 * EOL platforms are not supported at all
