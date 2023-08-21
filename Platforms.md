@@ -24,6 +24,7 @@ Notes:
 * all types of manual, downstream or third party builds are tier-3
 * the NVidia codecs are only supported for tier-1
 * please make sure to test the latest [supported version](./Versions) before [reporting bugs](./Reporting-Bugs), you can [download it here](./Download)
+* all proprietary applications are tier-3
 
 # ![Python](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/python.png) Python
 |Branch|Python Versions Supported|
