@@ -10,16 +10,14 @@
 
 |Platform|Architectures|Tier|
 |------------|--------|-----|
-|All|32-bit|3|
 |MS Windows 10 and 11|`x86_64`|1|
-|Fedora & RHEL|`x86_64`|1|
-|Fedora & RHEL|`arm64`|2|
-|Fedora & RHEL|`riscv64`|3|
+|Fedora & RHEL 8/9|`x86_64`|1|
+|Fedora & RHEL 8/9|`arm64`|2|
 |Debian & Ubuntu|`x86_64`|2|
-|Debian & Ubuntu|`arm64`|3|
-|Debian & Ubuntu|`riscv64`|3|
 |MacOS 12 and later|`x86_64` and `arm64`|2|
-|Others|all|3|
+|Everything else|all|3|
+
+Examples for _Everything else_: all 32-bit builds, Debian & Ubuntu on `arm64` or `riscv64`, Fedora & RHEL on `riscv64`, etc..
 
 Notes:
 * EOL platforms are not supported at all
