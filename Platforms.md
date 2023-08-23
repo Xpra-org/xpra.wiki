@@ -21,7 +21,7 @@ Common examples for _"Everything else"_: all 32-bit builds, Debian & Ubuntu on `
 
 Notes:
 * EOL platforms are not supported at all
-* all types of manual, downstream or third party builds are tier-3
+* all types of manual, [downstream or third party builds](https://github.com/Xpra-org/xpra/wiki/Distribution-Packages) are tier-3
 * the NVidia codecs are only supported for tier-1
 * please make sure to test the latest [supported version](./Versions) before [reporting bugs](./Reporting-Bugs), you can [download it here](./Download)
 * all proprietary applications are tier-3
