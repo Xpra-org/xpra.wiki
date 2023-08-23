@@ -13,11 +13,11 @@
 |MS Windows 10 and 11|`x86_64`|1|
 |Fedora & RHEL 8/9|`x86_64`|1|
 |Fedora & RHEL 8/9|`arm64`|2|
-|Debian & Ubuntu|`x86_64`|2|
+|Debian & Ubuntu clients|`x86_64`|2|
 |MacOS 12 and later|`x86_64` and `arm64`|2|
 |Everything else|all|3|
 
-Common examples for _"Everything else"_: all 32-bit builds, Debian & Ubuntu on `arm64` or `riscv64`, Fedora & RHEL on `riscv64`, etc..
+Common examples for _"Everything else"_: all 32-bit builds, architectures not listed above (ie: `arm64` and `riscv64` on other platforms), servers running on Debian & Ubuntu, etc..
 
 Notes:
 * EOL platforms are not supported at all
