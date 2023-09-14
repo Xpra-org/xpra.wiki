@@ -117,7 +117,7 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 |[Ubuntu Focal Fossa](https://wiki.ubuntu.com/FocalFossa)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra-beta.sources)|
 |[Ubuntu Jammy Jellyfish](https://releases.ubuntu.com/22.04/)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra-beta.sources)|
 |[Ubuntu Lunar Lobster](https://launchpad.net/ubuntu/lunar)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/lunar/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/lunar/xpra-beta.sources)|
-|Ubuntu Mantic Minotaur|use beta only until ABI is stable|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra-beta.sources)|
+|[Ubuntu Mantic Minotaur](https://launchpad.net/ubuntu/mantic)|use beta only until ABI is stable|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra-beta.sources)|
 
 
 
