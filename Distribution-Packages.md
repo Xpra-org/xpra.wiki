@@ -1,6 +1,7 @@
 ### And why you should avoid them
 
 Apart from the obvious danger of running versions without any security updates, there are other problems with downstream packages:
+* fundamentally unusable Xorg configuration: all Debian variants (too many tickets to list)
 * often unusable builds, ie: [fedora : invalid mode 'start'](https://bugzilla.redhat.com/show_bug.cgi?id=1583319)
 * invalid and unnecessary package dependencies (ie: `Fedora`)
 * enabling untested options or dangerous codecs (all distros)
