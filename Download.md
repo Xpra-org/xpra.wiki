@@ -39,8 +39,8 @@ The [Mac OSX downloads](https://xpra.org/dists/MacOS/) directory contains:
 |x86_64 `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg)|[Xpra.dmg.gpg](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg.gpg)
 |x86_64 `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/dists/MacOS/x86_64/Xpra.pkg)|[Xpra.pkg.gpg](https://xpra.org/dists/MacOS/x86_64/Xpra.pkg.gpg)|
 |||||
-|arm64 beta `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/beta/MacOS/arm64/Xpra.dmg)|[Xpra.dmg.gpg](https://xpra.org/beta/MacOS/arm64/Xpra.dmg.gpg)
-|arm64 beta `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg)|[Xpra.pkg.gpg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg.gpg)|
+|arm64 `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/beta/MacOS/arm64/Xpra.dmg)|[Xpra.dmg.gpg](https://xpra.org/beta/MacOS/arm64/Xpra.dmg.gpg)
+|arm64 `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg)|[Xpra.pkg.gpg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg.gpg)|
 
 These MacOS packages are *not notarized*, please see [Can't you just right click?](https://lapcatsoftware.com/articles/unsigned.html) for installation.
 
