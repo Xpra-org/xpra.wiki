@@ -122,8 +122,8 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 
 
 The DEB repositories may require the "universe" repository source to be activated to get all the features.  
-(*) Distributions that do not provide a stable ABI should enable the beta repository.  
-(*) Older distributions can only run xpra 3.1.x and not later versions.
+_(*)_ Distributions that do not provide a stable ABI should enable the beta repository.  
+_(*)_ Older distributions can only run xpra 3.1.x and not later versions.
 
 
 ***
