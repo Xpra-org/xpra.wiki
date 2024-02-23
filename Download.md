@@ -111,19 +111,19 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 |:-----------|:--------------|:-------------------|
 |[Debian Bullseye](https://wiki.debian.org/DebianBullseye)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bullseye/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bullseye/xpra-beta.sources)|
 |[Debian Bookworm](https://www.debian.org/releases/bookworm/)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra-beta.sources)|
-|[Debian Trixie](https://wiki.debian.org/DebianTrixie)|use beta only until ABI is stable|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/trixie/xpra-beta.sources)|
-|[Debian Sid](https://www.debian.org/releases/sid/)|use beta only|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/sid/xpra-beta.sources)|
-|[Ubuntu Bionic Beaver](https://wiki.ubuntu.com/BionicBeaver)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra-beta.sources)|
+|[Debian Trixie](https://wiki.debian.org/DebianTrixie)|_(*)_ use beta only until ABI is stable|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/trixie/xpra-beta.sources)|
+|[Debian Sid](https://www.debian.org/releases/sid/)|_(*)_ use beta only|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/sid/xpra-beta.sources)|
+|[Ubuntu Bionic Beaver _(*)_](https://wiki.ubuntu.com/BionicBeaver)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra-beta.sources)|
 |[Ubuntu Focal Fossa](https://wiki.ubuntu.com/FocalFossa)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra-beta.sources)|
 |[Ubuntu Jammy Jellyfish](https://releases.ubuntu.com/22.04/)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra-beta.sources)|
-|[Ubuntu Lunar Lobster](https://launchpad.net/ubuntu/lunar)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/lunar/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/lunar/xpra-beta.sources)|
 |[Ubuntu Mantic Minotaur](https://launchpad.net/ubuntu/mantic)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra-beta.sources)|
 |[Ubuntu Noble Nombat](https://launchpad.net/ubuntu/mantic)|use beta only until ABI is stable|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/noble/xpra-beta.sources)|
 
 
 
 The DEB repositories may require the "universe" repository source to be activated to get all the features.  
-(*) Distributions that do not provide a stable ABI should enable the beta repository.
+(*) Distributions that do not provide a stable ABI should enable the beta repository.  
+(*) Older distributions can only run xpra 3.1.x and not later versions.
 
 
 ***
