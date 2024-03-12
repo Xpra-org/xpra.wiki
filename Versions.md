@@ -22,7 +22,7 @@ If your distributor ships an older version or an EOL version, you should complai
 
 
 You can mix versions between the clients and servers, as long as they are reasonably up to date.  
-Versions 5.x are compatible with all versions since v3.1.  
+Versions 5.x are compatible with all versions since v3.1 (except for Python 2 builds of v3.1.x).  
 Version 6 drops compatibility with versions older than 5.
 
 
