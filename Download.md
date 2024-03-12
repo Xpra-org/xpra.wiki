@@ -23,8 +23,7 @@ The [microsoft windows download directory](https://xpra.org/dists/windows/) cont
 |`MSI`|alternative installer for unattended installations|[Xpra-x86_64.msi](https://xpra.org/dists/windows/Xpra-x86_64.msi)|[Xpra-x86_64.msi.gpg](https://xpra.org/dists/windows/Xpra-x86_64.msi.gpg)|
 |`ZIP`|local installation without administrative rights|[Xpra.zip](https://xpra.org/dists/windows/Xpra.zip)|[Xpra.zip.gpg](https://xpra.org/dists/windows/Xpra.zip.gpg)|
 
-Other types of builds are also available there, ie: `Client` only builds without the server components - those use less disk space and.
-Both 32-bit and 64-bit builds can be installed concurrently, but the file and URL associations will point to the installation performed last and these will be removed when either package is uninstalled.
+The download directories also contain `Light` builds with more limited codec support and without any of the server components - those builds use a lot less disk space.
 
 The beta builds can be found here: https://xpra.org/beta/windows/
 
