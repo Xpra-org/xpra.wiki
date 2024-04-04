@@ -17,13 +17,20 @@ For rather [tedious reasons](https://github.com/Xpra-org/xpra/issues/3446), you 
 # ![MS Windows](https://xpra.org/icons/win32.png) Microsoft Windows
 The [microsoft windows download directory](https://xpra.org/dists/windows/) contains:
 
-|Format|Purpose|Download Link|GPG Signature|
-|------|-------|-------------|-------------|
-|`EXE`|General purpose installer|[Xpra-x86_64_Setup.exe](https://xpra.org/dists/windows/Xpra-x86_64_Setup.exe)|[Xpra-x86_64_Setup.exe.gpg](https://xpra.org/dists/windows/Xpra-x86_64_Setup.exe.gpg)
-|`MSI`|alternative installer for unattended installations|[Xpra-x86_64.msi](https://xpra.org/dists/windows/Xpra-x86_64.msi)|[Xpra-x86_64.msi.gpg](https://xpra.org/dists/windows/Xpra-x86_64.msi.gpg)|
-|`ZIP`|local installation without administrative rights|[Xpra.zip](https://xpra.org/dists/windows/Xpra.zip)|[Xpra.zip.gpg](https://xpra.org/dists/windows/Xpra.zip.gpg)|
+|Format|Purpose|
+|------|-------|
+|`EXE`|General purpose installer|
+|`MSI`|alternative installer for unattended installations|
+|`ZIP`|local installation without administrative rights|
 
-The download directories also contain `Light` builds with more limited codec support and without any of the server components - those builds use a lot less disk space.
+
+|Format|Light Build|GPG Signature|Full Build|GPG Signature|
+|------|-----------|-------------|----------|-------------|
+|`EXE`|[Xpra-Light-x86_64_Setup.exe](https://xpra.org/dists/windows/Xpra-Light-x86_64_Setup.exe)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light-x86_64_Setup.exe.gpg)|[Xpra-x86_64_Setup.exe](https://xpra.org/dists/windows/Xpra-x86_64_Setup.exe)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-x86_64_Setup.exe.gpg)
+|`MSI`|[Xpra-Light-x86_64.msi](https://xpra.org/dists/windows/Xpra-Light-x86_64.msi)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light-x86_64.msi.gpg)|[Xpra-Light-x86_64.msi](https://xpra.org/dists/windows/Xpra-Light-x86_64.msi)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light-x86_64.msi.gpg)|
+|`ZIP`|[Xpra-Light.zip](https://xpra.org/dists/windows/Xpra-Light.zip)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light.zip.gpg)|[Xpra-Light.zip](https://xpra.org/dists/windows/Xpra-Light.zip)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light.zip.gpg)|
+
+The `Light` builds have more limited codec support and do not include any of the server components, which is why those builds use a lot less disk space.
 
 The beta builds can be found here: https://xpra.org/beta/windows/
 
@@ -35,11 +42,11 @@ You can also install xpra using [MSYS2](http://www.msys2.org/) by running `pacma
 The [Mac OSX downloads](https://xpra.org/dists/MacOS/) directory contains:
 |Format|Purpose|Download Link|GPG Signature|
 |:-----|:------|------------:|------------:|
-|x86_64 `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg)|[Xpra.dmg.gpg](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg.gpg)
-|x86_64 `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/dists/MacOS/x86_64/Xpra.pkg)|[Xpra.pkg.gpg](https://xpra.org/dists/MacOS/x86_64/Xpra.pkg.gpg)|
+|x86_64 `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg.gpg)
+|x86_64 `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/dists/MacOS/x86_64/Xpra.pkg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/MacOS/x86_64/Xpra.pkg.gpg)|
 |||||
-|arm64 `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/beta/MacOS/arm64/Xpra.dmg)|[Xpra.dmg.gpg](https://xpra.org/beta/MacOS/arm64/Xpra.dmg.gpg)
-|arm64 `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg)|[Xpra.pkg.gpg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg.gpg)|
+|arm64 `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/beta/MacOS/arm64/Xpra.dmg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.dmg.gpg)
+|arm64 `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.pkg.gpg)|
 
 These MacOS packages are *not notarized*, please see [Can't you just right click?](https://lapcatsoftware.com/articles/unsigned.html) for installation.
 
