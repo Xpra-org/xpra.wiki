@@ -32,6 +32,24 @@ Debian's hand waving about backports is rightfully ignored here.
 # Proof
 
 <details>
+  <summary>5.x release</summary>
+ 
+This table was generated on the 2024-05-24 when 5.0.8 was the latest LTS version available. (6.0.1 released the day before)
+| Distribution | Variant         | Version Shipped | Known Issues |
+| :----------- | :-------------- | :-------------- | :----------- |
+|Fedora        |39 and 40        | ​5.0.6           | Not too old, but the packaging [needs updating](https://github.com/Xpra-org/xpra/issues/4035)|
+|Ubuntu        |​Focal aka 20.04  | 3.0.6           | 4 years without any fixes, numerous serious issues, **dangerous**|
+|Ubuntu        |​Jammy aka 22.04  | ​3.1             | Outdated version from a dead branch, likely unusable anyway |
+|Ubuntu        |​Noble aka 24.04  | 3.1.5	   | Outdated version from a dead branch, 1 year's worth of updates missing when released|
+|Debian        |​Buster           | ​2.4.3           | 5 years without any fixes, **dangerous**|
+|Debian        |​Bullseye         | ​3.0.13          | 3.5 years without any fixes, **dangerous**|
+|Debian        |​Bookworm         | ​3.0.13          | 3.5 years without any fixes, **dangerous**|
+|Gentoo        |​Stable           | ​4.4.5           | Not a stable version, 1 year out of date|
+|Gentoo        |​Testing          | ​4.4.6           | 1 year out of date|
+|​Arch          |n/a              | ​6.0             | Great: fully up to date|
+</details>
+
+<details>
   <summary>3.0 release</summary>
  
 This table was generated on the 2020-01-17 when 3.0.5 was the latest LTS version available.
