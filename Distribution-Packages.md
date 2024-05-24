@@ -13,6 +13,11 @@ See also: [list of currently supported versions of xpra](./Versions).
 
 You can download the official packages [here](https://github.com/Xpra-org/xpra/wiki/Download).
 
+There is a very clear parallel to be made between [security issues in vendor kernels](https://ciq.com/blog/why-a-frozen-linux-kernel-isnt-the-safest-choice-for-security/) and the lack of updates to downstream xpra packages - with the same consequences for users.
+
+Remember: xpra gives remote access and usually gives full access to the user's home directory and applications.
+Do not take security issues lightly.
+
 ----
 
 ### Specific Distributions
