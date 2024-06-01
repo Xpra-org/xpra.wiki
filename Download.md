@@ -75,27 +75,17 @@ The beta repositories are here: https://xpra.org/beta/
 Automated repository installation for supported distributions (Fedora, RHEL and clones, Debian and Ubuntu):
 ```shell
 git clone https://github.com/Xpra-org/xpra
-cd xpra;
+cd xpra
 ./setup.py install-repo
 ```
 Then you can just install `xpra` using your package manager.
 
 
 ## Sub-packages
-Installing `xpra` using your package manager should install the client and server components as well as most picture codecs and audio support.  
-For slimmer installations, you may also want to use `apt`'s `--no-install-recommends` or `dnf`'s `--setopt=install_weak_deps=False` and select individual xpra sub-packages:
-|Package|Details|
-|---------------------|---------------|
-|<nobr>`xpra-filesystem`</nobr>|this package contains configuration files and is independent of the python version<br/>See [multiple python targets](https://github.com/Xpra-org/xpra/issues/3945) (version 6 onwards)|
-|<nobr>`xpra-common`</nobr>|this package is required by all the other sub-packages|
-|<nobr>`xpra-client`</nobr>|console clients: `xpra stop`, `xpra info`, etc|
-|<nobr>`xpra-client-gtk3`</nobr>|the main client GUI for connecting to sessions: `xpra attach`, `xpra launcher`, etc|
-|<nobr>`xpra-server`</nobr>|for starting sessions locally: `xpra start`, `xpra desktop`, `xpra shadow`, etc|
-|<nobr>`xpra-x11`</nobr>|required for all X11 server session types (ie: `xpra start` and `xpra desktop`) and for X11 clients|
-|<nobr>`xpra-audio`</nobr>|audio forwarding support for both client and server|
-|<nobr>`xpra-codecs`</nobr>|core picture compression codecs|
-|<nobr>`xpra-codecs-extras`</nobr>|more video compression codecs with heavier footprint and / or licensing requirements|
-|<nobr>`xpra-codecs-nvidia`</nobr>|extra proprietary NVidia codecs: `nvenc`, `nvjpeg`, `nvdec`, `nvfbc`, etc|
+
+Starting with version 6, xpra packages make extensive use of [sub-packages](https://github.com/Xpra-org/xpra/blob/master/docs/Build/Packaging.md).
+
+As long as you avoid [buggy downstream packages](https://github.com/Xpra-org/xpra/wiki/Distribution-Packages), installing `xpra` using your package manager should install the client and server components as well as most picture codecs and audio support.  
 
 
 ## ![RPM](https://xpra.org/icons/rpm.png) for RPM distributions:
