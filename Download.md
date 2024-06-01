@@ -8,13 +8,17 @@ The source can be downloaded directly from https://github.com/Xpra-org/xpra, or 
 * [xpra.org](https://xpra.org/src/)
 * [github releases](https://github.com/Xpra-org/xpra/releases)
 
-# ![Authentication](https://xpra.org/icons/authentication.png) Signatures
+# ![Signatures](https://xpra.org/icons/authentication.png) Signatures
 All the binary downloads are signed using the PGP key https://xpra.org/xpra.asc aka `F18AD6BB`, the key fingerprint is `B499 3B57 3231 48E3 7977  E5D8 7325 4CAD 1797 8FAF`.
 For rather [tedious reasons](https://github.com/Xpra-org/xpra/issues/3446), you may need to import two almost identical versions of this key to use the repositories on Debian systems.
 
 ***
 
 # ![MS Windows](https://xpra.org/icons/win32.png) Microsoft Windows
+
+<details>
+  <summary>Download Formats</summary>
+
 The [microsoft windows download directory](https://xpra.org/dists/windows/) contains:
 
 |Format|Purpose|
@@ -22,7 +26,10 @@ The [microsoft windows download directory](https://xpra.org/dists/windows/) cont
 |`EXE`|General purpose installer|
 |`MSI`|alternative installer for unattended installations|
 |`ZIP`|local installation without administrative rights|
+</details>
 
+<details>
+  <summary>Download Links</summary>
 
 |Format|Light Build|GPG Signature|Full Build|GPG Signature|
 |------|-----------|-------------|----------|-------------|
@@ -35,10 +42,14 @@ The `Light` builds have more limited codec support and do not include any of the
 The beta builds can be found here: https://xpra.org/beta/windows/
 
 You can also install xpra using [MSYS2](http://www.msys2.org/) by running `pacman -S mingw-w64-x86_64-python3-xpra`. There are downsides to this installation method: no nvidia codecs or file association. You can control some of the components and dependencies manually, though this is not easy.
+</details>
 
 ***
 
 # ![MacOS](https://xpra.org/icons/osx.png) MacOS
+<details>
+  <summary>Download Links</summary>
+
 The [Mac OSX downloads](https://xpra.org/dists/MacOS/) directory contains:
 |Format|Purpose|Download Link|GPG Signature|
 |:-----|:------|------------:|------------:|
@@ -53,13 +64,22 @@ These MacOS packages are *not notarized*, please see [Can't you just right click
 If MacOS complains that the application is damaged, run: `sudo xattr -rd com.apple.quarantine /Applications/Xpra.app`
 
 The beta MacOS builds can be found here: https://xpra.org/beta/MacOS
+</details>
 
 ***
 
 # ![Linux](https://xpra.org/icons/linux.png) Linux
 The Linux stable repositories are all found here: https://xpra.org/dists/ \
 The beta repositories are here: https://xpra.org/beta/  
-Note: the beta repositories are supplemental ones so you must also enable the stable repository to be able to use them.
+
+Automated repository installation for supported distributions (Fedora, RHEL and clones, Debian and Ubuntu):
+```shell
+git clone https://github.com/Xpra-org/xpra
+cd xpra;
+./setup.py install-repo
+```
+Then you can just install `xpra` using your package manager.
+
 
 ## Sub-packages
 Installing `xpra` using your package manager should install the client and server components as well as most picture codecs and audio support.  
@@ -79,6 +99,10 @@ For slimmer installations, you may also want to use `apt`'s `--no-install-recomm
 
 
 ## ![RPM](https://xpra.org/icons/rpm.png) for RPM distributions:
+
+<details>
+  <summary>Download Links</summary>
+
 * download the chosen repository file (stable or beta) into `/etc/yum.repos.d` as root, ie: for
 Fedora:
 ```shell
@@ -100,8 +124,13 @@ wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo
 Starting with version 5, the RPM packages depend [rpmfusion](https://rpmfusion.org/) packages for some codecs, RHEL and clones also depend on [EPEL](https://docs.fedoraproject.org/en-US/epel/) packages.  
 To enable crb: `dnf config-manager --set-enabled crb`  
 Should you wish to do so, you can also [build your own packages](./Building-RPM).
+</details>
+
 
 ## ![Debian](https://xpra.org/icons/debian.png) for Debian based distributions:
+<details>
+  <summary>Download Links</summary>
+
 * ensure the SSL certificates are up to date:
   `sudo apt install ca-certificates`
 * import the key used for signing the packages (newer Debian releases require a newer key, a newer sources format, etc):
@@ -130,16 +159,16 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 The DEB repositories may require the "universe" repository source to be activated to get all the features.  
 _(*)_ Distributions that do not provide a stable ABI should enable the beta repository.  
 _(*)_ Older distributions can only run xpra 3.1.x and not later versions.
-
+</details>
 
 ***
 
 <details>
-  <summary>Step by step example for installing the stable repository on Ubuntu Jammy Jellyfish</summary>
+  <summary>Step by step example for installing the stable repository on Ubuntu Noble Numbat</summary>
 
 Execute these commands as `root` (ie: using `sudo):
 ```shell
-DISTRO=jammy
+DISTRO=noble
 #install https support for apt (which may be installed already):
 apt update
 apt install apt-transport-https software-properties-common
