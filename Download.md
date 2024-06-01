@@ -34,7 +34,7 @@ The `Light` builds have more limited codec support and do not include any of the
 
 The beta builds can be found here: https://xpra.org/beta/windows/
 
-You can also install xpra using [MSYS2](http://www.msys2.org/) by running `pacman -S mingw-w64-x86_64-python3-xpra`. The only downside of using this method is the lack of file association, but you do get more control over which components and dependencies are and aren't installed.
+You can also install xpra using [MSYS2](http://www.msys2.org/) by running `pacman -S mingw-w64-x86_64-python3-xpra`. There are downsides to this installation method: no nvidia codecs or file association. You can control some of the components and dependencies manually, though this is not easy.
 
 ***
 
