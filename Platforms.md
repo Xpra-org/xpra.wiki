@@ -49,7 +49,7 @@ Windows 7 and Windows 8.x should also work, as well as Windows Server editions.
 # ![MacOS](https://raw.githubusercontent.com/Xpra-org/xpra/master/docs/images/icons/osx.png) MacOS
 
 * requires MacOS version 12.x (aka Monterey) or later
-* the application is *not* notarized ([#2441](../../issues/2441) - [workaround](https://lapcatsoftware.com/articles/unsigned.html))
+* the application is *not* notarized ([#2441](https://github.com/Xpra-org/xpra/issues/2441) - [workaround](https://lapcatsoftware.com/articles/unsigned.html))
 
 ***
 
