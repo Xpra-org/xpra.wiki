@@ -9,7 +9,7 @@ The source can be downloaded directly from https://github.com/Xpra-org/xpra, or 
 * [github releases](https://github.com/Xpra-org/xpra/releases)
 
 # ![Signatures](https://xpra.org/icons/authentication.png) Signatures
-All the binary downloads are signed using the PGP key https://xpra.org/xpra.asc aka `F18AD6BB`, the key fingerprint is `B499 3B57 3231 48E3 7977  E5D8 7325 4CAD 1797 8FAF`.
+All the binary downloads are signed using the PGP key https://xpra.org/xpra.asc aka `F18AD6BB`, the key fingerprint is `B499 3B57 3231 48E3 7977  E5D8 7325 4CAD 1797 8FAF`.\
 For rather [tedious reasons](https://github.com/Xpra-org/xpra/issues/3446), you may need to import two almost identical versions of this key to use the repositories on Debian systems.
 
 ***
