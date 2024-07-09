@@ -111,7 +111,7 @@ wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo
 |[OracleLinux](https://www.oracle.com/linux/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra-beta.repo)|
 
 
-Starting with version 5, the RPM packages depend [rpmfusion](https://rpmfusion.org/) packages for some codecs, RHEL and clones also depend on [EPEL](https://docs.fedoraproject.org/en-US/epel/) packages.  
+Starting with version 5, the RPM packages depend on [rpmfusion](https://rpmfusion.org/) packages for some codecs, RHEL and clones also depend on [EPEL](https://docs.fedoraproject.org/en-US/epel/) packages.  
 To enable crb: `dnf config-manager --set-enabled crb`  
 Should you wish to do so, you can also [build your own packages](./Building-RPM).
 </details>
