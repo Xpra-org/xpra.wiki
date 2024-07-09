@@ -174,10 +174,4 @@ apt update
 apt install xpra
 ```
 For other distributions, simply change `DISTRO` to match your distribution name.
-
-Older distributions may also need to use the deprecated `.list` files from [here](https://github.com/Xpra-org/xpra/tree/master/packaging/repos) and the following keys:
-```shell
-sudo wget -O "/usr/share/keyrings/xpra-2018.gpg" https://xpra.org/xpra-2018.gpg
-sudo wget -O "/usr/share/keyrings/xpra-2022.gpg" https://xpra.org/xpra-2022.gpg
-```
 </details>
