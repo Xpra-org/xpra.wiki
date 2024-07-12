@@ -5,8 +5,8 @@ For most use cases, you can install [any supported version](./Versions) on both 
 
 The source can be downloaded directly from https://github.com/Xpra-org/xpra, or using release snapshots:
 * [pypi releases](https://pypi.org/project/xpra/#history) (preferred)
-* [xpra.org](https://xpra.org/src/)
-* [github releases](https://github.com/Xpra-org/xpra/releases)
+* [xpra.org](https://xpra.org/src/) (identical to pypi)
+* [github releases](https://github.com/Xpra-org/xpra/releases) (use as backup solution only)
 
 # ![Signatures](https://xpra.org/icons/authentication.png) Signatures
 All the binary downloads are signed using the PGP key https://xpra.org/xpra.asc aka `F18AD6BB`, the key fingerprint is `B499 3B57 3231 48E3 7977  E5D8 7325 4CAD 1797 8FAF`.\
