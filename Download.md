@@ -96,7 +96,7 @@ As long as you avoid [buggy downstream packages](https://github.com/Xpra-org/xpr
 * download the chosen repository file (stable or beta) into `/etc/yum.repos.d` as root, ie: for
 Fedora:
 ```shell
-wget -O /etc/yum.repos.d/xpra.repo https://xpra.org/repos/Fedora/xpra.repo
+wget -O /etc/yum.repos.d/xpra.repo https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra.repo
 ```
 * `dnf install xpra`
 
