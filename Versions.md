@@ -3,8 +3,8 @@ There are usually 2 versions supported concurrently and one in development which
 |Version|Details|Planned EOL Date|
 |:------|-------|----------------|
 |[v5.x](../../tree/v5.x)|LTS version|2026|
-|[v6.1.x](../../tree/v6.1.x)|Current version|Q4 2024|
-|[master](../../tree/)|the current development tree (will become v6.2)|TBC|
+|[v6.2.x](../../tree/v6.2.x)|Current version|Q1 2025|
+|[master](../../tree/)|the current development tree (will become v6.3)|TBC|
 
 New major versions are generally released at least once a year (more or less - when it is ready), followed by minor updates as needed.  
 You can find some statistics on an older version of the project here: [openhub: xpra](https://www.openhub.net/p/xpra).
@@ -14,7 +14,7 @@ You can find some statistics on an older version of the project here: [openhub: 
 
 Versions older than 5.0 are **no longer** supported.  
 [Some platforms](./Platforms) have more restricted support.  
-The [html5 client](https://github.com/Xpra-org/xpra-html5) is compatible with all currently supported versions.
+The [html5 client](https://github.com/Xpra-org/xpra-html5) is compatible with all currently supported versions, though some features may require newer versions of the server.
 
 If your distributor ships an older version or an EOL version, you should complain to them for not updating a package with known bugs and serious vulnerabilities - more information here: [Distribution Packages](./Distribution-Packages)
 
