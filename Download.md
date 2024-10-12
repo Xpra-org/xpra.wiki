@@ -56,8 +56,8 @@ The [Mac OSX downloads](https://xpra.org/dists/MacOS/) directory contains:
 |x86_64 `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg.gpg)
 |x86_64 `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/dists/MacOS/x86_64/Xpra.pkg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/MacOS/x86_64/Xpra.pkg.gpg)|
 |||||
-|arm64 `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/beta/MacOS/arm64/Xpra.dmg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.dmg.gpg)
-|arm64 `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.pkg.gpg)|
+|arm64 `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/dists/MacOS/arm64/Xpra.dmg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.dmg.gpg)
+|arm64 `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/dists/MacOS/arm64/Xpra.pkg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.pkg.gpg)|
 
 These MacOS packages are *not notarized*, please see [Can't you just right click?](https://lapcatsoftware.com/articles/unsigned.html) for installation.
 
