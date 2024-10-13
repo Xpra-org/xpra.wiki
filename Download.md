@@ -143,7 +143,7 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 |[Ubuntu Jammy Jellyfish](https://releases.ubuntu.com/22.04/)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra-beta.sources)|
 |[Ubuntu Mantic Minotaur](https://launchpad.net/ubuntu/mantic)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra-beta.sources)|
 |[Ubuntu Noble Nombat](https://launchpad.net/ubuntu/noble)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/noble/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/noble/xpra-beta.sources)|
-|[Ubuntu Oracular Oriole](https://launchpad.net/ubuntu/oracular)|_(*)_ use beta only until ABI is stable|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oracular/xpra-beta.sources)|
+|[Ubuntu Oracular Oriole](https://launchpad.net/ubuntu/oracular)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oracular/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oracular/xpra-beta.sources)|
 
 
 
