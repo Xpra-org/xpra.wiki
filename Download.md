@@ -2,6 +2,10 @@
 
 Downloads are listed here for all the [supported platforms](./Platforms).\
 For most use cases, you can install [any supported version](./Versions) on both client and server.
+There are 3 separate repositories, each tracking a different version:
+* `LTS` is currently tracking the [v5.x](https://github.com/Xpra-org/xpra/tree/v5.x) Long Term Support releases
+* `stable` is currently tracking the latest branch from the v6.x series
+* `beta` is the most up-to-date channel
 
 The source can be downloaded directly from https://github.com/Xpra-org/xpra, or using release snapshots:
 * [pypi releases](https://pypi.org/project/xpra/#history) (preferred)
@@ -96,23 +100,27 @@ As long as you avoid [buggy downstream packages](https://github.com/Xpra-org/xpr
 * download the chosen repository file (stable or beta) into `/etc/yum.repos.d` as root, ie: for
 Fedora:
 ```shell
-wget -O /etc/yum.repos.d/xpra.repo https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra.repo
+# also available:
+# REPO="xpra-lts"
+# REPO="xpra-beta"
+REPO="xpra"
+wget -O /etc/yum.repos.d/xpra.repo https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/${REPO}.repo
 ```
 * `dnf install xpra`
 
-|Distribution|Stable Repository file|Beta Repository File|Extra Notes|
-|------------|---------------|--------------------|-----------------|
-|[Fedora](https://getfedora.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra-beta.repo)|
-|[AlmaLinux](https://almalinux.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra-beta.repo)|enable `crb` and `EPEL`|
-|[RockyLinux](https://rockylinux.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra-beta.repo)| enable `crb` and `EPEL`|
+|Distribution|LTS Repository file|Stable Repository file|Beta Repository File|Extra Notes|
+|------------|-------------------|----------------------|--------------------|-----------|
+|[Fedora](https://getfedora.org/)|[xpra-lts.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra-lts.repo)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/xpra-beta.repo)|
+|[AlmaLinux](https://almalinux.org/)|[xpra-lts.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra-lts.repo)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/almalinux/xpra-beta.repo)|enable `crb` and `EPEL`|
+|[RockyLinux](https://rockylinux.org/)|[xpra-lts.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra-lts.repo)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/rockylinux/xpra-beta.repo)| enable `crb` and `EPEL`|
 |[RedHat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)| use AlmaLinux repository | use AlmaLinux repository |
 |[CentOS](https://www.centos.org/)| use AlmaLinux repository | use AlmaLinux repository |
-|[CentOS Stream](https://www.centos.org/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra-beta.repo)|
-|[OracleLinux](https://www.oracle.com/linux/)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra-beta.repo)|
+|[CentOS Stream](https://www.centos.org/)|[xpra-lts.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra.repo)|[xpra-lts.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra-beta.repo)|
+|[OracleLinux](https://www.oracle.com/linux/)|[xpra-lts.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra-lts.repo)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra-beta.repo)|
 
 
 Starting with version 5, the RPM packages depend on [rpmfusion](https://rpmfusion.org/) packages for some codecs, RHEL and clones also depend on [EPEL](https://docs.fedoraproject.org/en-US/epel/) packages.  
-To enable crb: `dnf config-manager --set-enabled crb`  
+To enable `crb`: `dnf config-manager --set-enabled crb`  
 Should you wish to do so, you can also [build your own packages](./Building-RPM).
 </details>
 
@@ -132,18 +140,18 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
   `cd /etc/apt/sources.list.d ; wget $REPOFILE`
 * then run `apt update ; apt install xpra`
 
-|Distribution|Stable Repository file|Beta Repository File|
-|:-----------|:--------------|:-------------------|
-|[Debian Bullseye](https://wiki.debian.org/DebianBullseye)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bullseye/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bullseye/xpra-beta.sources)|
-|[Debian Bookworm](https://www.debian.org/releases/bookworm/)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra-beta.sources)|
-|[Debian Trixie](https://wiki.debian.org/DebianTrixie)|_(*)_ use beta only until ABI is stable|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/trixie/xpra-beta.sources)|
-|[Debian Sid](https://www.debian.org/releases/sid/)|_(*)_ use beta only|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/sid/xpra-beta.sources)|
-|[Ubuntu Bionic Beaver _(*)_](https://wiki.ubuntu.com/BionicBeaver)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra-beta.sources)|
-|[Ubuntu Focal Fossa](https://wiki.ubuntu.com/FocalFossa)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra-beta.sources)|
-|[Ubuntu Jammy Jellyfish](https://releases.ubuntu.com/22.04/)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra-beta.sources)|
-|[Ubuntu Mantic Minotaur](https://launchpad.net/ubuntu/mantic)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra-beta.sources)|
-|[Ubuntu Noble Nombat](https://launchpad.net/ubuntu/noble)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/noble/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/noble/xpra-beta.sources)|
-|[Ubuntu Oracular Oriole](https://launchpad.net/ubuntu/oracular)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oracular/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oracular/xpra-beta.sources)|
+|Distribution|LTS Repository File|Stable Repository File|Beta Repository File|
+|:-----------|:------------------|:---------------------|:-------------------|
+|[Debian Bullseye](https://wiki.debian.org/DebianBullseye)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bullseye/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bullseye/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bullseye/xpra-beta.sources)|
+|[Debian Bookworm](https://www.debian.org/releases/bookworm/)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra-beta.sources)|
+|[Debian Trixie](https://wiki.debian.org/DebianTrixie)|_(*)_ use beta only until ABI is stable|_(*)_ use beta only until ABI is stable|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/trixie/xpra-beta.sources)|
+|[Debian Sid](https://www.debian.org/releases/sid/)|_(*)_ use beta only|_(*)_ use beta only|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/sid/xpra-beta.sources)|
+|[Ubuntu Bionic Beaver _(*)_](https://wiki.ubuntu.com/BionicBeaver)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra-beta.sources)|
+|[Ubuntu Focal Fossa](https://wiki.ubuntu.com/FocalFossa)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra-beta.sources)|
+|[Ubuntu Jammy Jellyfish](https://releases.ubuntu.com/22.04/)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra-beta.sources)|
+|[Ubuntu Mantic Minotaur](https://launchpad.net/ubuntu/mantic)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra-beta.sources)|
+|[Ubuntu Noble Nombat](https://launchpad.net/ubuntu/noble)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/noble/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/noble/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/noble/xpra-beta.sources)|
+|[Ubuntu Oracular Oriole](https://launchpad.net/ubuntu/oracular)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oracular/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oracular/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oracular/xpra-beta.sources)|
 
 
 
@@ -159,7 +167,11 @@ _(*)_ Older distributions can only run xpra 3.1.x and not later versions.
 
 Execute these commands as `root` (ie: using `sudo):
 ```shell
-DISTRO=noble
+DISTRO="noble"
+# other options:
+# REPO="xpra-lts"
+# REPO="xpra-beta"
+REPO="xpra"
 #install https support for apt (which may be installed already):
 apt update
 apt install apt-transport-https software-properties-common
@@ -167,9 +179,7 @@ apt install ca-certificates
 # add xpra GPG key:
 wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/xpra.asc
 # add the xpra repository:
-wget -O "/etc/apt/sources.list.d/xpra.sources" https://xpra.org/repos/$DISTRO/xpra.sources
-# add the optional beta channel:
-# wget -O "/etc/apt/sources.list.d/xpra-beta.sources" https://xpra.org/repos/$DISTRO/xpra-beta.sources
+wget -O "/etc/apt/sources.list.d/xpra.sources" https://xpra.org/repos/$DISTRO/${REPO}.sources
 # install the xpra package:
 apt update
 apt install xpra
