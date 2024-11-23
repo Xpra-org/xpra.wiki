@@ -30,8 +30,9 @@ For rather [tedious reasons](https://github.com/Xpra-org/xpra/issues/3446), you 
 # ![MS Windows](https://xpra.org/icons/win32.png) Microsoft Windows
 
 <details>
-  <summary>Download Formats</summary>
+  <summary>References</summary>
 
+### Installation Formats
 The Microsoft Windows download directories ([LTS](https://xpra.org/lts/windows/), [stable](https://xpra.org/stable/windows/) and [beta](https://xpra.org/beta/windows/)) contain:
 |Format|Purpose|
 |------|-------|
@@ -39,12 +40,20 @@ The Microsoft Windows download directories ([LTS](https://xpra.org/lts/windows/)
 |`MSI`|alternative installer for unattended installations|
 |`ZIP`|local installation without administrative rights|
 
+### Build Types
 |Build Type|Differentiation|
 |----------|---------------|
 |`Light`|Low disk space usage, more limited codec support|
 |`Full`|Complete installation with all codecs, including server support - much bigger|
 
-The only architecture currently supported is `x86_64` (aka `AMD64` or `x64`)
+### Architectures
+The only architecture currently supported is `x86_64` (aka `AMD64` or `x64`), `arm64` builds are not available yet.
+
+### Signature and SBOM
+* ![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true) the signatures can be verified using `GPG`, see details above
+* ![sbom](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/cyclonedx-small.png?raw=true) the sbom files uses the [cyclonedx](https://cyclonedx.org/) JSON file format (these files are not available for all releases yet)
+
+
 </details>
 
 <details>
@@ -53,8 +62,8 @@ The only architecture currently supported is `x86_64` (aka `AMD64` or `x64`)
 ## Light builds
 |Format|LTS|Stable|Beta|
 |------|---|------|----|
-|`EXE`|[Xpra-Light_Setup](https://xpra.org/lts/windows/Xpra-Light_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-Light_Setup.exe.gpg)|[Xpra-Light_Setup](https://xpra.org/stable/windows/Xpra-Light_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light_Setup.exe.gpg)|[Xpra-Light_Setup](https://xpra.org/beta/windows/Xpra-Light_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light_Setup.exe.gpg)|
-|`MSI`|[Xpra-Light](https://xpra.org/lts/windows/Xpra-Light.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-Light.msi.gpg)|[Xpra-Light](https://xpra.org/stable/windows/Xpra-Light.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light.msi.gpg)|[Xpra-Light](https://xpra.org/beta/windows/Xpra-Light.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light.msi.gpg)|
+|`EXE`|[Xpra-Light_Setup](https://xpra.org/lts/windows/Xpra-Light_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-Light_Setup.exe.gpg)|[Xpra-Light_Setup](https://xpra.org/stable/windows/Xpra-Light_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light_Setup.exe.gpg)|[Xpra-Light_Setup](https://xpra.org/beta/windows/Xpra-Light_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light_Setup.exe.gpg) [![sbom](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/cyclonedx-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light.json)|
+|`MSI`|[Xpra-Light](https://xpra.org/lts/windows/Xpra-Light.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-Light.msi.gpg)|[Xpra-Light](https://xpra.org/stable/windows/Xpra-Light.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light.msi.gpg)|[Xpra-Light](https://xpra.org/beta/windows/Xpra-Light.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light.msi.gpg) [![sbom](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/cyclonedx-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light.json)|
 
 ## Full builds
 |Format|LTS|Stable|Beta|
