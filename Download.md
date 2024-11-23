@@ -9,6 +9,12 @@ There are 3 separate repositories, each tracking a different version:
 * `stable` is currently tracking the latest branch from the v6.x series
 * `beta` is the most up-to-date channel
 
+### Browse these repositories
+You can browse the repositories directly here:
+* [lts](https://xpra.org/lts)
+* [stable](https://xpra.org/stable)
+* [beta](https://xpra.org/beta)
+
 ## Source Downloads
 The source can be downloaded directly from https://github.com/Xpra-org/xpra, or using release snapshots:
 * [pypi releases](https://pypi.org/project/xpra/#history) (preferred)
@@ -38,6 +44,7 @@ The Microsoft Windows download directories ([LTS](https://xpra.org/lts/windows/)
 |`Light`|Low disk space usage, more limited codec support|
 |`Full`|Complete installation with all codecs, including server support - much bigger|
 
+The only architecture currently supported is `x86_64` (aka `AMD64` or `x64`)
 </details>
 
 <details>
@@ -46,14 +53,14 @@ The Microsoft Windows download directories ([LTS](https://xpra.org/lts/windows/)
 ## Light builds
 |Format|LTS|Stable|Beta|
 |------|---|------|----|
-|`EXE`|[Xpra-Light-x86_64_Setup.exe](https://xpra.org/lts/windows/Xpra-Light-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-Light-x86_64_Setup.exe.gpg)|[Xpra-Light-x86_64_Setup.exe](https://xpra.org/stable/windows/Xpra-Light-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light-x86_64_Setup.exe.gpg)|[Xpra-Light-x86_64_Setup.exe](https://xpra.org/beta/windows/Xpra-Light-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light-x86_64_Setup.exe.gpg)|
-|`MSI`|[Xpra-Light-x86_64.msi](https://xpra.org/lts/windows/Xpra-Light-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-Light-x86_64.msi.gpg)|[Xpra-Light-x86_64.msi](https://xpra.org/stable/windows/Xpra-Light-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light-x86_64.msi.gpg)|[Xpra-Light-x86_64.msi](https://xpra.org/beta/windows/Xpra-Light-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light-x86_64.msi.gpg)|
+|`EXE`|[Xpra-Light_Setup](https://xpra.org/lts/windows/Xpra-Light_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-Light_Setup.exe.gpg)|[Xpra-Light_Setup](https://xpra.org/stable/windows/Xpra-Light_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light_Setup.exe.gpg)|[Xpra-Light_Setup](https://xpra.org/beta/windows/Xpra-Light_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light_Setup.exe.gpg)|
+|`MSI`|[Xpra-Light](https://xpra.org/lts/windows/Xpra-Light.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-Light.msi.gpg)|[Xpra-Light](https://xpra.org/stable/windows/Xpra-Light.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light.msi.gpg)|[Xpra-Light](https://xpra.org/beta/windows/Xpra-Light.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light.msi.gpg)|
 
 ## Full builds
 |Format|LTS|Stable|Beta|
 |------|---|------|----|
-|`EXE`|[Xpra-x86_64_Setup.exe](https://xpra.org/lts/windows/Xpra-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-x86_64_Setup.exe.gpg)|[Xpra-x86_64_Setup.exe](https://xpra.org/stable/windows/Xpra-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-x86_64_Setup.exe.gpg)|[Xpra-x86_64_Setup.exe](https://xpra.org/beta/windows/Xpra-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-x86_64_Setup.exe.gpg)|
-|`MSI`|[Xpra-x86_64.msi](https://xpra.org/lts/windows/Xpra-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-x86_64.msi.gpg)|[Xpra-x86_64.msi](https://xpra.org/stable/windows/Xpra-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-x86_64.msi.gpg)|[Xpra-x86_64.msi](https://xpra.org/beta/windows/Xpra-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-x86_64.msi.gpg)|
+|`EXE`|[Xpra-x86_64_Setup](https://xpra.org/lts/windows/Xpra-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-x86_64_Setup.exe.gpg)|[Xpra-x86_64_Setup](https://xpra.org/stable/windows/Xpra-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-x86_64_Setup.exe.gpg)|[Xpra-x86_64_Setup](https://xpra.org/beta/windows/Xpra-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-x86_64_Setup.exe.gpg)|
+|`MSI`|[Xpra-x86_64](https://xpra.org/lts/windows/Xpra-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-x86_64.msi.gpg)|[Xpra-x86_64.msi](https://xpra.org/stable/windows/Xpra-x86_64) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-x86_64.msi.gpg)|[Xpra-x86_64.msi](https://xpra.org/beta/windows/Xpra-x86_64) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-x86_64.msi.gpg)|
 
 ## Alternatives
 * you can also install xpra using [MSYS2](http://www.msys2.org/) by running `pacman -S mingw-w64-x86_64-python3-xpra`. There are downsides to this installation method: no nvidia codecs or file association. You can control some of the components and dependencies manually, though this is not easy
@@ -94,8 +101,6 @@ If MacOS complains that the application is damaged, run: `sudo xattr -rd com.app
 ***
 
 # ![Linux](https://xpra.org/icons/linux.png) Linux
-The Linux stable repositories are all found here: https://xpra.org/stable/ \
-The beta repositories are here: https://xpra.org/beta/  
 
 Automated repository installation for supported distributions (Fedora, RHEL and clones, Debian and Ubuntu):
 ```shell
