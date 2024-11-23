@@ -93,8 +93,8 @@ git clone https://github.com/Xpra-org/xpra
 cd xpra
 ./setup.py install-repo
 ```
-Then you can just install `xpra` using your package manager.
-
+Then you can just install `xpra` using your package manager.  
+(for the `beta` or `lts` channels, use `install-beta-repo` or `install-lts-repo` subcommand instead)
 
 ## Sub-packages
 
