@@ -2,17 +2,20 @@
 
 Downloads are listed here for all the [supported platforms](./Platforms).\
 For most use cases, you can install [any supported version](./Versions) on both client and server.
+
+## Download Channels
 There are 3 separate repositories, each tracking a different version:
-* `LTS` is currently tracking the [v5.x](https://github.com/Xpra-org/xpra/tree/v5.x) Long Term Support releases
+* `LTS` contains the [v5.x](https://github.com/Xpra-org/xpra/tree/v5.x) Long Term Support releases
 * `stable` is currently tracking the latest branch from the v6.x series
 * `beta` is the most up-to-date channel
 
+## Source Downloads
 The source can be downloaded directly from https://github.com/Xpra-org/xpra, or using release snapshots:
 * [pypi releases](https://pypi.org/project/xpra/#history) (preferred)
 * [xpra.org](https://xpra.org/src/) (identical to pypi)
 * [github releases](https://github.com/Xpra-org/xpra/releases) (use as backup solution only)
 
-# ![Signatures](https://xpra.org/icons/authentication.png) Signatures
+## ![Signatures](https://xpra.org/icons/authentication.png) Signatures
 All the binary downloads are signed using the PGP key https://xpra.org/xpra.asc aka `F18AD6BB`, the key fingerprint is `B499 3B57 3231 48E3 7977  E5D8 7325 4CAD 1797 8FAF`.\
 For rather [tedious reasons](https://github.com/Xpra-org/xpra/issues/3446), you may need to import two almost identical versions of this key to use the repositories on Debian systems.
 
