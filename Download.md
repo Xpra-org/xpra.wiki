@@ -67,7 +67,7 @@ The macOS download directories ([LTS](https://xpra.org/lts/MacOS/), [stable](htt
 <details>
   <summary>Download Links</summary>
 
-The MacOS download directories ([LTS](https://xpra.org/lts/MacOS/), [stable](https://xpra.org/stable/MacOS/), [beta](https://xpra.org/beta/MacOS/)) contain:
+The latest builds for each MacOS download channel ([LTS](https://xpra.org/lts/MacOS/), [stable](https://xpra.org/stable/MacOS/) and [beta](https://xpra.org/beta/MacOS/)) are:
 |Architecture|Format|LTS Download|Stable Download|Beta Download|
 |:-----------|:-----|---------------------------:|--------------:|------------:|
 |x86_64|`DMG`|[Xpra.dmg](https://xpra.org/lts/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/x86_64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/stable/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/MacOS/x86_64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/beta/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/x86_64/Xpra.dmg.gpg)|
