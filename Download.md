@@ -26,8 +26,7 @@ For rather [tedious reasons](https://github.com/Xpra-org/xpra/issues/3446), you 
 <details>
   <summary>Download Formats</summary>
 
-The [microsoft windows download directory](https://xpra.org/dists/windows/) contains:
-
+The Microsoft Windows download directories ([LTS](https://xpra.org/lts/windows/), [stable](https://xpra.org/dists/windows/) and [beta](https://xpra.org/beta/windows/)) contain:
 |Format|Purpose|
 |------|-------|
 |`EXE`|General purpose installer|
@@ -55,22 +54,31 @@ You can also install xpra using [MSYS2](http://www.msys2.org/) by running `pacma
 
 # ![MacOS](https://xpra.org/icons/osx.png) MacOS
 <details>
+  <summary>Download Formats</summary>
+
+The macOS download directories ([LTS](https://xpra.org/lts/MacOS/), [stable](https://xpra.org/dists/MacOS/) and [beta](https://xpra.org/beta/MacOS/)) contain:
+
+|Format|Purpose|
+|------|-------|
+|`PKG`|Structured package format: preferred, will install file association|
+|`DMG`|Disk Image: general purpose installer|
+</details>
+
+<details>
   <summary>Download Links</summary>
 
 The [Mac OSX downloads](https://xpra.org/dists/MacOS/) directory contains:
-|Format|Purpose|Download Link|GPG Signature|
-|:-----|:------|------------:|------------:|
-|x86_64 `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg.gpg)
-|x86_64 `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/dists/MacOS/x86_64/Xpra.pkg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/MacOS/x86_64/Xpra.pkg.gpg)|
+|Architecture|Format|LTS Download|Stable Download|Beta Download|
+|:-----------|:-----|---------------------------:|--------------:|------------:|
+|x86_64|`DMG`|[Xpra.dmg](https://xpra.org/lts/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/x86_64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/beta/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/x86_64/Xpra.dmg.gpg)|
+|x86_64|`PKG`|[Xpra.pkg](https://xpra.org/lts/MacOS/x86_64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/x86_64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/stable/MacOS/x86_64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/MacOS/x86_64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/beta/MacOS/x86_64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/x86_64/Xpra.pkg.gpg)|
 |||||
-|arm64 `DMG`|Disk Image|[Xpra.dmg](https://xpra.org/dists/MacOS/arm64/Xpra.dmg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.dmg.gpg)
-|arm64 `PKG`|PKG Installer|[Xpra.pkg](https://xpra.org/dists/MacOS/arm64/Xpra.pkg)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.pkg.gpg)|
+|arm64|`DMG`|[Xpra.dmg](https://xpra.org/lts/MacOS/arm64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/arm64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/stable/MacOS/arm64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/MacOS/arm64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/beta/MacOS/arm64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.dmg.gpg)|
+|arm64|`PKG`|[Xpra.pkg](https://xpra.org/lts/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/arm64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/dists/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/dists/MacOS/arm64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.pkg.gpg)|
 
 These MacOS packages are *not notarized*, please see [Can't you just right click?](https://lapcatsoftware.com/articles/unsigned.html) for installation.
 
 If MacOS complains that the application is damaged, run: `sudo xattr -rd com.apple.quarantine /Applications/Xpra.app`
-
-The beta MacOS builds can be found here: https://xpra.org/beta/MacOS
 </details>
 
 ***
@@ -149,7 +157,7 @@ Should you wish to do so, you can also [build your own packages](./Building-RPM)
 |[Debian Bookworm](https://www.debian.org/releases/bookworm/)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bookworm/xpra-beta.sources)|
 |[Debian Trixie](https://wiki.debian.org/DebianTrixie)|_(*)_ use beta only until ABI is stable|_(*)_ use beta only until ABI is stable|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/trixie/xpra-beta.sources)|
 |[Debian Sid](https://www.debian.org/releases/sid/)|_(*)_ use beta only|_(*)_ use beta only|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/sid/xpra-beta.sources)|
-|[Ubuntu Bionic Beaver _(*)_](https://wiki.ubuntu.com/BionicBeaver)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra-lts.sources)|not available|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra-beta.sources)|
+|[Ubuntu Bionic Beaver](https://wiki.ubuntu.com/BionicBeaver)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra-lts.sources)|_(*)_ not available|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/bionic/xpra-beta.sources)|
 |[Ubuntu Focal Fossa](https://wiki.ubuntu.com/FocalFossa)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/focal/xpra-beta.sources)|
 |[Ubuntu Jammy Jellyfish](https://releases.ubuntu.com/22.04/)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/jammy/xpra-beta.sources)|
 |[Ubuntu Mantic Minotaur](https://launchpad.net/ubuntu/mantic)|[xpra-lts.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra-lts.sources)|[xpra.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra.sources)|[xpra-beta.sources](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/mantic/xpra-beta.sources)|
