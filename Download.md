@@ -32,22 +32,32 @@ The Microsoft Windows download directories ([LTS](https://xpra.org/lts/windows/)
 |`EXE`|General purpose installer|
 |`MSI`|alternative installer for unattended installations|
 |`ZIP`|local installation without administrative rights|
+
+|Build Type|Differentiation|
+|----------|---------------|
+|`Light`|Low disk space usage, more limited codec support|
+|`Full`|Complete installation with all codecs, including server support - much bigger|
+
 </details>
 
 <details>
   <summary>Download Links</summary>
 
-|Format|Light Build|GPG Signature|Full Build|GPG Signature|
-|------|-----------|-------------|----------|-------------|
-|`EXE`|[Xpra-Light-x86_64_Setup.exe](https://xpra.org/stable/windows/Xpra-Light-x86_64_Setup.exe)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light-x86_64_Setup.exe.gpg)|[Xpra-x86_64_Setup.exe](https://xpra.org/stable/windows/Xpra-x86_64_Setup.exe)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-x86_64_Setup.exe.gpg)
-|`MSI`|[Xpra-Light-x86_64.msi](https://xpra.org/stable/windows/Xpra-Light-x86_64.msi)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light-x86_64.msi.gpg)|[Xpra-Light-x86_64.msi](https://xpra.org/stable/windows/Xpra-Light-x86_64.msi)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light-x86_64.msi.gpg)|
-|`ZIP`|[Xpra-Light.zip](https://xpra.org/stable/windows/Xpra-Light.zip)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light.zip.gpg)|[Xpra-Light.zip](https://xpra.org/stable/windows/Xpra-Light.zip)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light.zip.gpg)|
+## Light builds
+|Format|LTS|Stable|Beta|
+|------|---|------|----|
+|`EXE`|[Xpra-Light-x86_64_Setup.exe](https://xpra.org/lts/windows/Xpra-Light-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-Light-x86_64_Setup.exe.gpg)|[Xpra-Light-x86_64_Setup.exe](https://xpra.org/stable/windows/Xpra-Light-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light-x86_64_Setup.exe.gpg)|[Xpra-Light-x86_64_Setup.exe](https://xpra.org/beta/windows/Xpra-Light-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light-x86_64_Setup.exe.gpg)|
+|`MSI`|[Xpra-Light-x86_64.msi](https://xpra.org/lts/windows/Xpra-Light-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-Light-x86_64.msi.gpg)|[Xpra-Light-x86_64.msi](https://xpra.org/stable/windows/Xpra-Light-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light-x86_64.msi.gpg)|[Xpra-Light-x86_64.msi](https://xpra.org/beta/windows/Xpra-Light-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-Light-x86_64.msi.gpg)|
 
-The `Light` builds have more limited codec support and do not include any of the server components, which is why those builds use a lot less disk space.
+## Full builds
+|Format|LTS|Stable|Beta|
+|------|---|------|----|
+|`EXE`|[Xpra-x86_64_Setup.exe](https://xpra.org/lts/windows/Xpra-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-x86_64_Setup.exe.gpg)|[Xpra-x86_64_Setup.exe](https://xpra.org/stable/windows/Xpra-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-x86_64_Setup.exe.gpg)|[Xpra-x86_64_Setup.exe](https://xpra.org/beta/windows/Xpra-x86_64_Setup.exe) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-x86_64_Setup.exe.gpg)|
+|`MSI`|[Xpra-x86_64.msi](https://xpra.org/lts/windows/Xpra-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/windows/Xpra-x86_64.msi.gpg)|[Xpra-x86_64.msi](https://xpra.org/stable/windows/Xpra-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/windows/Xpra-x86_64.msi.gpg)|[Xpra-x86_64.msi](https://xpra.org/beta/windows/Xpra-x86_64.msi) [![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/windows/Xpra-x86_64.msi.gpg)|
 
-The beta builds can be found here: https://xpra.org/beta/windows/
-
-You can also install xpra using [MSYS2](http://www.msys2.org/) by running `pacman -S mingw-w64-x86_64-python3-xpra`. There are downsides to this installation method: no nvidia codecs or file association. You can control some of the components and dependencies manually, though this is not easy.
+## Alternatives
+* you can also install xpra using [MSYS2](http://www.msys2.org/) by running `pacman -S mingw-w64-x86_64-python3-xpra`. There are downsides to this installation method: no nvidia codecs or file association. You can control some of the components and dependencies manually, though this is not easy
+* [build from source](https://github.com/Xpra-org/xpra/blob/master/docs/Build/MSWindows.md)
 </details>
 
 ***
