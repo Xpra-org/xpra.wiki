@@ -26,7 +26,7 @@ For rather [tedious reasons](https://github.com/Xpra-org/xpra/issues/3446), you 
 <details>
   <summary>Download Formats</summary>
 
-The Microsoft Windows download directories ([LTS](https://xpra.org/lts/windows/), [stable](https://xpra.org/dists/windows/) and [beta](https://xpra.org/beta/windows/)) contain:
+The Microsoft Windows download directories ([LTS](https://xpra.org/lts/windows/), [stable](https://xpra.org/stable/windows/) and [beta](https://xpra.org/beta/windows/)) contain:
 |Format|Purpose|
 |------|-------|
 |`EXE`|General purpose installer|
@@ -39,9 +39,9 @@ The Microsoft Windows download directories ([LTS](https://xpra.org/lts/windows/)
 
 |Format|Light Build|GPG Signature|Full Build|GPG Signature|
 |------|-----------|-------------|----------|-------------|
-|`EXE`|[Xpra-Light-x86_64_Setup.exe](https://xpra.org/dists/windows/Xpra-Light-x86_64_Setup.exe)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light-x86_64_Setup.exe.gpg)|[Xpra-x86_64_Setup.exe](https://xpra.org/dists/windows/Xpra-x86_64_Setup.exe)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-x86_64_Setup.exe.gpg)
-|`MSI`|[Xpra-Light-x86_64.msi](https://xpra.org/dists/windows/Xpra-Light-x86_64.msi)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light-x86_64.msi.gpg)|[Xpra-Light-x86_64.msi](https://xpra.org/dists/windows/Xpra-Light-x86_64.msi)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light-x86_64.msi.gpg)|
-|`ZIP`|[Xpra-Light.zip](https://xpra.org/dists/windows/Xpra-Light.zip)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light.zip.gpg)|[Xpra-Light.zip](https://xpra.org/dists/windows/Xpra-Light.zip)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light.zip.gpg)|
+|`EXE`|[Xpra-Light-x86_64_Setup.exe](https://xpra.org/stable/windows/Xpra-Light-x86_64_Setup.exe)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light-x86_64_Setup.exe.gpg)|[Xpra-x86_64_Setup.exe](https://xpra.org/stable/windows/Xpra-x86_64_Setup.exe)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-x86_64_Setup.exe.gpg)
+|`MSI`|[Xpra-Light-x86_64.msi](https://xpra.org/stable/windows/Xpra-Light-x86_64.msi)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light-x86_64.msi.gpg)|[Xpra-Light-x86_64.msi](https://xpra.org/stable/windows/Xpra-Light-x86_64.msi)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/dists/windows/Xpra-Light-x86_64.msi.gpg)|
+|`ZIP`|[Xpra-Light.zip](https://xpra.org/stable/windows/Xpra-Light.zip)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light.zip.gpg)|[Xpra-Light.zip](https://xpra.org/stable/windows/Xpra-Light.zip)|[![authentication icon](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication.png?raw=true)](https://xpra.org/stable/windows/Xpra-Light.zip.gpg)|
 
 The `Light` builds have more limited codec support and do not include any of the server components, which is why those builds use a lot less disk space.
 
@@ -67,14 +67,14 @@ The macOS download directories ([LTS](https://xpra.org/lts/MacOS/), [stable](htt
 <details>
   <summary>Download Links</summary>
 
-The [Mac OSX downloads](https://xpra.org/dists/MacOS/) directory contains:
+The MacOS download directories ([LTS](https://xpra.org/lts/MacOS/), [stable](https://xpra.org/stable/MacOS/), [beta](https://xpra.org/beta/MacOS/)) contain:
 |Architecture|Format|LTS Download|Stable Download|Beta Download|
 |:-----------|:-----|---------------------------:|--------------:|------------:|
-|x86_64|`DMG`|[Xpra.dmg](https://xpra.org/lts/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/x86_64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/dists/MacOS/x86_64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/beta/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/x86_64/Xpra.dmg.gpg)|
+|x86_64|`DMG`|[Xpra.dmg](https://xpra.org/lts/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/x86_64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/stable/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/MacOS/x86_64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/beta/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/x86_64/Xpra.dmg.gpg)|
 |x86_64|`PKG`|[Xpra.pkg](https://xpra.org/lts/MacOS/x86_64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/x86_64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/stable/MacOS/x86_64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/MacOS/x86_64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/beta/MacOS/x86_64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/x86_64/Xpra.pkg.gpg)|
 |||||
 |arm64|`DMG`|[Xpra.dmg](https://xpra.org/lts/MacOS/arm64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/arm64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/stable/MacOS/arm64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/MacOS/arm64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/beta/MacOS/arm64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.dmg.gpg)|
-|arm64|`PKG`|[Xpra.pkg](https://xpra.org/lts/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/arm64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/dists/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/dists/MacOS/arm64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.pkg.gpg)|
+|arm64|`PKG`|[Xpra.pkg](https://xpra.org/lts/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/arm64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/stable/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/MacOS/arm64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.pkg.gpg)|
 
 These MacOS packages are *not notarized*, please see [Can't you just right click?](https://lapcatsoftware.com/articles/unsigned.html) for installation.
 
@@ -84,7 +84,7 @@ If MacOS complains that the application is damaged, run: `sudo xattr -rd com.app
 ***
 
 # ![Linux](https://xpra.org/icons/linux.png) Linux
-The Linux stable repositories are all found here: https://xpra.org/dists/ \
+The Linux stable repositories are all found here: https://xpra.org/stable/ \
 The beta repositories are here: https://xpra.org/beta/  
 
 Automated repository installation for supported distributions (Fedora, RHEL and clones, Debian and Ubuntu):
