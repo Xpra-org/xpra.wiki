@@ -51,8 +51,7 @@ The only architecture currently supported is `x86_64` (aka `AMD64` or `x64`), `a
 
 ### Signature and SBOM
 * ![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true) the signatures can be verified using `GPG`, see details above
-* ![sbom](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/cyclonedx-small.png?raw=true) the sbom files uses the [cyclonedx](https://cyclonedx.org/) JSON file format (these files are not available for all releases yet)
-
+* ![sbom](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/cyclonedx-small.png?raw=true) the sbom files uses the [cyclonedx](https://cyclonedx.org/) JSON file format, these files are not available for all releases yet and may be incomplete for non-Light builds
 
 </details>
 
