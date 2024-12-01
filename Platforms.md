@@ -43,7 +43,7 @@ Installations that do not use the default desktop environment belong in tier-3.
 # ![Windows](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/win32.png) Microsoft Windows
 
 Only Microsoft Windows versions 10 and 11 are actively supported.  
-Windows 7 and Windows 8.x should also work, as well as Windows Server editions.
+Windows 8.x should also work, as well as recent Windows Server editions.
 
 ***
 # ![MacOS](https://raw.githubusercontent.com/Xpra-org/xpra/master/docs/images/icons/osx.png) MacOS
