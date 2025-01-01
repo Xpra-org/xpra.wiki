@@ -139,7 +139,7 @@ As long as you avoid [buggy downstream packages](https://github.com/Xpra-org/xpr
 <details>
   <summary>Download Links</summary>
 
-* download the chosen repository file (stable or beta) into `/etc/yum.repos.d` as root, ie: for
+* download the chosen repository file (`stable`, `lts` or `beta`) into `/etc/yum.repos.d` as root, ie: for
 Fedora:
 ```shell
 # also available:
@@ -163,7 +163,8 @@ wget -O /etc/yum.repos.d/xpra.repo https://raw.githubusercontent.com/Xpra-org/xp
 
 Starting with version 5, the RPM packages depend on [rpmfusion](https://rpmfusion.org/) packages for some codecs, RHEL and clones also depend on [EPEL](https://docs.fedoraproject.org/en-US/epel/) packages.  
 To enable `crb`: `dnf config-manager --set-enabled crb`  
-Should you wish to do so, you can also [build your own packages](./Building-RPM).
+Should you wish to do so, you can also [build your own packages](./Building-RPM).  
+Unreleased distributions (ie: `Fedora Rawhide`, `RedHat 10 clones`) should use the beta repositories, your mileage may vary.
 </details>
 
 
