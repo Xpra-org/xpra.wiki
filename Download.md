@@ -125,7 +125,7 @@ cd xpra
 ./setup.py install-repo
 ```
 Then you can just install `xpra` using your package manager.  
-(for the `beta` or `lts` channels, use `install-beta-repo` or `install-lts-repo` subcommand instead)
+(for the `beta` or `lts` channels, use the `install-beta-repo` or `install-lts-repo` subcommands instead)
 
 ## Sub-packages
 
