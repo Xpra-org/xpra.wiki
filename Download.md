@@ -112,7 +112,8 @@ The latest builds for each MacOS download channel ([LTS](https://xpra.org/lts/Ma
 
 These MacOS packages are *not notarized*, please see [Can't you just right click?](https://lapcatsoftware.com/articles/unsigned.html) for installation.
 
-If MacOS complains that the application is damaged, run: `sudo xattr -rd com.apple.quarantine /Applications/Xpra.app`
+🔴 If MacOS complains that the application is damaged, run:\
+`sudo xattr -rd com.apple.quarantine /Applications/Xpra.app`
 
 ***
 
