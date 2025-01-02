@@ -108,11 +108,11 @@ The latest builds for each MacOS download channel ([LTS](https://xpra.org/lts/Ma
 |||||
 |arm64|`DMG`|[Xpra.dmg](https://xpra.org/lts/MacOS/arm64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/arm64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/stable/MacOS/arm64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/MacOS/arm64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/beta/MacOS/arm64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.dmg.gpg)|
 |arm64|`PKG`|[Xpra.pkg](https://xpra.org/lts/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/arm64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/stable/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/MacOS/arm64/Xpra.pkg.gpg)|[Xpra.pkg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra.pkg.gpg)|
+</details>
 
 These MacOS packages are *not notarized*, please see [Can't you just right click?](https://lapcatsoftware.com/articles/unsigned.html) for installation.
 
 If MacOS complains that the application is damaged, run: `sudo xattr -rd com.apple.quarantine /Applications/Xpra.app`
-</details>
 
 ***
 
