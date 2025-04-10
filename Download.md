@@ -202,7 +202,7 @@ Unreleased distributions (ie: `Fedora Rawhide`, `RedHat 10 clones`) should use t
 
 The DEB repositories may require the "universe" repository source to be activated to get all the features.  
 _(*)_ Distributions that do not provide a stable ABI should enable the beta repository.  
-_(*)_ Older distributions can only run xpra 3.1.x and not later versions.
+_(*)_ Older distributions can only run xpra 5.x and not later versions.
 </details>
 
 ***
