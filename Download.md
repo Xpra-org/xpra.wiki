@@ -5,7 +5,7 @@ For most use cases, you can install [any supported version](./Versions) on both 
 
 ## Download Channels
 There are 3 separate repositories which you can browse, each tracking a different version:
-* [`LTS`](https://xpra.org/lts) contains the [v5.x](https://github.com/Xpra-org/xpra/tree/v5.x) Long Term Support releases
+* [`LTS`](https://xpra.org/lts) contains the [v5.1.x](https://github.com/Xpra-org/xpra/tree/v5.1.x) Long Term Support releases
 * [`stable`](https://xpra.org/stable) is currently tracking the latest branch from the v6.x series
 * [`beta`](https://xpra.org/beta) is the most up-to-date channel
 
