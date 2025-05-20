@@ -4,16 +4,10 @@ Downloads are listed here for all the [supported platforms](./Platforms).\
 For most use cases, you can install [any supported version](./Versions) on both client and server.
 
 ## Download Channels
-There are 3 separate repositories, each tracking a different version:
-* `LTS` contains the [v5.x](https://github.com/Xpra-org/xpra/tree/v5.x) Long Term Support releases
-* `stable` is currently tracking the latest branch from the v6.x series
-* `beta` is the most up-to-date channel
-
-### Browse these repositories
-You can browse the repositories directly here:
-* [lts](https://xpra.org/lts)
-* [stable](https://xpra.org/stable)
-* [beta](https://xpra.org/beta)
+There are 3 separate repositories which you can browse, each tracking a different version:
+* [`LTS`](https://xpra.org/lts) contains the [v5.x](https://github.com/Xpra-org/xpra/tree/v5.x) Long Term Support releases
+* [`stable`](https://xpra.org/stable) is currently tracking the latest branch from the v6.x series
+* [`beta`](https://xpra.org/beta) is the most up-to-date channel
 
 ## Source Downloads
 The source can be downloaded directly from https://github.com/Xpra-org/xpra, or using release snapshots:
