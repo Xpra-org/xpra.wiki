@@ -2,9 +2,8 @@
 There are usually 2 versions supported concurrently and one in development which you can [download](./Download) from the [github repository](https://github.com/Xpra-org/xpra):
 |Version|Details|Planned EOL Date|
 |:------|-------|----------------|
-|[v5.x](../../tree/v5.x)|LTS version|2026|
-|[v6.2.x](../../tree/v6.2.x)|Current version|Q1 2025|
-|[v6.3.x](../../tree/v6.2.x)|Soon to be released|Q3 2025|
+|[v5.1.x](../../tree/v5.1.x)|LTS+1 version|2027|
+|[v6.3.x](../../tree/v6.3.x)|Current version|Q3 2025|
 |[master](../../tree/)|the current development tree (will become v6.4)|TBC|
 
 New major versions are generally released at least once a year (more or less - when it is ready), followed by minor updates as needed.  
