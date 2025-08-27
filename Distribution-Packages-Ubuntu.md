@@ -11,6 +11,7 @@ The number one support request on the bug tracker, mailing list and IRC channel 
 <br />
 
 This list is by no means exhaustive, but it should be enough to understand why the Ubuntu packages should be avoided (some of those issues are seriously debilitating):
+* ["stop" command kills host X](https://github.com/Xpra-org/xpra/issues/1032)
 * [Why can't I start xpra on a remote host and connect to it?](https://lists.devloop.org.uk/pipermail/shifter-users/2019-December/002450.html) - Lubuntu 18.04
 * [xpra ubuntu html5 server problems](https://superuser.com/questions/1199110/) : html5 client is missing (also: [I could not get the example html5 client working..](https://github.com/mviereck/x11docker/issues/204#issuecomment-574943308))
 * tty permissions issues with [Xdummy](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Xdummy.md)
@@ -51,10 +52,10 @@ And many many more..
 
 
 Then the usage examples they are using at https://help.ubuntu.com/community/Xpra are out of date and plain wrong - don't do this:
-```
+```shell
 xpra start :7;DISPLAY=:7 firefox`
 ```
 Do this instead:
-```
-xpra start :7 --start=firefox
+```shell
+xpra seamless :7 --start=firefox
 ```
