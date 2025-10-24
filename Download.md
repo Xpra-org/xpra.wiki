@@ -114,14 +114,21 @@ These MacOS packages are *not notarized*, please see [Can't you just right click
 
 # ![Linux](https://xpra.org/icons/linux.png) Linux
 
-Automated repository installation for supported distributions (Fedora, RHEL and clones, Debian and Ubuntu):
+Automated repository installation for supported distributions (Fedora, RHEL and clones, Debian and Ubuntu) using a shell script:
+```shell
+curl https://xpra.org/get-xpra.sh | bash
+```
+
+---
+
+Or as separate steps:
 ```shell
 git clone https://github.com/Xpra-org/xpra
 cd xpra
 ./setup.py install-repo
 ```
 Then you can just install `xpra` using your package manager.  
-(for the `beta` or `lts` channels, use the `install-beta-repo` or `install-lts-repo` subcommands instead)
+To install the `beta` or `lts` channels, use the `install-beta-repo` or `install-lts-repo` subcommands instead.
 
 ## Sub-packages
 
