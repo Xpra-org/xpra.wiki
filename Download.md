@@ -219,17 +219,17 @@ DISTRO="noble"
 # REPO="xpra-lts"
 # REPO="xpra-beta"
 REPO="xpra"
-#install https support for apt (which may be installed already):
+# install https support for apt (which may be installed already):
 apt update
 apt install apt-transport-https software-properties-common
 apt install ca-certificates
 # add xpra GPG key:
 wget -O "/usr/share/keyrings/xpra.asc" https://xpra.org/xpra.asc
 # add the xpra repository:
-wget -O "/etc/apt/sources.list.d/xpra.sources" https://xpra.org/repos/$DISTRO/${REPO}.sources
+wget -O "/etc/apt/sources.list.d/xpra.sources" https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/$DISTRO/$REPO.sources
 # install the xpra package:
 apt update
 apt install xpra
 ```
-For other distributions, simply change `DISTRO` to match your distribution name.
+For other distributions or variants, simply change `DISTRO` to match your distribution name.
 </details>
