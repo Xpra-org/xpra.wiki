@@ -162,7 +162,6 @@ wget -O /etc/yum.repos.d/xpra.repo https://raw.githubusercontent.com/Xpra-org/xp
 |[RedHat Enterprise Linux](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux)| use AlmaLinux repository | use AlmaLinux repository |
 |[CentOS](https://www.centos.org/)| use AlmaLinux repository | use AlmaLinux repository |
 |[CentOS Stream](https://www.centos.org/)|[xpra-lts.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra-lts.repo)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/CentOS-Stream/xpra-beta.repo)|
-|[OracleLinux](https://www.oracle.com/linux/)|[xpra-lts.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra-lts.repo)|[xpra.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra.repo)|[xpra-beta.repo](https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/oraclelinux/xpra-beta.repo)|
 
 
 Starting with version 5, the RPM packages depend on [rpmfusion](https://rpmfusion.org/) packages for some codecs, RHEL and clones also depend on [EPEL](https://docs.fedoraproject.org/en-US/epel/) packages.  
