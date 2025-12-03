@@ -64,4 +64,5 @@ More download information here: [downloads](./Download)
 |v6.0.x|2024-07|
 |v6.1.x|2024-10|
 |v6.2.x|2025-04|
+|v6.3.x|2025-12|
 </details>
