@@ -41,11 +41,11 @@ The Microsoft Windows download directories ([LTS](https://xpra.org/lts/MSWindows
 |`Full`|Complete installation with all codecs, including server support - much bigger|
 
 ### Architectures
-The only architecture currently fully supported is `x86_64` (aka `AMD64` or `x64`), `arm64` builds may have some limitations.
+Both `x86_64` (aka `AMD64` or `x64`) and `arm64` are fully supported, but `arm64` builds has more limited hardware support.
 
 ### Signature and SBOM
 * ![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true) the signatures can be verified using `GPG`, see details above
-* ![sbom](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/cyclonedx-small.png?raw=true) the sbom files uses the [cyclonedx](https://cyclonedx.org/) JSON file format, these files are not available for all releases yet and may be incomplete for non-Light builds
+* ![sbom](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/cyclonedx-small.png?raw=true) the sbom files uses the [cyclonedx](https://cyclonedx.org/) JSON file format, these files may be slightly incomplete for non-Light builds
 
 ### Unattended installations
 * use the `MSI` installer
