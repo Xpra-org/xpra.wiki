@@ -10,12 +10,11 @@
 
 |Platform|Architectures|Tier|
 |------------|--------|-----|
-|MS Windows 10 and 11|`x86_64`|1|
+|MS Windows 10 and 11|`x86_64` and `arm64`|1|
 |MacOS 12 and later|`x86_64` and `arm64`|1|
 |Fedora & RHEL 8/9|`x86_64`|1|
 |Fedora & RHEL 8/9|`arm64` and `riscv64`|2|
 |Debian & Ubuntu clients|`x86_64`|2|
-|MS Windows 10 and 11|`arm64`|2|
 |Everything else|all|3|
 
 Common examples for _"Everything else"_: all 32-bit builds, architectures not listed above (ie: `arm64` and `riscv64` on other platforms), servers running on Debian & Ubuntu, etc..
@@ -43,8 +42,7 @@ Installations that do not use the default desktop environment belong in tier-3.
 
 # ![Windows](https://raw.githubusercontent.com/Xpra-org/xpra/master/fs/share/xpra/icons/win32.png) Microsoft Windows
 
-Only Microsoft Windows versions 10 and 11 are actively supported.  
-Windows 8.x should also work, as well as recent Windows Server editions.
+Only Microsoft Windows versions 10 and 11 are actively supported, recent Windows Server editions also work well.
 
 ***
 # ![MacOS](https://raw.githubusercontent.com/Xpra-org/xpra/master/docs/images/icons/osx.png) MacOS
