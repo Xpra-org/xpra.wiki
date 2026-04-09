@@ -1,5 +1,19 @@
 ![Download](https://xpra.org/icons/download.png)
 
+Download shortcuts:
+
+[![MS Windows](https://xpra.org/icons/win32.png)](#-microsoft-windows)
+[![MacOS](https://xpra.org/icons/osx.png)](#-macos)
+[![RPM](https://xpra.org/icons/rpm.png)](#-for-rpm-distributions)
+[![Debian](https://xpra.org/icons/debian.png)](#-for-debian-based-distributions)
+
+<p></p>
+&nbsp;
+<p></p>
+
+---
+
+
 Downloads are listed here for all the [supported platforms](./Platforms).\
 For most use cases, you can install [any supported version](./Versions) on both client and server.
 
