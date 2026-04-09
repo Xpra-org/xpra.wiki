@@ -19,6 +19,14 @@ The source can be downloaded directly from https://github.com/Xpra-org/xpra, or 
 All the binary downloads are signed using the PGP key https://xpra.org/xpra.asc aka `F18AD6BB`, the key fingerprint is `B499 3B57 3231 48E3 7977  E5D8 7325 4CAD 1797 8FAF`.\
 For rather [tedious reasons](https://github.com/Xpra-org/xpra/issues/3446), you may need to import two almost identical versions of this key to use the repositories on Debian systems.
 
+## Build Types
+MS Windows and MacOS builds are binary bundles containing dozens of libraries,
+as a result they come in two variants:
+|Build Type|Differentiation|
+|----------|---------------|
+|`Light`   |Low disk space usage, more limited codec support|
+|`Full`    |Complete installation with all codecs, including server support - much bigger|
+
 ***
 
 # ![MS Windows](https://xpra.org/icons/win32.png) Microsoft Windows
@@ -33,12 +41,6 @@ The Microsoft Windows download directories ([LTS](https://xpra.org/lts/MSWindows
 |`EXE`|General purpose installer|
 |`MSI`|alternative installer for unattended installations|
 |`ZIP`|local installation without administrative rights, missing file association|
-
-### Build Types
-|Build Type|Differentiation|
-|----------|---------------|
-|`Light`|Low disk space usage, more limited codec support|
-|`Full`|Complete installation with all codecs, including server support - much bigger|
 
 ### Architectures
 Both `x86_64` (aka `AMD64` or `x64`) and `arm64` are fully supported, but `arm64` builds has more limited hardware support.
@@ -100,6 +102,15 @@ The macOS download directories ([LTS](https://xpra.org/lts/MacOS/), [stable](htt
   <summary>Download Links</summary>
 
 The latest builds for each MacOS download channel ([LTS](https://xpra.org/lts/MacOS/), [stable](https://xpra.org/stable/MacOS/) and [beta](https://xpra.org/beta/MacOS/)) are:
+## Light builds
+(only available with the `arm64` beta channel for now)
+|Architecture|Format|LTS Download|Stable Download|Beta Download|
+|:-----------|:-----|---------------------------:|--------------:|------------:|
+|arm64|`DMG`| n/a | n/a |[Xpra-Light.dmg](https://xpra.org/beta/MacOS/arm64/Xpra-Light.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra-Light.dmg.gpg)|
+|arm64|`PKG`| n/a | n/a |[Xpra-Light.pkg](https://xpra.org/beta/MacOS/arm64/Xpra.pkg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/arm64/Xpra-Light.pkg.gpg)|
+
+
+## Full builds
 |Architecture|Format|LTS Download|Stable Download|Beta Download|
 |:-----------|:-----|---------------------------:|--------------:|------------:|
 |x86_64|`DMG`|[Xpra.dmg](https://xpra.org/lts/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/lts/MacOS/x86_64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/stable/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/stable/MacOS/x86_64/Xpra.dmg.gpg)|[Xpra.dmg](https://xpra.org/beta/MacOS/x86_64/Xpra.dmg) [![signature](https://github.com/Xpra-org/xpra/blob/master/fs/share/xpra/icons/authentication-small.png?raw=true)](https://xpra.org/beta/MacOS/x86_64/Xpra.dmg.gpg)|
