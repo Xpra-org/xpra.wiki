@@ -3,8 +3,8 @@ There are usually 2 versions supported concurrently and one in development which
 |Version|Details|Planned EOL Date|
 |:------|-------|----------------|
 |[v5.1.x](../../tree/v5.1.x)|LTS+1 version|2027|
-|[v6.4.x](../../tree/v6.4.x)|Current version|Q2 2026|
-|[master](../../tree/)|the current development tree (will become v6.5)|TBC|
+|[v6.5.x](../../tree/v6.5.x)|Current version|Q3 2026|
+|[master](../../tree/)|the current development tree (will become v6.6)|TBC|
 
 New major versions are generally released at least once a year (more or less - when it is ready), followed by minor updates as needed.  
 You can find some statistics on an older version of the project here: [openhub: xpra](https://www.openhub.net/p/xpra).
