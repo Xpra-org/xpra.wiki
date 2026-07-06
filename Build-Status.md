@@ -29,3 +29,29 @@ Updated 2026-07-06
 | rockylinux | 8.10 | x86_64 | [🔴](https://xpra.org/lts/rockylinux/8.10/x86_64/) | [🟢](https://xpra.org/stable/rockylinux/8.10/x86_64/) | [🟢](https://xpra.org/beta/rockylinux/8.10/x86_64/) |
 | rockylinux | 9.7 | x86_64 | [🔴](https://xpra.org/lts/rockylinux/9.7/x86_64/) | [🟢](https://xpra.org/stable/rockylinux/9.7/x86_64/) | ⚪ |
 | rockylinux | 10.2 | x86_64 | [🔴](https://xpra.org/lts/rockylinux/10.2/x86_64/) | [🟢](https://xpra.org/stable/rockylinux/10.2/x86_64/) | ⚪ |
+
+---
+
+Lower-tier platforms:
+
+| distro | variant | arch | lts (5.1.6) | stable (6.5.1) | beta (6.6) |
+|---|---|---|---|---|---|
+| CentOS | stream9 | aarch64 | 🔴 | 🔴 | 🔴 |
+| Debian | bookworm | aarch64 | 🔴 | 🔴 | 🔴 |
+| Debian | forky | aarch64 | 🔴 | ⚪ | ⚪ |
+| Debian | forky | riscv64 | 🟢 | ⚪ | ⚪ |
+| Debian | sid | aarch64 | 🔴 | 🔴 | 🔴 |
+| Debian | sid | riscv64 | 🟢 | 🔴 | 🔴 |
+| Debian | trixie | aarch64 | 🔴 | 🔴 | 🔴 |
+| Debian | trixie | riscv64 | 🟢 | 🔴 | 🔴 |
+| Fedora | 43 | aarch64 | 🔴 | 🔴 | 🔴 |
+| Fedora | 44 | aarch64 | 🔴 | 🔴 | ⚪ |
+| Ubuntu | jammy | aarch64 | 🔴 | 🔴 | ⚪ |
+| Ubuntu | noble | aarch64 | 🔴 | 🔴 | ⚪ |
+| Ubuntu | resolute | aarch64 | 🔴 | 🔴 | ⚪ |
+| Windows | full | aarch64 | 🟢 | 🟢 | 🟢 |
+| Windows | light | aarch64 | 🔴 | 🟢 | 🟢 |
+| macOS | full | aarch64 | 🟢 | 🟢 | 🟢 |
+| macOS | light | aarch64 | 🔴 | 🟢 | 🟢 |
+
+
