@@ -23,6 +23,8 @@ There are 3 separate repositories which you can browse, each tracking a differen
 * [`stable`](https://xpra.org/stable) is currently tracking the latest branch from the v6.x series
 * [`beta`](https://xpra.org/beta) is the most up-to-date channel
 
+The status of each distribution / variant / arch / channel is regularly updated here: https://github.com/Xpra-org/xpra/wiki/Build-Status
+
 ## Source Downloads
 The source can be downloaded directly from https://github.com/Xpra-org/xpra, or using release snapshots:
 * [pypi releases](https://pypi.org/project/xpra/#history) (preferred)
