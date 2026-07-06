@@ -2,7 +2,7 @@ This data is generated using [this script](https://github.com/Xpra-org/repo-buil
 
 For up to date information see:
 * [lts](https://xpra.org/lts/info.html)
-* [stable](https://xpra.org/lts/stable.html)
+* [stable](https://xpra.org/stable/info.html)
 * [beta](https://xpra.org/beta/info.html)
 
 
