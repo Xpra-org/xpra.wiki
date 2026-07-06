@@ -4,6 +4,7 @@ Unlike the [extensive documentation](https://github.com/Xpra-org/xpra/blob/maste
 the information on this wiki may change over time:
 * [Versions supported](./Versions), and those that have been EOLed
 * [Download](./Download) instructions (repositories, signed packages, etc)
+* [Build-Status](./Build-Status) per distribution / variant / arch / channel availability
 * [Platforms](./Platforms) supported
 * [Distribution Packages](./Distribution-Packages) and why you should avoid them
 * [Bug reporting guidelines](./Reporting-Bugs)
