@@ -1,6 +1,14 @@
 This data is generated using [this script](https://github.com/Xpra-org/repo-build-scripts/blob/19e2feca4eaeca5447c9e261ae1fd08f9744ddef/list-missing) from the xpra.org repositories.
 
-Updated 2026-07-06
+For up to date information see:
+* [lts](https://xpra.org/lts/info.html)
+* [stable](https://xpra.org/lts/stable.html)
+* [beta](https://xpra.org/beta/info.html)
+
+
+----
+
+Summary updated 2026-07-06
 | distro | variant | arch | lts (5.1.6) | stable (6.5.1) | beta (6.6) |
 |---|---|---|---|---|---|
 | CentOS | stream9 | x86_64 | [🔴](https://xpra.org/lts/CentOS/stream9/x86_64/) | [🟢](https://xpra.org/stable/CentOS/stream9/x86_64/) | [🔴](https://xpra.org/beta/CentOS/stream9/x86_64/) |
