@@ -168,6 +168,71 @@ Starting with version 6, xpra packages make extensive use of [sub-packages](http
 As long as you avoid [buggy downstream packages](https://github.com/Xpra-org/xpra/wiki/Distribution-Packages), installing `xpra` using your package manager should install the client and server components as well as most picture codecs and audio support.  
 
 
+## Repositories
+
+The repositories contain more than just the `xpra` packages themselves.
+
+### Dependencies
+
+Many distributions do not ship all of the libraries that xpra needs, or only ship versions which are too old,
+or built without the features required.  
+Those dependencies are rebuilt and shipped from the same repositories, so that installing `xpra` pulls in
+everything it needs without having to install anything by hand.
+
+Which dependencies have to be provided varies from one distribution to another - and even between different
+releases of the same distribution:
+* `Fedora` already provides almost everything, so only a handful of packages are added
+* the `RHEL` clones (`AlmaLinux`, `RockyLinux`, `OracleLinux`, `CentOS Stream`) need many more, and the
+version 9 builds also target a newer interpreter (`python3.12`) than the system `python3.9`, which means that
+every Python module has to be rebuilt for it
+* `AlmaLinux 10` also needs codec libraries that `Fedora` can get from [rpmfusion](https://rpmfusion.org/)
+* `Debian` and `Ubuntu` need very few extra packages
+
+<details>
+  <summary>Examples of packages provided</summary>
+
+Python modules built for at least some of the supported distributions:
+
+|Package(s)|Used for|
+|----------|--------|
+|`python3-aioquic`, `python3-pylsqpack`|[QUIC transport](https://github.com/Xpra-org/xpra/blob/master/docs/Network/QUIC.md)|
+|`python3-pycuda`, `python3-pynvml`|[NVIDIA hardware accelerated encoders](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/NVENC.md)|
+|`python3-pyopengl`|[client OpenGL rendering](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Client-OpenGL.md)|
+|`python3-fido2`, `python3-pyu2f`|[authentication modules](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Authentication.md)|
+|`python3-pillow`, `python3-numpy`|picture [encodings](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Encodings.md)|
+|`python3-cairo`, `pygobject3`, `python3-pyxdg`, `python3-dbus`|GTK client and server|
+|`python3-uinput`|virtual input devices|
+|`python3-cython`, `python3-setuptools`, `python3-wheel`|build time only|
+
+Other components:
+
+|Package(s)|Used for|
+|----------|--------|
+|`openh264`, `libyuv`|video encoding and colourspace conversion|
+|`xorg-x11-drv-dummy` / `xserver-xorg-video-dummy`|the patched [dummy driver](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Xdummy.md) used by seamless and desktop servers|
+|`gstreamer1-plugin-timestamp`|GStreamer plugin used for extracting monotonic timestamps from audio buffers|
+
+The exact list of packages built for each RPM target, and the order in which they are built, can be found in
+[`packaging/rpm/distros`](https://github.com/Xpra-org/xpra/tree/master/packaging/rpm/distros).
+</details>
+
+Because these packages are built specifically for xpra, they may be more recent than the ones from your
+distribution and your package manager will usually prefer them.
+
+### Other Xpra-org projects
+
+The same repositories also provide other projects from [Xpra-org](https://github.com/Xpra-org):
+
+|Package|Project|Description|
+|-------|-------|-----------|
+|`xpra-html5`|[xpra-html5](https://github.com/Xpra-org/xpra-html5)|the HTML5 client served by the server's web server - usually installed with `xpra` as a recommended package|
+|`go-xpra`|[go-xpra](https://github.com/Xpra-org/go-xpra)|minimal client written in Go|
+|`rust-xpra`|[rust-xpra](https://github.com/Xpra-org/rust-xpra)|client written in Rust|
+
+These clients are lightweight alternatives to the regular Python client - see the
+[client feature comparison](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Clients.md) for details.
+
+
 ## ![RPM](https://xpra.org/icons/rpm.png) for RPM distributions:
 
 <details>
