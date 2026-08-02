@@ -39,6 +39,34 @@ These snapshots compare the Xpra release current at the time with versions
 shipped by common distributions. They are retained as historical evidence.
 
 <details>
+  <summary>6.x comparison — August 2026</summary>
+
+This table was generated on 2026-08-02, when 5.1.6 was the latest LTS version
+and 6.5.2 was the latest stable version. [Ubuntu releases with standard
+support](https://wiki.ubuntu.com/Releases) and [Debian releases with regular or
+LTS support](https://www.debian.org/releases/) are included; paid extended
+support releases are not.
+
+> [!CAUTION]
+> Versions older than 5.1.6 on the LTS branch or 6.5.1 on the stable branch are
+> **dangerous**. They are vulnerable to [serious known
+> CVEs](https://github.com/Xpra-org/xpra/blob/master/docs/SECURITY.md#known-issues).
+
+| Distribution | Variant | Version Shipped | Known Issues |
+| :----------- | :------ | :-------------- | :----------- |
+| Fedora | 43 and 44 | [6.5.1](https://packages.fedoraproject.org/pkgs/xpra/xpra/) | Good: only one stable update behind |
+| Ubuntu | Jammy aka 22.04 | [3.1](https://packages.ubuntu.com/jammy/xpra) | Unsupported upstream since August 2023; incompatible with Xpra 6.x |
+| Ubuntu | Noble aka 24.04 | [3.1.5](https://packages.ubuntu.com/noble/xpra) | Unsupported upstream since August 2023; [known to be broken with its Pillow version](https://bugs.launchpad.net/ubuntu/+source/xpra/+bug/2083096) |
+| Ubuntu | Resolute aka 26.04 | [Not packaged](https://packages.ubuntu.com/xpra) | Not available from the distribution |
+| Debian | Bullseye aka 11 | [3.0.13](https://packages.debian.org/bullseye/xpra) | Unsupported upstream since October 2021, **dangerous** |
+| Debian | Bookworm aka 12 | [3.1.3](https://packages.debian.org/bookworm/xpra) | Unsupported upstream since August 2023; incompatible with Xpra 6.x |
+| Debian | Trixie aka 13 | [Not packaged](https://tracker.debian.org/pkg/xpra/news/) | Removed from testing in April 2024 and absent from the release |
+| Gentoo | Stable | [6.2.5-r1](https://packages.gentoo.org/packages/x11-wm/xpra) | Unsupported upstream since April 2025 |
+| Gentoo | Testing | [6.4.4](https://packages.gentoo.org/packages/x11-wm/xpra) | Unsupported upstream since June 2026 |
+| Arch | n/a | [6.4.4](https://archlinux.org/packages/extra/x86_64/xpra/) | Unsupported upstream since June 2026; flagged out of date |
+</details>
+
+<details>
   <summary>5.x comparison — May 2024</summary>
  
 This table was generated on the 2024-05-24 when 5.0.8 was the latest LTS version available. (6.0.1 released the day before)
