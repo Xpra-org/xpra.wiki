@@ -1,69 +1,80 @@
-# Current Versions
-There are usually 2 versions supported concurrently and one in development which you can [download](./Download) from the [github repository](https://github.com/Xpra-org/xpra):
-|Version|Details|Planned EOL Date|
-|:------|-------|----------------|
-|[v5.1.x](../../tree/v5.1.x)|LTS+1 version|2027|
-|[v6.5.x](../../tree/v6.5.x)|Current version|Q3 2026|
-|[master](../../tree/)|the current development tree (will become v6.6)|TBC|
+# Supported Versions
 
-New major versions are generally released at least once a year (more or less - when it is ready), followed by minor updates as needed.  
-You can find some statistics on an older version of the project here: [openhub: xpra](https://www.openhub.net/p/xpra).
+> Current release branches, compatibility guarantees, and end-of-life history.
 
+## Current releases
 
-# Compatibility
+Xpra usually supports two released versions alongside one development branch.
 
-Versions older than 5.0 are **no longer** supported.  
-[Some platforms](./Platforms) have more restricted support.  
-The [html5 client](https://github.com/Xpra-org/xpra-html5) is compatible with all currently supported versions, though some features may require newer versions of the server.
+| Version | Status | Planned EOL |
+| --- | --- | --- |
+| [v5.1.x](https://github.com/Xpra-org/xpra/tree/v5.1.x) | LTS+1 | 2027 |
+| [v6.5.x](https://github.com/Xpra-org/xpra/tree/v6.5.x) | Current | Q3 2026 |
+| [master](https://github.com/Xpra-org/xpra/tree/master) | Development; planned as v6.6 | To be confirmed |
 
-If your distributor ships an older version or an EOL version, you should complain to them for not updating a package with known bugs and serious vulnerabilities - more information here: [Distribution Packages](./Distribution-Packages)
+New major versions are generally released at least once a year when ready, with
+minor updates published as needed. Historical project statistics are available
+from [Open Hub](https://www.openhub.net/p/xpra).
 
+## Compatibility
 
-***
+> [!WARNING]
+> Versions older than 5.0 are no longer supported. Some
+> [platforms](./Platforms) have additional restrictions.
 
+The [HTML5 client](https://github.com/Xpra-org/xpra-html5) works with all
+currently supported versions, although some features may require a newer server.
 
-You can mix versions between the clients and servers, as long as they are reasonably up to date.  
-Versions 5.x are compatible with all versions since v3.1 (except for Python 2 builds of v3.1.x).  
-Version 6 drops compatibility with versions older than 5.
+Clients and servers can use different versions when both are reasonably current:
 
+- Xpra 5.x is compatible with versions back to v3.1, except Python 2 builds of
+  v3.1.x.
+- Xpra 6.x is not compatible with versions older than 5.x.
 
-# Binaries
+If a distribution ships an obsolete or end-of-life version, use the
+[official Xpra packages](./Download). See
+[Distribution Packages](./Distribution-Packages) for the risks of outdated
+downstream builds.
 
-You can find binaries for tagged versions for the [supported platforms](./Platforms) here: https://xpra.org/dists/
+## Binaries
 
-You may find beta builds of any branch or trunk here: https://xpra.org/beta/
+- [Tagged release binaries](https://xpra.org/dists/)
+- [Beta builds](https://xpra.org/beta/)
+- [Installation and repository instructions](./Download)
 
-More download information here: [downloads](./Download)
-
-
-# Unsupported Versions
+## End-of-life releases
 
 <details>
-  <summary>Do not use!</summary>
+<summary>Show unsupported versions</summary>
 
-|Version|EOL Date|
-|-------|--------|
-|v0.14.x LTS|2017-01|
-|v0.15.x|2016-02|
-|v0.16.x|2016-03|
-|v0.17.x|2016-10|
-|v1.0.x LTS|2020|
-|v2.0.x|2017-07|
-|v2.1.x|2017-12|
-|v2.2.x|2018-05|
-|v2.3.x|2018-10|
-|v2.4.x|2019-03|
-|v2.5.x|2019-09|
-|v3.0.x LTS|2021-10|
-|v3.1.x LTS|2023-08|
-|v4.0.x|2021-02|
-|v4.1.x|2021-05|
-|v4.2.x|2021-12|
-|v4.3.x|2022-10|
-|v4.4.x|2023-08|
-|v6.0.x|2024-07|
-|v6.1.x|2024-10|
-|v6.2.x|2025-04|
-|v6.3.x|2025-12|
-|v6.4.x|2026-06|
+| Version | EOL date |
+| --- | --- |
+| v0.14.x LTS | 2017-01 |
+| v0.15.x | 2016-02 |
+| v0.16.x | 2016-03 |
+| v0.17.x | 2016-10 |
+| v1.0.x LTS | 2020 |
+| v2.0.x | 2017-07 |
+| v2.1.x | 2017-12 |
+| v2.2.x | 2018-05 |
+| v2.3.x | 2018-10 |
+| v2.4.x | 2019-03 |
+| v2.5.x | 2019-09 |
+| v3.0.x LTS | 2021-10 |
+| v3.1.x LTS | 2023-08 |
+| v4.0.x | 2021-02 |
+| v4.1.x | 2021-05 |
+| v4.2.x | 2021-12 |
+| v4.3.x | 2022-10 |
+| v4.4.x | 2023-08 |
+| v6.0.x | 2024-07 |
+| v6.1.x | 2024-10 |
+| v6.2.x | 2025-04 |
+| v6.3.x | 2025-12 |
+| v6.4.x | 2026-06 |
+
 </details>
+
+---
+
+[← Wiki home](./Home) · [Supported platforms](./Platforms) · [Download Xpra](./Download)

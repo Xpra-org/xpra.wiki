@@ -1,39 +1,76 @@
-![Bugs](https://xpra.org/icons/bugs.png)
+# Reporting Bugs
 
-# Recommended reading
-If you have not read it yet, please take a moment to skim through [Smart Questions](http://www.catb.org/esr/faqs/smart-questions.html#beprecise) - it is a very good read and will be helpful to you well beyond the scope of this project.
+> A focused checklist for creating reports that can be reproduced and fixed
+> quickly.
 
-Please consider using the builtin bug reporting tool which can be accessed from the system tray menu, using the `Alt+Shift+F3` key shortcut, or launched separately using the subcommand: `xpra bug-report`. On MS Windows, you can also run `Bug_Report.exe`.
+## Before opening an issue
 
-Ideally, include a [minimal reproducible example](https://stackoverflow.com/help/minimal-reproducible-example).
+Use the built-in bug reporting tool from the system tray, press
+`Alt+Shift+F3`, or run:
 
-# Generic guidelines
-Here is some information which is often relevant and should therefore be included in most tickets to save time:
-* what operating system is used on both the client and server, including the full version details
-* changes made to the default configuration, if any. This can be shown with the command: `xpra showconfig`
-* the desktop environment, window manager used - if applicable
-* anything that would make the setup unusual: number of screens, resolution, virtualization software, access via another remote desktop tool (`VNC`, `RDP`, ..), etc
-* the network setup, bandwidth constraints (ie: local, `LAN` or `DSL`)
-* the full command lines used both on the server and client
-* the server log file, or output if no log file is used
-* the environment, ie: `%PATH%` on MS Windows, `$PATH` and `$LD_LIBRARY_PATH` on Linux, etc
-* `xpra info` for the session
-* how the software was installed and what version, in full
-* is this a new problem or a regression? if this is a regression, when did it start?
-* are there other bugs that are similar?
-* are there other unusual issues / behaviour apart from this particular bug?
-* is it reproducible reliably? and if so, how?
-* does this happen with all picture encodings?
-* does switching off certain features make a difference (ie: sound, opengl, clipboard)
-* include relevant parts of the log files - including enough context to investigate (not just the last line showing the error message, but not necessarily the whole log file either)
-* does re-connecting help?
-* does it happen with other type of clients (different OS, etc)
-* if possible, follow the [debugging instructions](./Debugging)
-* [please don't use pastebins](http://who-t.blogspot.com/2016/12/please-dont-use-pastebins-in-bugs.html)
-
-The best way to ensure that the information is clear and detailed is often to just paste the command lines used to get the information directly. ie: rather than saying "I have the latest version installed" (which by definition, changes all the time, varies depending the platform, architecture, distribution channel), paste something like this:
+```shell
+xpra bug-report
 ```
-    $ rpm -qa | grep xpra
-    xpra-4.0.6-10.fc33.x86_64
+
+On Microsoft Windows, you can also launch `Bug_Report.exe`.
+
+Whenever possible, include a
+[minimal reproducible example](https://stackoverflow.com/help/minimal-reproducible-example).
+The advice in
+[How to Ask Questions the Smart Way](https://www.catb.org/esr/faqs/smart-questions.html#beprecise)
+is also useful when describing technical problems.
+
+## What to include
+
+### Environment
+
+- Full operating-system details for both client and server.
+- Full Xpra version and how it was installed.
+- Desktop environment and window manager, when applicable.
+- Non-standard details such as multiple screens, unusual resolutions,
+  virtualization, or access through VNC or RDP.
+- Network type and bandwidth constraints—for example, local, LAN, or DSL.
+- Relevant environment variables, such as `%PATH%` on Windows or `$PATH` and
+  `$LD_LIBRARY_PATH` on Linux.
+
+### Reproduction
+
+- Full command lines used on both client and server.
+- Exact steps needed to reproduce the problem and whether it happens reliably.
+- Whether this is a regression and, if so, when it started.
+- Whether related or similar issues already exist.
+- Whether it affects every picture encoding.
+- Whether disabling audio, OpenGL, clipboard, or other features changes it.
+- Whether reconnecting or using a different client or operating system helps.
+- Any other unusual behavior observed at the same time.
+
+### Diagnostics
+
+- Changes from the default configuration, as shown by `xpra showconfig`.
+- `xpra info` output for the affected session.
+- The server log or console output when no log file is used.
+- Relevant log sections with enough surrounding context—not just the final
+  error, and not necessarily the entire file.
+- Results from the [debugging guide](./Debugging), when applicable.
+
+> [!WARNING]
+> Do not use temporary pastebin services for diagnostic data. Attach files or
+> paste formatted excerpts directly into the issue so the report remains
+> useful later.
+
+## Prefer exact output
+
+Paste the commands and their results instead of using descriptions such as “the
+latest version,” which changes across platforms and repositories. For example:
+
+```console
+$ rpm -qa | grep xpra
+xpra-4.0.6-10.fc33.x86_64
 ```
-Obviously, the type of information needed varies depending on the type of bug - see [keyboard bugs](https://github.com/Xpra-org/xpra/blob/master/docs/Features/Keyboard.md) for example.
+
+The required information varies by subsystem. For example, keyboard issues have
+their own [debugging guidance](https://github.com/Xpra-org/xpra/blob/master/docs/Features/Keyboard.md).
+
+---
+
+[← Wiki home](./Home) · [Open a bug report](../issues/new/choose) · [Debugging](./Debugging)

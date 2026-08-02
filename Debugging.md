@@ -1,61 +1,97 @@
-![Bugs](https://xpra.org/icons/bugs.png)
+# Debugging Xpra
 
-# First Steps
-For capturing the data required for [filing bug reports](../issues/new/choose), you can use the bug reporting tool which is available from most dialog screens and from the system tray menu - it takes care of collecting a lot of the information required for bugs reports.
-The _session info_ dialog window is also useful for diagnostics.
+> Practical steps for collecting diagnostics, isolating problems, and
+> investigating crashes.
 
-Always try to narrow it down as much as possible, by turning off as many features as possible (clipboard, audio, OpenGL, etc) and trying various [encodings](../docs/Usage/Encodings).\
-If possible, try another [operating system](./Platforms) or another client (ie: the [builtin HTML5 client](https://github.com/Xpra-org/xpra-html5)), try a different version, etc
+## Start here
 
-`xpra info` is always good to have.
+The built-in bug reporting tool is available from most dialog screens and the
+system tray menu. It collects much of the information needed when
+[filing a bug report](../issues/new/choose). The **Session Info** dialog is also
+useful for diagnostics.
 
-The `xpra toolbox`, which is also accessible from the main launch screen, can be used both natively on the client or through an xpra session on the server. The test tools from this toolbox should run pretty much the same in both cases, comparing the results can be useful.
+Before reporting a problem:
 
-[Debug Logging](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Logging.md) is the most commonly used debugging technique, enable logging for the subsystem categories relevant to your problem.
+1. Disable optional features such as clipboard, audio, and OpenGL to narrow
+   down the cause.
+2. Try different [picture encodings](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Encodings.md).
+3. If possible, try another [operating system](./Platforms), client—such as the
+   [built-in HTML5 client](https://github.com/Xpra-org/xpra-html5)—or Xpra
+   version.
+4. Capture the output of `xpra info`.
 
+The `xpra toolbox`, also available from the main launch screen, can run either
+natively on the client or through an Xpra session on the server. Comparing the
+test results from both sides can reveal where a problem originates.
 
-# Domain specific debugging
-Some areas of the system may have dedicated pages which may be more useful for debugging:
-* [keyboard](../docs/Features/Keyboard)
-* [encodings](../docs/Usage/Encodings)
+> [!TIP]
+> [Debug logging](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Logging.md)
+> is the most common diagnostic technique. Enable the categories related to
+> the affected subsystem.
 
+## Topic-specific guides
 
-# GDB
-When dealing with crashes ("core dumped"), the best way to debug is to fire gdb to get a backtrace.
+- [Keyboard debugging](https://github.com/Xpra-org/xpra/blob/master/docs/Features/Keyboard.md)
+- [Picture encodings](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Encodings.md)
 
-## Attaching to an existing xpra process
-Find the `pid` of the xpra process with:
-```
+## Debugging crashes with GDB
+
+When an Xpra process crashes with “core dumped,” use GDB to obtain a backtrace.
+
+### Attach to a running process
+
+Find the Xpra process ID:
+
+```shell
 ps -ef | grep xpra
 ```
-Then attach gdb to this process:
-```
+
+Attach GDB to it:
+
+```shell
 gdb python $PID_OF_XPRA_PROCESS_TO_DEBUG
 ```
-wait for it to load all the debug symbols then:
-```
+
+After the debug symbols have loaded, resume the process:
+
+```gdb
 (gdb) continue
 ```
-## Starting xpra in gdb
-```
+
+### Start Xpra in GDB
+
+```gdb
 gdb /usr/bin/python3
 run /usr/bin/xpra start ...
 ```
-or simply:
-```
+
+Alternatively:
+
+```gdb
 gdb --args /usr/bin/python /usr/bin/xpra start ...
 run
 ```
-## Getting the backtrace
-Then once you manage to hit the crash, gdb should show you its prompt again and you can extract the python stacktrace with `py-bt` and the full stacktrace with `bt`. Having both is useful.
 
-Note: installing the required "`debug`" symbol packages for your distribution is out of scope, please refer to your vendor's package manager for details (ie: [debian](http://wiki.debian.org/HowToGetABacktrace) and [yum debuginfo-install](http://yum.baseurl.org/wiki/YumUtils/DebugInfoInstall)).
+### Capture the backtrace
 
-## Signal Handling
-Xpra handles `SIGINT`, `SIGTERM` and `SIGUSR1` + `SIGUSR2`.
+When the crash returns control to GDB, capture both the Python stack trace with
+`py-bt` and the full stack trace with `bt`.
 
-To prevent gdb from intercepting `SIGINT` so you can send this signal to the xpra process, use `handle SIGINT nostop pass`. ie:
-```
+Debug symbol packages must be installed separately. Consult your distribution's
+instructions, such as
+[Debian's backtrace guide](https://wiki.debian.org/HowToGetABacktrace) or your
+package manager's debuginfo support.
+
+### Signal handling
+
+Xpra handles `SIGINT`, `SIGTERM`, `SIGUSR1`, and `SIGUSR2`. To prevent GDB from
+intercepting `SIGINT`, use `handle SIGINT nostop pass`:
+
+```shell
 gdb -ex "handle SIGINT nostop pass" \
---args /usr/bin/python3 /usr/bin/xpra start :20 --no-daemon --start=xterm
+  --args /usr/bin/python3 /usr/bin/xpra start :20 --no-daemon --start=xterm
 ```
+
+---
+
+[← Wiki home](./Home) · [Reporting bugs](./Reporting-Bugs) · [Documentation](https://xpra-org.github.io/xpra/)

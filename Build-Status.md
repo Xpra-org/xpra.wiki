@@ -1,6 +1,20 @@
-This data is generated using [this script](https://github.com/Xpra-org/repo-build-scripts/blob/19e2feca4eaeca5447c9e261ae1fd08f9744ddef/list-missing) from the xpra.org repositories.
+# Build Status
 
-For up to date information see:
-* [lts](https://xpra.org/lts/info.html)
-* [stable](https://xpra.org/stable/info.html)
-* [beta](https://xpra.org/beta/info.html)
+> Current package availability for every Xpra release channel.
+
+| Channel | Package status |
+| --- | --- |
+| [LTS](https://xpra.org/lts/info.html) | Long-term support builds |
+| [Stable](https://xpra.org/stable/info.html) | Current stable builds |
+| [Beta](https://xpra.org/beta/info.html) | Development and pre-release builds |
+
+> [!TIP]
+> Use the channel pages above for the latest distribution, architecture, and
+> package status.
+
+This data is generated from the Xpra repositories using the
+[`list-missing` script](https://github.com/Xpra-org/repo-build-scripts/blob/19e2feca4eaeca5447c9e261ae1fd08f9744ddef/list-missing).
+
+---
+
+[← Wiki home](./Home) · [Download Xpra](./Download)

@@ -1,38 +1,45 @@
-### And why you should avoid them
+# Distribution Packages
+
+> Why Xpra recommends its official repositories instead of packages maintained
+> by Linux distributions.
+
+> [!WARNING]
+> Xpra provides remote access and usually grants access to the user's home
+> directory and applications. Do not run obsolete packages with known security
+> issues. Install a [supported version from the official repositories](./Download).
+
+## Why downstream packages should be avoided
 
 Apart from the obvious danger of running versions without any security updates, there are other problems with downstream packages:
-* fundamentally unusable Xorg configuration: all Debian variants (too many tickets to list)
-* often unusable builds, ie: [fedora : invalid mode 'start'](https://bugzilla.redhat.com/show_bug.cgi?id=1583319)
-* invalid and unnecessary package dependencies (ie: `Fedora`): [waste of space](https://github.com/Xpra-org/xpra/issues/4035#issuecomment-1895528484)
-* enabling untested options or dangerous codecs (all distros)
-* missing features (ie: HTML5 with Debian packages)
-* gratuitous patching, causing breakage [ie: Debian arm builds were unusable for years](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=921700)
-etc
+- Unusable Xorg configurations in Debian variants.
+- Broken builds, such as Fedora's [invalid `start` mode](https://bugzilla.redhat.com/show_bug.cgi?id=1583319).
+- Invalid and unnecessary dependencies, including this
+  [Fedora example](https://github.com/Xpra-org/xpra/issues/4035#issuecomment-1895528484).
+- Untested options or unsafe codecs enabled by default.
+- Missing features, such as the HTML5 client in Debian packages.
+- Downstream patches that cause regressions—for example,
+  [Debian ARM builds were unusable for years](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=921700).
 
-See also: [list of currently supported versions of xpra](./Versions).
-
-You can download the official packages [here](https://github.com/Xpra-org/xpra/wiki/Download).
+See the [currently supported Xpra versions](./Versions) and
+[download the official packages](./Download).
 
 There is a very clear parallel to be made between [security issues in vendor kernels](https://ciq.com/blog/why-a-frozen-linux-kernel-isnt-the-safest-choice-for-security/) and the lack of updates to downstream xpra packages - with the same consequences for users.
 
-Remember: xpra gives remote access and usually gives full access to the user's home directory and applications.
-Do not take security issues lightly.
-
-----
-
-### Specific Distributions
+## Distribution-specific notes
 A great explanation of the Debian / Ubuntu packaging mess can be found here: [​Matthew Garrett: There's more than one way to exploit the commons](https://mjg59.dreamwidth.org/41085.html) and also here: [Debian Distribution-Specific Issues](https://madaidans-insecurities.github.io/linux.html#debian).
 
-The problems with the Ubuntu packages are so severe that they have [their own wiki page](./Distribution-Packages-Ubuntu)
+The problems with Ubuntu packages are severe enough to have
+[their own wiki page](./Distribution-Packages-Ubuntu).
 
 Debian's hand waving about backports is rightfully ignored here.
 
-----
+## Historical comparisons
 
-# Proof
+These snapshots compare the Xpra release current at the time with versions
+shipped by common distributions. They are retained as historical evidence.
 
 <details>
-  <summary>5.x release</summary>
+  <summary>5.x comparison — May 2024</summary>
  
 This table was generated on the 2024-05-24 when 5.0.8 was the latest LTS version available. (6.0.1 released the day before)
 | Distribution | Variant         | Version Shipped | Known Issues |
@@ -50,7 +57,7 @@ This table was generated on the 2024-05-24 when 5.0.8 was the latest LTS version
 </details>
 
 <details>
-  <summary>3.0 release</summary>
+  <summary>3.0 comparison — January 2020</summary>
  
 This table was generated on the 2020-01-17 when 3.0.5 was the latest LTS version available.
 | Distribution | Variant | Version Shipped | Known Issues |
@@ -62,12 +69,12 @@ This table was generated on the 2020-01-17 when 3.0.5 was the latest LTS version
 |Debian        |​Buster   | ​2.4.3           |buggy, 14 months without any fixes|
 |Debian        |​Stretch  | ​0.17.6          |3.5 years out of date, many known bugs and security vulnerabilities - do not use, very dangerous, missing components, etc|
 |Gentoo        |​Stable   | ​2.2.2           |Dire: 2 years out of date!|
-|Gentoo        |​Testing  | ​3.0.2           |Missing some important fixes, dubious patches applied
+|Gentoo        |​Testing  | ​3.0.2           |Missing some important fixes, dubious patches applied|
 |​Arch          |n/a      | ​3.0.5           |Great: fully up to date|
 </details>
 
 <details>
-  <summary>1.0 release</summary>
+  <summary>1.0 comparison — March 2017</summary>
 
 This table was generated on the 2017-03-18 when 1.0.4 was the latest LTS version available. (2.0 was released the day before)
 | Distribution | Variant | Version Shipped | Known Issues |
@@ -84,7 +91,7 @@ This table was generated on the 2017-03-18 when 1.0.4 was the latest LTS version
 </details>
 
 <details>
-  <summary>0.14 release</summary>
+  <summary>0.14 comparison — December 2015</summary>
 
 This table was last updated 2015-12-28, when 0.15.10 was the latest version available. (0.14.33 for LTS branch).
 | Distribution | Variant | Version Shipped | Known Issues |
@@ -102,3 +109,7 @@ This table was last updated 2015-12-28, when 0.15.10 was the latest version avai
 |Gentoo        |​Testing  |​0.15.9           |Good: only one minor update behind|
 |​Arch          |n/a      |​0.15.9           |Good: only one minor update behind|
 </details>
+
+---
+
+[← Wiki home](./Home) · [Download official packages](./Download) · [Ubuntu package issues](./Distribution-Packages-Ubuntu)
