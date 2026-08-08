@@ -29,7 +29,7 @@ troubleshooting information for Xpra.</p>
 
 | Get Xpra | Check compatibility |
 | --- | --- |
-| **[Download Xpra](./Download)**<br>Official repositories, signed packages, and installation instructions.<br><br>**[Distribution packages](./Distribution-Packages)**<br>Guidance on packages supplied by Linux distributions.<br><br>**[Usage examples](./Usage-Examples)**<br>Common commands to get a session running. | **[Supported platforms](./Platforms)**<br>Operating systems and environments that Xpra supports.<br><br>**[Supported versions](./Versions)**<br>Maintained releases and end-of-life versions.<br><br>**[Build status](./Build-Status)**<br>Package availability by distribution, architecture, and channel. |
+| **[Download Xpra](./Download)**<br>Official repositories, signed packages, and installation instructions.<br><br>**[Distribution packages](./Distribution-Packages)**<br>Guidance on packages supplied by Linux distributions.<br><br>**[Usage examples](https://xpra-org.github.io/xpra/Usage/)**<br>Common commands to get a session running. | **[Supported platforms](./Platforms)**<br>Operating systems and environments that Xpra supports.<br><br>**[Supported versions](./Versions)**<br>Maintained releases and end-of-life versions.<br><br>**[Build status](./Build-Status)**<br>Package availability by distribution, architecture, and channel. |
 
 | Get help | Follow the project |
 | --- | --- |
