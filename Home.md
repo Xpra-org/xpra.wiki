@@ -33,4 +33,4 @@ troubleshooting information for Xpra.</p>
 
 | Get help | Follow the project |
 | --- | --- |
-| **[Reporting bugs](./Reporting-Bugs)**<br>What to include so an issue can be diagnosed quickly.<br><br>**[Debugging](./Debugging)**<br>Logging, diagnostics, and common troubleshooting techniques. | **[Documentation](https://xpra-org.github.io/xpra/)**<br>Setup guides, feature documentation, and technical reference.<br><br>**[Source code](https://github.com/Xpra-org/xpra)**<br>Browse the code, issues, releases, and project activity. |
+| **[Reporting bugs](./Reporting-Bugs)**<br>What to include so an issue can be diagnosed quickly.<br><br>**[Debugging](https://github.com/Xpra-org/xpra/blob/master/docs/Debugging.md)**<br>Logging, diagnostics, and common troubleshooting techniques. | **[Documentation](https://xpra-org.github.io/xpra/)**<br>Setup guides, feature documentation, and technical reference.<br><br>**[Source code](https://github.com/Xpra-org/xpra)**<br>Browse the code, issues, releases, and project activity. |
