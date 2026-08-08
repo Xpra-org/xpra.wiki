@@ -33,8 +33,7 @@ and Debian or Ubuntu servers.
 Additional support rules:
 
 - End-of-life platforms are not supported.
-- Manual, [downstream, and third-party builds](./Distribution-Packages) are
-  tier 3.
+- Manual, [downstream, and third-party builds](./Distribution-Packages) are tier 3.
 - NVIDIA codecs are supported only on tier-1 platforms.
 - Proprietary applications are tier 3.
 
@@ -50,19 +49,15 @@ Additional support rules:
 
 The client should work with all window managers and desktop environments,
 although less common variants may have minor issues. Both X11 and Wayland are
-supported, but Wayland clients currently have fewer features—for example, no
-[client OpenGL](https://github.com/Xpra-org/xpra/blob/master/docs/Usage/Client-OpenGL.md)
-and more limited clipboard synchronization.
+supported, but Wayland clients are inherently limited.
 
-Installations that do not use the platform's default desktop environment are
-tier 3.
+Installations that do not use the platform's default desktop environment are tier 3.
 
 ## Platform notes
 
 ### Microsoft Windows
 
-Windows 10 and 11 are actively supported. Recent Windows Server editions also
-work well.
+Windows 10 and 11 are actively supported. Recent Windows Server editions also work well.
 
 ### macOS
 
