@@ -239,15 +239,31 @@ These clients are lightweight alternatives to the regular Python client - see th
   <summary>RPM repository setup and download links</summary>
 
 1. Download the chosen repository file (`stable`, `lts`, or `beta`) into
-   `/etc/yum.repos.d` as root. For example, on Fedora:
+   `/etc/yum.repos.d` as root.
+
+For example, on Fedora:
 ```shell
+DISTRO=Fedora
+# also available:
+# DISTRO=almalinux
+# DISTRO=rockylinux
+# DISTRO=oraclelinux
+# (RedHat and CentOS should use 'almalinux' here)
+REPO="xpra"
 # also available:
 # REPO="xpra-lts"
 # REPO="xpra-beta"
-REPO="xpra"
-wget -O /etc/yum.repos.d/xpra.repo https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/Fedora/${REPO}.repo
+wget -O /etc/yum.repos.d/xpra.repo https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/$DISTRO/${REPO}.repo
 ```
-2. Install Xpra with `dnf install xpra`.
+2. Install Xpra with:
+
+`dnf install xpra`.
+
+Done!
+
+---
+
+Individual repository files can be found here:
 
 |Distribution|LTS Repository file|Stable Repository file|Beta Repository File|Extra Notes|
 |------------|-------------------|----------------------|--------------------|-----------|
