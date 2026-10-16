@@ -8,9 +8,10 @@ Xpra usually supports two released versions alongside one development branch.
 
 | Version | Status | Planned EOL |
 | --- | --- | --- |
-| [v5.1.x](https://github.com/Xpra-org/xpra/tree/v5.1.x) | LTS+1 | 2027 |
+| [v5.1.x](https://github.com/Xpra-org/xpra/tree/v5.1.x) | LTS+1 | Q1 2027 |
 | [v6.5.x](https://github.com/Xpra-org/xpra/tree/v6.5.x) | Current | Q3 2026 |
-| [master](https://github.com/Xpra-org/xpra/tree/master) | Development; planned as v6.6 | To be confirmed |
+| [v7.x](https://github.com/Xpra-org/xpra/tree/master) | Release planned Q4 2026 | ~ 2030 |
+| [master](https://github.com/Xpra-org/xpra/tree/master) | Development; planned as v8.0 | To be confirmed |
 
 New major versions are generally released at least once a year when ready, with
 minor updates published as needed. Historical project statistics are available
