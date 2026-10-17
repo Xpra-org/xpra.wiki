@@ -30,7 +30,7 @@ Clients and servers can use different versions when both are reasonably current:
 
 - Xpra 5.x is compatible with versions back to v3.1, except Python 2 builds of
   v3.1.x.
-- Xpra 6.x is not compatible with versions older than 5.x.
+- Xpra 6.x and 7.x are not compatible with versions older than 5.1.x.
 
 If a distribution ships an obsolete or end-of-life version, use the
 [official Xpra packages](./Download). See
