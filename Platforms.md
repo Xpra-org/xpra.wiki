@@ -16,7 +16,7 @@
 | Platform | Architectures | Tier |
 | --- | --- | :---: |
 | Microsoft Windows 10 and 11 | `x86_64`, `arm64` | **1** |
-| macOS 12 and later | `x86_64`, `arm64` | **1** |
+| macOS 15 and later | `x86_64`, `arm64` | **1** |
 | Fedora and RHEL 8/9 | `x86_64` | **1** |
 | Fedora and RHEL 8/9 | `arm64`, `riscv64` | **2** |
 | Debian and Ubuntu clients | `x86_64` | **2** |
