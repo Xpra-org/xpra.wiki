@@ -63,10 +63,10 @@ Windows 10 and 11 are actively supported. Recent Windows Server editions also wo
 
 ### macOS
 
-- Requires macOS 12 (Monterey) or later.
-- The application is not notarized; see
+- Requires macOS 15 (Sequoia) or later.
+- The application is notarized, starting with version 7.0; see
   [issue #2441](https://github.com/Xpra-org/xpra/issues/2441) and the
-  [workaround](https://lapcatsoftware.com/articles/unsigned.html).
+  [workaround](https://lapcatsoftware.com/articles/unsigned.html) for earlier versions.
 
 ### BSD
 
