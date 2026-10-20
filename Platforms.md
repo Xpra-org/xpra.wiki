@@ -44,6 +44,8 @@ Additional support rules:
 | v3.1.x (EOL) | 2.7, 3.4+ |
 | v5.x | [3.6+](https://github.com/Xpra-org/xpra/issues/3592) |
 | v6.x | [3.10+](https://github.com/Xpra-org/xpra/issues/3930) |
+| v7.x | [3.10+](https://github.com/Xpra-org/xpra/issues/3930) |
+| v8.x | 3.12+ |
 
 ## Desktop environments
 
