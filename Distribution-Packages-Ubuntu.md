@@ -21,6 +21,7 @@ Ubuntu packages.
 <summary>Show issue history</summary>
 
 - [“stop” command kills the host X server](https://github.com/Xpra-org/xpra/issues/1032)
+- [`/dev/tty0` errors due to prefix mangling](https://github.com/Xpra-org/xpra/issues/4090)
 - [Unable to start Xpra remotely on Lubuntu 18.04](https://lists.devloop.org.uk/pipermail/shifter-users/2019-December/002450.html)
 - [HTML5 client missing from Ubuntu packages](https://superuser.com/questions/1199110/),
   with [another example](https://github.com/mviereck/x11docker/issues/204#issuecomment-574943308)
