@@ -28,7 +28,7 @@ and Debian or Ubuntu servers.
 > [!IMPORTANT]
 > Test with the latest [supported Xpra version](./Versions) before
 > [reporting a bug](./Reporting-Bugs). Current builds are available on the
-> [download page](./Download).
+> [download page](https://xpra-org.github.io/xpra/Download/).
 
 Additional support rules:
 
@@ -74,4 +74,4 @@ All BSD variants should work, but they are not regularly tested.
 
 ---
 
-[← Wiki home](./Home) · [Supported versions](./Versions) · [Download Xpra](./Download)
+[← Wiki home](./Home) · [Supported versions](./Versions) · [Download Xpra](https://xpra-org.github.io/xpra/Download/)

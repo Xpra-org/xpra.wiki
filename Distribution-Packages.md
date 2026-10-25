@@ -6,7 +6,7 @@
 > [!WARNING]
 > Xpra provides remote access and usually grants access to the user's home
 > directory and applications. Do not run obsolete packages with known security
-> issues. Install a [supported version from the official repositories](./Download).
+> issues. Install a [supported version from the official repositories](https://xpra-org.github.io/xpra/Download/Linux.html).
 
 ## Why downstream packages should be avoided
 
@@ -21,7 +21,7 @@ Apart from the obvious danger of running versions without any security updates, 
   [Debian ARM builds were unusable for years](https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=921700).
 
 See the [currently supported Xpra versions](./Versions) and
-[download the official packages](./Download).
+[download the official packages](https://xpra-org.github.io/xpra/Download/Linux.html).
 
 There is a very clear parallel to be made between [security issues in vendor kernels](https://ciq.com/blog/why-a-frozen-linux-kernel-isnt-the-safest-choice-for-security/) and the lack of updates to downstream xpra packages - with the same consequences for users.
 
@@ -140,4 +140,4 @@ This table was last updated 2015-12-28, when 0.15.10 was the latest version avai
 
 ---
 
-[← Wiki home](./Home) · [Download official packages](./Download) · [Ubuntu package issues](./Distribution-Packages-Ubuntu)
+[← Wiki home](./Home) · [Download official packages](https://xpra-org.github.io/xpra/Download/Linux.html) · [Ubuntu package issues](./Distribution-Packages-Ubuntu)

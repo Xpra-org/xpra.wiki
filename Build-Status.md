@@ -17,4 +17,4 @@ This data is generated from the Xpra repositories using the
 
 ---
 
-[← Wiki home](./Home) · [Download Xpra](./Download)
+[← Wiki home](./Home) · [Download Xpra](https://xpra-org.github.io/xpra/Download/)

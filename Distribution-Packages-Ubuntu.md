@@ -4,7 +4,7 @@
 > compatibility, and security problems.
 
 > [!IMPORTANT]
-> Install the [official Xpra packages](./Download) from `xpra.org`. This resolves
+> Install the [official Xpra packages](https://xpra-org.github.io/xpra/Download/Linux.html?method=deb) from `xpra.org`. This resolves
 > the overwhelming majority of problems reported with Ubuntu's downstream
 > packages.
 
@@ -76,4 +76,4 @@ xpra seamless :7 --start=firefox
 
 ---
 
-[← Wiki home](./Home) · [Download official packages](./Download) · [Distribution package guidance](./Distribution-Packages)
+[← Wiki home](./Home) · [Download official packages](https://xpra-org.github.io/xpra/Download/Linux.html?method=deb) · [Distribution package guidance](./Distribution-Packages)

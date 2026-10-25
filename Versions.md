@@ -35,7 +35,7 @@ Clients and servers can use different versions when both are reasonably current:
 - Xpra 8.x is only compatible with 7.x onwards
 
 If a distribution ships an obsolete or end-of-life version, use the
-[official Xpra packages](./Download). See
+[official Xpra packages](https://xpra-org.github.io/xpra/Download/). See
 [Distribution Packages](./Distribution-Packages) for the risks of outdated
 downstream builds.
 
@@ -43,7 +43,7 @@ downstream builds.
 
 - [Tagged release binaries](https://xpra.org/dists/)
 - [Beta builds](https://xpra.org/beta/)
-- [Installation and repository instructions](./Download)
+- [Installation and repository instructions](https://xpra-org.github.io/xpra/Download/)
 
 ## End-of-life releases
 
@@ -80,4 +80,4 @@ downstream builds.
 
 ---
 
-[← Wiki home](./Home) · [Supported platforms](./Platforms) · [Download Xpra](./Download)
+[← Wiki home](./Home) · [Supported platforms](./Platforms) · [Download Xpra](https://xpra-org.github.io/xpra/Download/)
