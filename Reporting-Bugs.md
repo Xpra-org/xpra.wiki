@@ -3,9 +3,13 @@
 > A focused checklist for creating reports that can be reproduced and fixed
 > quickly.
 
+## LLMs
+
+Feel free to use AI to assist in debugging issues, but please avoid generating wall-of-text.
+
 ## Before opening an issue
 
-Use the built-in bug reporting tool from the system tray, press
+You can use the built-in bug reporting tool from the system tray to collect data, press
 `Alt+Shift+F3`, or run:
 
 ```shell
