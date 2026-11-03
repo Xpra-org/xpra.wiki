@@ -68,8 +68,10 @@ Paste the commands and their results instead of using descriptions such as “th
 latest version,” which changes across platforms and repositories. For example:
 
 ```console
-$ rpm -qa | grep xpra
-xpra-4.0.6-10.fc33.x86_64
+$ rpm -qa xpra
+xpra-8.0-10.r43697.el9.x86_64
+$ xpra --version
+xpra v8.0-r43697 (g0543b868e9) beta
 ```
 
 The required information varies by subsystem. For example, keyboard issues have
