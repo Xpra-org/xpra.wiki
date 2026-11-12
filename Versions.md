@@ -45,6 +45,12 @@ downstream builds.
 - [Beta builds](https://xpra.org/beta/)
 - [Installation and repository instructions](https://xpra-org.github.io/xpra/Download/)
 
+## Lifecycle
+
+<img width="900" height="809" alt="xpra-versions" src="https://github.com/user-attachments/assets/6b161d4f-1d10-436f-8778-e49a85ab47b6" />
+
+Note that 3.0.x and 3.1.x, 5.0.x and 5.1.x are effectively the same overlapping branch.
+
 ## End-of-life releases
 
 <details>
