@@ -8,9 +8,8 @@ Xpra usually supports two released versions alongside one development branch.
 
 | Version | Status | Planned EOL |
 | --- | --- | --- |
-| [v5.1.x](https://github.com/Xpra-org/xpra/tree/v5.1.x) | LTS+1 | Q1 2027 |
-| [v6.5.x](https://github.com/Xpra-org/xpra/tree/v6.5.x) | Current | Q4 2026 |
-| [v7.x](https://github.com/Xpra-org/xpra/tree/master) | new LTS - release planned Q4 2026 | ~ 2030 |
+| [v5.1.x](https://github.com/Xpra-org/xpra/tree/v5.1.x) | old LTS | Q1 2027 |
+| [v7.x](https://github.com/Xpra-org/xpra/tree/master) | LTS | ~ 2030 |
 | [master](https://github.com/Xpra-org/xpra/tree/master) | Development; planned as v8.0 | To be confirmed |
 
 New major versions are generally released at least once a year when ready, with
@@ -31,7 +30,7 @@ Clients and servers can use different versions when both are reasonably current:
 - Xpra 5.x is compatible with versions back to v3.1, except Python 2 builds of
   v3.1.x.
 - Xpra 6.x and 7.x are not compatible with versions older than 5.1.x.
-- Xpra 7.x is compatible with all current versions (from 5.1.x to the latest beta builds)
+- Xpra 7.x is compatible with all current versions (from 5.1.x to the latest 8.0 beta builds)
 - Xpra 8.x is only compatible with 7.x onwards
 
 If a distribution ships an obsolete or end-of-life version, use the
@@ -82,6 +81,7 @@ Note that 3.0.x and 3.1.x, 5.0.x and 5.1.x are effectively the same overlapping 
 | v6.2.x | 2025-04 |
 | v6.3.x | 2025-12 |
 | v6.4.x | 2026-06 |
+| v6.5.x | 2026-11 |
 
 </details>
 
