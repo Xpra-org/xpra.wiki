@@ -70,7 +70,7 @@ Windows 10 and 11 are actively supported. Recent Windows Server editions also wo
 
 ### BSD
 
-All BSD variants should work, but they are not regularly tested.
+All BSD variants should work, but only OpenBSD is regularly tested [as part of the CI](https://github.com/Xpra-org/xpra/pull/5072).
 
 ---
 
