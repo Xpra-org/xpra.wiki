@@ -25,6 +25,50 @@ See the [currently supported Xpra versions](./Versions) and
 
 There is a very clear parallel to be made between [security issues in vendor kernels](https://ciq.com/blog/why-a-frozen-linux-kernel-isnt-the-safest-choice-for-security/) and the lack of updates to downstream xpra packages - with the same consequences for users.
 
+### Dangers
+
+<details>
+  <summary>Security fixes missing from distribution packages</summary>
+
+#### High Impact
+
+High: authentication bypass, man-in-the-middle, arbitrary file writes.
+
+| Issue | Fixed in | In 3.1.9? |
+|---|---|---|
+| **`peercred` authentication bypass** ([#4686](https://github.com/Xpra-org/xpra/issues/4686)): any local user could attach to another user's session through the automatic abstract socket | 6.3.5 (regression only in 6.3.0 to 6.3.4) | Not affected |
+| **MS Windows named pipe DACL** ([`12683e5c11`](https://github.com/Xpra-org/xpra/commit/12683e5c11)): read access for Everyone and anonymous logons, any authenticated user could create a rival pipe instance to intercept clients and collect their authentication challenges | 7.0 | No |
+| **File-transfer vulnerabilities** ([#4952](https://github.com/Xpra-org/xpra/issues/4952), [#2990](https://github.com/Xpra-org/xpra/issues/2990), Synacktiv advisory 2026-07-09): path traversal out of the download directory ([`8f25d340a4`](https://github.com/Xpra-org/xpra/commit/8f25d340a4)), dotfiles ([`79e1dd3ac5`](https://github.com/Xpra-org/xpra/commit/79e1dd3ac5)), symlinked download targets ([`cf7b27dfef`](https://github.com/Xpra-org/xpra/commit/cf7b27dfef)), auto-accepting requested files without a matching client send-id ([`44a7c2efbd`](https://github.com/Xpra-org/xpra/commit/44a7c2efbd)), missing authorization checks ([`97cbd7f4f7`](https://github.com/Xpra-org/xpra/commit/97cbd7f4f7)), malformed input ([`1edd897287`](https://github.com/Xpra-org/xpra/commit/1edd897287)), `open-url` limited to http and https ([`9ee65d6258`](https://github.com/Xpra-org/xpra/commit/9ee65d6258)) | 7.0 | No |
+| **SSH host keys not verified on non-standard ports** ([`abb557e75e`](https://github.com/Xpra-org/xpra/commit/abb557e75e)): wrong `known_hosts` lookup key, allowing a man-in-the-middle | 6.4 | No |
+| **Weak TLS upgrade handling**: SSL upgrade allowed with the `ssl` flag disabled ([`1e348284d5`](https://github.com/Xpra-org/xpra/commit/1e348284d5), 6.4), TLS upgrades now checked against existing certificate pins and certificate data validated ([`1dc7aeecb7`](https://github.com/Xpra-org/xpra/commit/1dc7aeecb7), [`72ec4eb1c6`](https://github.com/Xpra-org/xpra/commit/72ec4eb1c6), [`fb069aa9cd`](https://github.com/Xpra-org/xpra/commit/fb069aa9cd)) | 6.4 / 8.0 | No |
+| **Weak challenge digests**: `des` digest refused over unencrypted connections and digest validation fixed ([`e86bc3ebc2`](https://github.com/Xpra-org/xpra/commit/e86bc3ebc2)), legacy salt digest disabled by default, SSL hostnames always verified | 4.3 | **Yes**, backported |
+| **SSH agent symlink manipulation**: client uuid and session-id validated ([`d63d3263ee`](https://github.com/Xpra-org/xpra/commit/d63d3263ee)), control names reserved ([`740e514697`](https://github.com/Xpra-org/xpra/commit/740e514697)), dotfiles refused ([`186d45c21c`](https://github.com/Xpra-org/xpra/commit/186d45c21c)), tricky agent paths rejected ([`0bc3b458e7`](https://github.com/Xpra-org/xpra/commit/0bc3b458e7)) | 6.5 / 7.0 | No |
+
+#### 3.1.x
+
+Upstream 3.1.x status by release (✓ fixed, ✗ affected).
+Only upstream fixes are shown: distribution patches are not taken into account.
+
+| Risk | Issue | 3.1.5 | 3.1.6 | 3.1.7 | 3.1.8 | 3.1.9 |
+|---|---|:-:|:-:|:-:|:-:|:-:|
+| **Critical** | Unsafe `yaml.load` packet decoder: remote code execution before authentication if PyYAML is older than 5.4 | ✗ | ✗ | ✗ | ✗ | ✗ |
+| **Critical** | Remote code execution via `xpra://` URLs: `parse_URL` accepts any option in the query string | ✗ | ✗ | ✗ | ✗ | ✗ |
+| **Critical** | Cross-site websocket hijacking: no `Origin` check | ✗ | ✗ | ✗ | ✗ | ✗ |
+| **Critical** | mmap confused deputy: an authenticated client can corrupt any file owned by the server user | ✗ | ✗ | ✗ | ✗ | ✗ |
+| **Critical** | Unvalidated mmap chunks and header pointers allow out-of-bounds reads | ✗ | ✗ | ✗ | ✗ | ✗ |
+| **Critical** | `vpx` decoder heap over-read leaks client memory to a malicious server | ✗ | ✗ | ✗ | ✗ | ✗ |
+| High | libyuv CSC buffer overflow with scaling ([#4425](https://github.com/Xpra-org/xpra/issues/4425), [`b381929985`](https://github.com/Xpra-org/xpra/commit/b381929985)) | ✗ | ✗ | ✗ | ✗ | ✓ |
+| High | File transfer: path traversal, dotfiles, symlink targets, auto-accept, `open-url` to any URL scheme | ✗ | ✗ | ✗ | ✗ | ✗ |
+| High | SSH host key looked up as bare `host` on non-standard ports (same code as before the 6.4 fix, probable but not confirmed by a test) | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Medium | Server notifications can load local files and spoof applications | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Medium | Peer strings not sanitized: terminal escapes, bidi spoofing, log injection | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Medium | Server can use encodings the client did not enable | ✗ | ✗ | ✗ | ✗ | ✗ |
+| Medium | Outbound clipboard size limit not enforced, so data leaves despite the policy ([`b6134067a4`](https://github.com/Xpra-org/xpra/commit/b6134067a4)) | ✗ | ✓ | ✓ | ✓ | ✓ |
+| Medium | HTTP requests whose data arrives late not handled correctly, timeouts fixed ([#3889](https://github.com/Xpra-org/xpra/issues/3889), [`6b4cdddd4b`](https://github.com/Xpra-org/xpra/commit/6b4cdddd4b)) | ✗ | ✗ | ✓ | ✓ | ✓ |
+| Low | Empty websocket payloads queued ([`53a1132aa4`](https://github.com/Xpra-org/xpra/commit/53a1132aa4)) | ✗ | ✗ | ✗ | ✗ | ✓ |
+| Low | Accepted PBKDF2 iteration range changed from 100–10,000 to 1,000–1,000,000 ([`8441c73ef3`](https://github.com/Xpra-org/xpra/commit/8441c73ef3)) | ✗ | ✗ | ✗ | ✗ | ✓ |
+</details>
+
 ## Distribution-specific notes
 A great explanation of the Debian / Ubuntu packaging mess can be found here: [​Matthew Garrett: There's more than one way to exploit the commons](https://mjg59.dreamwidth.org/41085.html) and also here: [Debian Distribution-Specific Issues](https://madaidans-insecurities.github.io/linux.html#debian).
 
